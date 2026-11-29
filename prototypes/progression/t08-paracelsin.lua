@@ -66,7 +66,7 @@ local bec_recipe = {
     energy_required = 30.0,
     results = {
         {type = "fluid", name = "hyperlanes-bose-einstein-condensate", amount = 20},
-        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98},
+        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false},
     },
     main_product = "hyperlanes-bose-einstein-condensate",
     allow_productivity = true,

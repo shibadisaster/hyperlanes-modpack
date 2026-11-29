@@ -38,7 +38,7 @@ data.raw["recipe"]["ske_algea_water"].ingredients = {
     {type = "fluid", name = "hyperlanes-bioslurry", amount = 10},
 }
 data.raw["recipe"]["ske_algea_water"].results = {
-    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98},
+    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false},
     {type = "fluid", name = "ske_algea_water", amount_min = 50, amount_max = 100},
 }
 data.raw["recipe"]["ske_algea_water"].main_product = "ske_algea_water"
@@ -69,7 +69,7 @@ data.raw["recipe"]["nutrients-from-co2"].ingredients = {
 }
 data.raw["recipe"]["nutrients-from-co2"].results = {
     {type = "item", name = "nutrients", amount = 10, quality_min = "rare"},
-    {type = "item", name = "algea_nutrient_clump", amount = 1, ignored_by_productivity = 1},
+    {type = "item", name = "algea_nutrient_clump", amount = 1, ignored_by_productivity = 1, affected_by_quality = false},
 }
 
 
@@ -167,7 +167,7 @@ table.insert(
 )
 table.insert(
     data.raw["recipe"]["ske_algea_clump_rare"].results,
-    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98}
+    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false}
 )
 
 
@@ -178,7 +178,7 @@ table.insert(
 )
 table.insert(
     data.raw["recipe"]["ske_algea_clump_iridium"].results,
-    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98}
+    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false}
 )
 
 
@@ -237,7 +237,7 @@ data.raw["recipe"]["ske_supermagnetic"].ingredients = {
     {type = "fluid", name = "helium", amount = 30},
 }
 data.raw["recipe"]["ske_supermagnetic"].results = {
-    {type = "item", name = "hyperlanes-supercooled-magnet", amount = 1, ignored_by_productivity = 1, independent_probability = 0.90},
+    {type = "item", name = "hyperlanes-supercooled-magnet", amount = 1, ignored_by_productivity = 1, independent_probability = 0.90, affected_by_quality = false},
     {type = "fluid", name = "ske_supermagnetic", amount = 40},
 }
 
@@ -264,7 +264,7 @@ data.raw["recipe"]["ske_dt_fuel"].ingredients = {
 }
 data.raw["recipe"]["ske_dt_fuel"].results = {
     {type = "fluid", name = "ske_dt_fuel", amount = 40},
-    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98},
+    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false},
 }
 data.raw["recipe"]["ske_dt_fuel"].main_product = "ske_dt_fuel"
 

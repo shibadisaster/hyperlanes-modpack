@@ -83,7 +83,7 @@ local ap_restab_recipe = {
     },
     energy_required = 1.0,
     results = {
-        {type = "item", name = "hyperlanes-antimatter-particulate", amount = 19, ignored_by_productivity = 19, reset_freshness_on_craft = true},
+        {type = "item", name = "hyperlanes-antimatter-particulate", amount = 19, ignored_by_productivity = 19, reset_freshness_on_craft = true, affected_by_quality = false},
     },
     main_product = "hyperlanes-antimatter-particulate",
     allow_productivity = false,
@@ -109,7 +109,7 @@ local time_crystal_recipe = {
     energy_required = 10.0,
     results = {
         {type = "item", name = "hyperlanes-time-crystal-a", amount = 1, reset_freshness_on_craft = true},
-        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, quality_min = "legendary", independent_probability = 0.98},
+        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, quality_min = "legendary", independent_probability = 0.98, affected_by_quality = false},
     },
     main_product = "hyperlanes-time-crystal-a",
     allow_productivity = true,
@@ -132,7 +132,7 @@ local us_recipe = {
     },
     energy_required = 0.8,
     results = {
-        {type = "item", name = "hyperlanes-time-crystal-b", amount = 1, ignored_by_productivity = 1},
+        {type = "item", name = "hyperlanes-time-crystal-b", amount = 1, ignored_by_productivity = 1, affected_by_quality = false},
         {type = "item", name = "hyperlanes-unstable-substrate", amount = 1, reset_freshness_on_craft = true},
     },
     main_product = "hyperlanes-unstable-substrate",

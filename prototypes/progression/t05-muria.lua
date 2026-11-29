@@ -14,7 +14,7 @@ local superacid_recipe = {
     energy_required = 30.0,
     results = {
         {type = "fluid", name = "hyperlanes-superacid", amount = 200},
-        {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98}
+        {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false}
     },
     main_product = "hyperlanes-superacid",
     allow_productivity = true,
@@ -39,7 +39,7 @@ local purified_lead_recipe = {
     results = {
         {type = "item", name = "hyperlanes-purified-lead", amount = 1},
         {type = "item", name = "nickel-plate", amount = 1, independent_probability = 0.20},
-        {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.99},
+        {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.99, affected_by_quality = false},
         {type = "fluid", name = "muriatic-solution", amount = 50, ignored_by_productivity = 50},
     },
     main_product = "hyperlanes-purified-lead",

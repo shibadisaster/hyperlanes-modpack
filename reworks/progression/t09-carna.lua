@@ -45,7 +45,7 @@ data.raw["recipe"]["salvaging-cluster"].ingredients = {
     {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1},
 }
 table.insert(data.raw["recipe"]["salvaging-cluster"].results,
-    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98}
+    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false}
 )
 data.raw["recipe"]["salvaging-cluster"].categories = {"magnetics"}
 

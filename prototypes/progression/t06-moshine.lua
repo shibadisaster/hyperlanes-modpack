@@ -83,7 +83,7 @@ local prt9_recipe = {
     energy_required = 3.0,
     results = {
         {type = "item", name = "hyperlanes-ai-tier-9-primed", amount = 1},
-        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98},
+        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false},
     },
     main_product = "hyperlanes-ai-tier-9-primed",
     allow_productivity = true,

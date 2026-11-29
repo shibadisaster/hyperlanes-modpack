@@ -49,7 +49,7 @@ data.raw["recipe"]["panglia_panglite_fiber"].ingredients = {
 data.raw["recipe"]["panglia_panglite_fiber"].results = {
     {type = "item", name = "panglia_panglite_fiber", amount = 20},
     {type = "item", name = "plutonium-238", amount = 5, quality_change = 1},
-    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98},
+    {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false},
 }
 
 
@@ -293,7 +293,7 @@ data.raw["recipe"]["teleporter"].ingredients = {
     {type = "item", name = "hyperlanes-bose-einstein-condensate-barrel", amount = 200},
 }
 data.raw["recipe"]["teleporter"].results = {
-    {type = "item", name = "teleporter", amount = 1, ignored_by_productivity = 1}
+    {type = "item", name = "teleporter", amount = 1}
 }
 data.raw["recipe"]["teleporter"].allow_quality = false
 data.raw["recipe"]["teleporter"].categories = {"thinkingbrain"}

@@ -28,7 +28,7 @@ data.raw["recipe"]["planetaris-polishing-compound"].ingredients = {
 }
 data.raw["recipe"]["planetaris-polishing-compound"].results = {
     {type = "fluid", name = "planetaris-polishing-compound", amount = 50},
-    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98}
+    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false}
 }
 data.raw["recipe"]["planetaris-polishing-compound"].main_product = "planetaris-polishing-compound"
 
@@ -43,7 +43,7 @@ table.insert(data.raw["recipe"]["planetaris-polished-sapphire"].ingredients, {ty
 
 -- Crucible gem compatibility
 table.insert(data.raw["recipe"]["planetaris-raw-diamond"].ingredients, {type = "item", name = "planet-crucible-diamond", amount = 1})
-table.insert(data.raw["recipe"]["planetaris-raw-diamond"].results, {type = "item", name = "planet-crucible-diamond", amount = 1, ignored_by_productivity = 1, independent_probability = 0.5})
+table.insert(data.raw["recipe"]["planetaris-raw-diamond"].results, {type = "item", name = "planet-crucible-diamond", amount = 1, ignored_by_productivity = 1, independent_probability = 0.5, affected_by_quality = false})
 data.raw["recipe"]["planetaris-raw-diamond"].main_product = "planetaris-raw-diamond"
 
 
@@ -71,6 +71,7 @@ data.raw["recipe"]["planetaris-fiber-optics-cable"].ingredients = {
     {type = "item", name = "planetaris-heavy-glass", amount = 2},
     {type = "item", name = "planetaris-polished-diamond", amount = 1},
     {type = "item", name = "planetaris-polished-sapphire", amount = 1},
+    {type = "item", name = "planet-crucible-hydrogen-cable", amount = 1},
     {type = "item", name = "muluna-data-cable", amount = 2, quality_min = "rare"},
 }
 
@@ -229,7 +230,7 @@ data.raw["recipe"]["planetaris-carbon-nanotube"].ingredients = {
 }
 data.raw["recipe"]["planetaris-carbon-nanotube"].results = {
     {type = "item", name = "planetaris-carbon-nanotube", amount = 1},
-    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98},
+    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false},
 }
 data.raw["recipe"]["planetaris-carbon-nanotube"].main_product = "planetaris-carbon-nanotube"
 
@@ -245,7 +246,7 @@ data.raw["recipe"]["planetaris-advanced-carbon-nanotube"].ingredients = {
 }
 data.raw["recipe"]["planetaris-advanced-carbon-nanotube"].results = {
     {type = "item", name = "planetaris-carbon-nanotube", amount = 3},
-    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98},
+    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false},
 }
 data.raw["recipe"]["planetaris-advanced-carbon-nanotube"].main_product = "planetaris-carbon-nanotube"
 
@@ -265,7 +266,7 @@ data.raw["recipe"]["planetaris-ruby-laser-turret"].ingredients = {
     {type = "item", name = "tungsten-plate", amount = 20, quality_min = "rare"},
     {type = "item", name = "advanced-circuit", amount = 5},
     {type = "item", name = "planetaris-ruby-laser", amount = 2},
-    {type = "item", name = "laser-turret", amount = 5},
+    {type = "item", name = "planet-crucible-laser-turret", amount = 2},
 }
 
 

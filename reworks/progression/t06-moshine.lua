@@ -40,6 +40,7 @@ data.raw["recipe"]["optical-cable"].ingredients = {
     {type = "item", name = "muluna-data-cable", amount = 2, quality_min = "rare"},
     {type = "item", name = "silicon-carbide", amount = 1, quality_min = "rare"},
     {type = "item", name = "glass", amount = 1},
+    {type = "item", name = "planet-crucible-hydrogen-cable", amount = 1},
     {type = "item", name = "hyperlanes-sealant", amount = 1},
 }
 
@@ -225,7 +226,7 @@ data.raw["recipe"]["rigor-module-3"].ingredients = {
 }
 data.raw["recipe"]["rigor-module-3"].results = {
     {type = "item", name = "rigor-module-3", amount = 1},
-    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.5},
+    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.5, affected_by_quality = false},
 }
 data.raw["recipe"]["rigor-module-3"].main_product = "rigor-module-3"
 

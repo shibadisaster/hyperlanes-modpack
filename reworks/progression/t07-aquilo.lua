@@ -5,12 +5,14 @@ local utils = require("__hyperlanes-modpack__/utils")
 data.raw["recipe"]["lithium"].ingredients = {
     {type = "item", name = "holmium-plate", amount = 2, quality_min = "epic"},
     {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_stats = 1},
+    {type = "item", name = "planet-crucible-hydrogen-plate-activated", amount = 1, ignored_by_stats = 1},
     {type = "fluid", name = "lithium-brine", amount = 50},
     {type = "fluid", name = "ammonia", amount = 50},
 }
 data.raw["recipe"]["lithium"].results = {
     {type = "item", name = "lithium", amount = 5},
-    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98}
+    {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = 1, independent_probability = 0.98, affected_by_quality = false},
+    {type = "item", name = "planet-crucible-hydrogen-plate-activated", amount = 1, ignored_by_productivity = 1, affected_by_quality = false}
 }
 data.raw["recipe"]["lithium"].main_product = "lithium"
 

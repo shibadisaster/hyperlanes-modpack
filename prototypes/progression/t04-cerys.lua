@@ -39,7 +39,7 @@ local acelcatalyst_recipe = {
     },
     energy_required = 1.0,
     results = {
-        {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1}
+        {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1, ignored_by_productivity = true, affected_by_quality = false}
     },
     allow_productivity = false,
     categories = {"electromagnetics"},

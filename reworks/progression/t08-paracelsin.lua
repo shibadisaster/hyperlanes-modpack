@@ -77,8 +77,8 @@ data.raw["recipe"]["zinc-purification"].ingredients = {
 }
 data.raw["recipe"]["zinc-purification"].results = {
     {type = "item", name = "stone", amount_min = 5, amount_max = 20},
-    {type = "item", name = "hyperlanes-microcellular-filter", amount = 1, independent_probability = 0.95, ignored_by_productivity = 1},
-    {type = "item", name = "planetaris-bismuth-transistor", amount = 1, ignored_by_productivity = 1, quality_min = "rare"},
+    {type = "item", name = "hyperlanes-microcellular-filter", amount = 1, independent_probability = 0.95, ignored_by_productivity = 1, affected_by_quality = false},
+    {type = "item", name = "planetaris-bismuth-transistor", amount = 1, ignored_by_productivity = 1, quality_min = "rare", affected_by_quality = false},
     {type = "fluid", name = "zinc-solution", amount = 20},
 }
 data.raw["recipe"]["zinc-purification"].categories = {"electrochemistry", "electromagnetics"}

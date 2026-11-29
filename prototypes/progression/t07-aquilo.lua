@@ -97,7 +97,7 @@ local recooling_voca_recipe = {
     },
     energy_required = 0.5,
     results = {
-        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, reset_freshness_on_craft = true},
+        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, reset_freshness_on_craft = true, affected_by_quality = false},
     },
     allow_productivity = true,
     categories = {"cryogenics"},
@@ -119,7 +119,7 @@ local losim_recipe = {
     },
     energy_required = 10.0,
     results = {
-        {type = "item", name = "hyperlanes-loaded-simulating-unit", amount = 10},
+        {type = "item", name = "hyperlanes-loaded-simulating-unit", amount = 10, affected_by_quality = false},
     },
     allow_productivity = false,
     categories = {"data-processing"},

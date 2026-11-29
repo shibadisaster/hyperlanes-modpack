@@ -122,7 +122,7 @@ for index, science_name in ipairs(utils.data_analysis_sciences) do
         )
         table.insert(
             enlightenment_step_recipe.results,
-            {type = "item", name = "hyperlanes-time-crystal-b", amount = 1, ignored_by_productivity = 1}
+            {type = "item", name = "hyperlanes-time-crystal-b", amount = 1, ignored_by_productivity = 1, affected_by_quality = false}
         )
     else
         table.insert(
@@ -131,7 +131,7 @@ for index, science_name in ipairs(utils.data_analysis_sciences) do
         )
         table.insert(
             enlightenment_step_recipe.results,
-            {type = "item", name = "hyperlanes-time-crystal-a", amount = 1, ignored_by_productivity = 1}
+            {type = "item", name = "hyperlanes-time-crystal-a", amount = 1, ignored_by_productivity = 1, affected_by_quality = false}
         )
     end
 
@@ -216,7 +216,7 @@ local crime_against_humanity = {
     },
     energy_required = 0.1,
     results = {
-        {type = "item", name = "panglia_sentient_processor", amount = 1, ignored_by_productivity = 1, always_fresh = true},
+        {type = "item", name = "panglia_sentient_processor", amount = 1, ignored_by_productivity = 1, always_fresh = true, affected_by_quality = false},
     },
     allow_productivity = false,
     categories = {"crafting-with-fluid"},
