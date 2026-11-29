@@ -1,5 +1,10 @@
 local utils = require("__hyperlanes-modpack__/utils")
 
+
+data.raw["fluid"]["plasmafuel"].auto_barrel = true
+data.raw["fluid"]["fluorofuel"].auto_barrel = true
+
+
 local aeratedwater_recipe = {
     type = "recipe",
     name = "hyperlanes-aerated-water",
