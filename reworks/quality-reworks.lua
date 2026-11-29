@@ -135,6 +135,46 @@ data.raw["quality"]["legendary"].cargo_wagon_inventory_size_multiplier = data.ra
 data.raw["quality"]["mythic"].cargo_wagon_inventory_size_multiplier = data.raw["quality"]["mythic"].default_multiplier
 data.raw["quality"]["ethereal"].cargo_wagon_inventory_size_multiplier = data.raw["quality"]["ethereal"].default_multiplier
 
+data.raw["quality"]["broken"].module_speed_multiplier = 0.5
+data.raw["quality"]["uncommon"].module_speed_multiplier = 1.25
+data.raw["quality"]["rare"].module_speed_multiplier = 1.50
+data.raw["quality"]["epic"].module_speed_multiplier = 1.75
+data.raw["quality"]["legendary"].module_speed_multiplier = 2.00
+data.raw["quality"]["mythic"].module_speed_multiplier = 2.25
+data.raw["quality"]["ethereal"].module_speed_multiplier = 2.50
+
+data.raw["quality"]["broken"].module_productivity_multiplier = 0.5
+data.raw["quality"]["uncommon"].module_productivity_multiplier = 1.25
+data.raw["quality"]["rare"].module_productivity_multiplier = 1.50
+data.raw["quality"]["epic"].module_productivity_multiplier = 1.75
+data.raw["quality"]["legendary"].module_productivity_multiplier = 2.00
+data.raw["quality"]["mythic"].module_productivity_multiplier = 2.25
+data.raw["quality"]["ethereal"].module_productivity_multiplier = 2.50
+
+data.raw["quality"]["broken"].module_consumption_multiplier = 0.5
+data.raw["quality"]["uncommon"].module_consumption_multiplier = 1.25
+data.raw["quality"]["rare"].module_consumption_multiplier = 1.50
+data.raw["quality"]["epic"].module_consumption_multiplier = 1.75
+data.raw["quality"]["legendary"].module_consumption_multiplier = 2.00
+data.raw["quality"]["mythic"].module_consumption_multiplier = 2.25
+data.raw["quality"]["ethereal"].module_consumption_multiplier = 2.50
+
+data.raw["quality"]["broken"].module_quality_multiplier = 0.5
+data.raw["quality"]["uncommon"].module_quality_multiplier = 1.25
+data.raw["quality"]["rare"].module_quality_multiplier = 1.50
+data.raw["quality"]["epic"].module_quality_multiplier = 1.75
+data.raw["quality"]["legendary"].module_quality_multiplier = 2.00
+data.raw["quality"]["mythic"].module_quality_multiplier = 2.25
+data.raw["quality"]["ethereal"].module_quality_multiplier = 2.50
+
+data.raw["quality"]["broken"].module_pollution_multiplier = 0.5
+data.raw["quality"]["uncommon"].module_pollution_multiplier = 1.25
+data.raw["quality"]["rare"].module_pollution_multiplier = 1.50
+data.raw["quality"]["epic"].module_pollution_multiplier = 1.75
+data.raw["quality"]["legendary"].module_pollution_multiplier = 2.00
+data.raw["quality"]["mythic"].module_pollution_multiplier = 2.25
+data.raw["quality"]["ethereal"].module_pollution_multiplier = 2.50
+
 -- Broken quality stats
 data.raw["quality"]["broken"].accumulator_capacity_multiplier = 0.1
 data.raw["quality"]["broken"].module_speed_multiplier = 0.1
@@ -143,6 +183,7 @@ data.raw["quality"]["broken"].module_pollution_multiplier = 0.1
 data.raw["quality"]["broken"].module_productivity_multiplier = 0.1
 data.raw["quality"]["broken"].module_quality_multiplier = 0.1
 data.raw["quality"]["broken"].science_capacity_multiplier = 0.1
+data.raw["quality"]["broken"].spoil_ticks_multiplier = 0.5
 
 
 -- Targets for quality bonuses
