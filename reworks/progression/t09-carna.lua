@@ -441,6 +441,50 @@ data.raw["recipe"]["carnal-science-pack"].ingredients = {
 -- Intense coolant
 
 
+
+-- Assemblers and biochambers rebalance
+data.raw["assembling-machine"]["carna-assembler"].effect_receiver = {
+    base_effect = {
+        productivity = 0.25,
+        quality = 0.25
+    }
+}
+data.raw["assembling-machine"]["carna-assembler"].surface_conditions = {
+    {
+        property = "magnetic-field",
+        min = 50,
+        max = 50
+    },
+    {
+        property = "gravity",
+        min = 15,
+        max = 15
+    },
+}
+
+data.raw["assembling-machine"]["algite-assembler"].effect_receiver = {
+    base_effect = {
+        productivity = 0.125,
+        quality = 0.125
+    }
+}
+
+data.raw["assembling-machine"]["feron-assembler"].effect_receiver = {
+    base_effect = {
+        productivity = 0.25,
+        quality = 0.25
+    }
+}
+
+data.raw["assembling-machine"]["feron-biochamber"].effect_receiver = {
+    base_effect = {
+        productivity = 1.00,
+        quality = 0.25
+    }
+}
+
+
+
 -- ╒══════════╗ ╒═════════╗ ╒═════════╗ ╒════╗╒════╗ ╒═════════╗
 -- │ ╓─┐  ╓─┐ ║ └┐  ╓───┐ ║ │  ╓────┐ ║ └┐  ╓╜└┐  ╓╜ │  ╓────┐ ║
 -- └─╜ │  ║ └─╜  │  ║   └─╜ │  ║    └─╜  │  ║  │  ║  │  ║    └─╜

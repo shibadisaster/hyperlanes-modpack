@@ -59,7 +59,9 @@ local op_recipe = {
     energy_required = 15.0,
     results = {
         {type = "item", name = "hyperlanes-osmium-plate", amount = 1},
+        {type = "fluid", name = "fluoroketone-hot", amount = 15, ignored_by_productivity = 15},
     },
+    main_product = "hyperlanes-osmium-plate",
     allow_productivity = true,
     categories = {"cryogenics"},
     auto_recycle = true
