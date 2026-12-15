@@ -86,10 +86,10 @@ data.raw["recipe"]["hydrogen-chloride"].ingredients = {
 }
 
 
--- Biovat rebalance, they are much slower than Biochambers but have better productivity
+-- Biovat rebalance, they are much slower than Biochambers but have better productivity, good for things like seed reprocessing
 data.raw["assembling-machine"]["biovat"].effect_receiver = data.raw["assembling-machine"]["biovat"].effect_receiver or {}
 data.raw["assembling-machine"]["biovat"].effect_receiver.base_effect = {
-    productivity = 0.6
+    productivity = 0.75
 }
 data.raw["assembling-machine"]["biovat"].crafting_speed = 0.75
 

@@ -147,7 +147,7 @@ data.raw["recipe"]["ske_ammonia_chilled_plate"].results = {
 -- Oxygenated fuel
 data.raw["recipe"]["fluorofuel"].ingredients = {
     {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_stats = 1},
-    {type = "item", name = "ice", amount = 1, quality_min = "legendary"},
+    {type = "item", name = "ice", amount = 10, quality_min = "legendary"},
     {type = "fluid", name = "fluoroketone-cold", amount = 50},
     {type = "fluid", name = "oxygen", amount = 1000},
     {type = "fluid", name = "planet-crucible-thruster-oxidizer", amount = 200},
@@ -161,7 +161,7 @@ data.raw["recipe"]["fluorofuel"].main_product = "fluorofuel"
 -- Hydrogenated fuel
 data.raw["recipe"]["plasmafuel"].ingredients = {
     {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_stats = 1},
-    {type = "item", name = "coal", amount = 1, quality_min = "legendary"},
+    {type = "item", name = "coal", amount = 10, quality_min = "legendary"},
     {type = "fluid", name = "fusion-plasma", amount = 10},
     {type = "fluid", name = "hydrogen", amount = 1000},
     {type = "fluid", name = "planet-crucible-thruster-fuel", amount = 200},

@@ -145,7 +145,7 @@ utils.science_data_names = {
     ["planetaris-bioengineering-science-pack"] = "bioengineering",
     ["planetaris-pathological-science-pack"] = "pathological",
     ["galvanization-science-pack"] = "galvanization",
-    ["carnal-science-pack"] = "thermocline",
+    ["carnal-science-pack"] = "alien_technology",
     ["promethium-science-pack"] = "interstellar"
 }
 
@@ -176,7 +176,7 @@ utils.science_names = {
     ["planetaris-bioengineering-science-pack"] = "Bioengineering",
     ["planetaris-pathological-science-pack"] = "Pathological",
     ["galvanization-science-pack"] = "Galvanization",
-    ["carnal-science-pack"] = "Thermocline",
+    ["carnal-science-pack"] = "Alien technology",
     ["promethium-science-pack"] = "Interstellar"
 }
 
@@ -207,7 +207,7 @@ utils.science_enlightenment_noun = {
     ["planetaris-bioengineering-science-pack"] = "bioengineering",
     ["planetaris-pathological-science-pack"] = "pathology",
     ["galvanization-science-pack"] = "galvanization",
-    ["carnal-science-pack"] = "temperature",
+    ["carnal-science-pack"] = "alien technology",
     ["promethium-science-pack"] = "cosmology"
 }
 

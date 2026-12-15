@@ -132,24 +132,26 @@ data.raw["recipe"]["planet-crucible-lens-5"].results = {
 -- Thruster fuel and oxidizer (rename to Booster fuel and Booster oxidizer)
 data.raw["recipe"]["planet-crucible-thruster-fuel"].ingredients = {
     {type = "item", name = "planet-crucible-hydrogen-plate-activated", amount = 1, ignored_by_stats = 1},
-    {type = "item", name = "coal", amount = 5},
+    {type = "item", name = "copper-plate", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "coal", amount = 5, quality_min = "uncommon"},
     {type = "fluid", name = "hydrogen", amount = 200},
-    {type = "fluid", name = "thruster-fuel", amount = 60},
+    {type = "fluid", name = "thruster-fuel", amount = 100},
 }
 data.raw["recipe"]["planet-crucible-thruster-fuel"].results = {
     {type = "item", name = "planet-crucible-hydrogen-plate-activated", amount = 1, ignored_by_productivity = 1, affected_by_quality = false},
-    {type = "fluid", name = "planet-crucible-thruster-fuel", amount = 60},
+    {type = "fluid", name = "planet-crucible-thruster-fuel", amount = 50},
 }
 
 data.raw["recipe"]["planet-crucible-thruster-oxidizer"].ingredients = {
     {type = "item", name = "planet-crucible-hydrogen-plate-activated", amount = 1, ignored_by_stats = 1},
-    {type = "item", name = "ice", amount = 5},
+    {type = "item", name = "iron-plate", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "ice", amount = 5, quality_min = "uncommon"},
     {type = "fluid", name = "oxygen", amount = 200},
-    {type = "fluid", name = "thruster-oxidizer", amount = 60},
+    {type = "fluid", name = "thruster-oxidizer", amount = 100},
 }
 data.raw["recipe"]["planet-crucible-thruster-oxidizer"].results = {
     {type = "item", name = "planet-crucible-hydrogen-plate-activated", amount = 1, ignored_by_productivity = 1, affected_by_quality = false},
-    {type = "fluid", name = "planet-crucible-thruster-oxidizer", amount = 30},
+    {type = "fluid", name = "planet-crucible-thruster-oxidizer", amount = 50},
 }
 
 
