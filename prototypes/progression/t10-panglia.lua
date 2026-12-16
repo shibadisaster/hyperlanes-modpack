@@ -352,7 +352,7 @@ local endgame_science_pack_recipe = {
     },
     main_product = "hyperlanes-enlightenment-science-pack",
     allow_productivity = true,
-    categories = {"particle-manipulation"},
+    categories = {"thinkingbrain"},
     surface_conditions = {
         {
             property = "gravity",

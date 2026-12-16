@@ -36,16 +36,18 @@ utils.science_order = {
     ["metallurgic-science-pack"] = "t03-a",
     ["agricultural-science-pack"] = "t03-b",
     ["electromagnetic-science-pack"] = "t03-c",
-    ["cerysian-science-pack"] = "t04-a",
-    ["battlefield-science-pack"] = "t04-b",
+    ["battlefield-science-pack"] = "t04-a",
+    ["cerysian-science-pack"] = "t04-ba",
+    ["hyperlanes-radiation-science-pack"] = "t04-bb",
     ["planet-crucible-science-pack"] = "t04-c",
     ["interstellar-science-pack"] = "t04-d",
     ["planetaris-compression-science-pack"] = "t05-a",
     ["biorecycling-science-pack"] = "t05-b",
     ["rubia-biofusion-science-pack"] = "t05-c",
     ["acidworking-science-pack"] = "t05-d",
-    ["planetaris-polishing-science-pack"] = "t06-a",
-    ["planetaris-refraction-science-pack"] = "t06-b",
+    ["planetaris-polishing-science-pack"] = "t06-aa",
+    ["planetaris-refraction-science-pack"] = "t06-ab",
+    ["hyperlanes-computation-science-pack"] = "t06-b",
     ["cryogenic-science-pack"] = "t07-a",
     ["hydraulic-science-pack"] = "t07-b",
     ["gas-manipulation-science-pack"] = "t08-a",
@@ -53,7 +55,8 @@ utils.science_order = {
     ["planetaris-pathological-science-pack"] = "t08-c",
     ["galvanization-science-pack"] = "t08-d",
     ["carnal-science-pack"] = "t09-a",
-    ["promethium-science-pack"] = "t09-b"
+    ["promethium-science-pack"] = "t09-b",
+    ["hyperlanes-enlightenment-science-pack"] = "t10-a",
 }
 
 utils.science_colors = {
@@ -69,6 +72,7 @@ utils.science_colors = {
     ["electromagnetic-science-pack"] = {255, 52, 120},
     ["battlefield-science-pack"] = {82, 60, 56},
     ["cerysian-science-pack"] = {0, 253, 171},
+    ["hyperlanes-radiation-science-pack"] = {0, 253, 171},
     ["planet-crucible-science-pack"] = {128, 64, 96},
     ["interstellar-science-pack"] = {150, 150, 150},
     ["planetaris-compression-science-pack"] = {208, 190, 115},
@@ -77,6 +81,7 @@ utils.science_colors = {
     ["acidworking-science-pack"] = {154, 255, 48},
     ["planetaris-polishing-science-pack"] = {168, 177, 208},
     ["planetaris-refraction-science-pack"] = {255, 255, 255},
+    ["hyperlanes-computation-science-pack"] = {250, 130, 140},
     ["cryogenic-science-pack"] = {95, 63, 255},
     ["hydraulic-science-pack"] = {0, 188, 225},
     ["gas-manipulation-science-pack"] = {210, 176, 255},
@@ -84,7 +89,8 @@ utils.science_colors = {
     ["planetaris-pathological-science-pack"] = {227, 144, 57},
     ["galvanization-science-pack"] = {160, 35, 0},
     ["carnal-science-pack"] = {0, 255, 255},
-    ["promethium-science-pack"] = {12, 4, 123}
+    ["promethium-science-pack"] = {12, 4, 123},
+    ["hyperlanes-enlightenment-science-pack"] = {255, 255, 255},
 }
 
 utils.science_colors_hex= {
@@ -100,6 +106,7 @@ utils.science_colors_hex= {
     ["electromagnetic-science-pack"] = "FF3478",
     ["battlefield-science-pack"] = "523C38",
     ["cerysian-science-pack"] = "00FDAB",
+    ["hyperlanes-radiation-science-pack"] = "00FDAB",
     ["planet-crucible-science-pack"] = "804060",
     ["interstellar-science-pack"] = "969696",
     ["planetaris-compression-science-pack"] = "D0BE73",
@@ -108,6 +115,7 @@ utils.science_colors_hex= {
     ["acidworking-science-pack"] = "9AFF30",
     ["planetaris-polishing-science-pack"] = "A8B1D0",
     ["planetaris-refraction-science-pack"] = "FFFFFF",
+    ["hyperlanes-computation-science-pack"] = "FA828F",
     ["cryogenic-science-pack"] = "5F3EFF",
     ["hydraulic-science-pack"] = "00BCE1",
     ["gas-manipulation-science-pack"] = "D2B0FF",
@@ -115,7 +123,8 @@ utils.science_colors_hex= {
     ["planetaris-pathological-science-pack"] = "E39039",
     ["galvanization-science-pack"] = "A02300",
     ["carnal-science-pack"] = "00FFFF",
-    ["promethium-science-pack"] = "0C047B"
+    ["promethium-science-pack"] = "0C047B",
+    ["hyperlanes-enlightenment-science-pack"] = "FFFFFF",
 }
 
 utils.science_data_names = {
@@ -131,6 +140,7 @@ utils.science_data_names = {
     ["electromagnetic-science-pack"] = "electromagnetic",
     ["battlefield-science-pack"] = "battlefield",
     ["cerysian-science-pack"] = "radiation",
+    ["hyperlanes-radiation-science-pack"] = "radiation",
     ["planet-crucible-science-pack"] = "high_pressure",
     ["interstellar-science-pack"] = "exploration",
     ["planetaris-compression-science-pack"] = "compression",
@@ -139,6 +149,7 @@ utils.science_data_names = {
     ["acidworking-science-pack"] = "acidworking",
     ["planetaris-polishing-science-pack"] = "polishing",
     ["planetaris-refraction-science-pack"] = "refraction",
+    ["hyperlanes-computation-science-pack"] = "computation",
     ["cryogenic-science-pack"] = "cryogenic",
     ["hydraulic-science-pack"] = "hydraulic",
     ["gas-manipulation-science-pack"] = "gas_manipulation",
@@ -146,7 +157,8 @@ utils.science_data_names = {
     ["planetaris-pathological-science-pack"] = "pathological",
     ["galvanization-science-pack"] = "galvanization",
     ["carnal-science-pack"] = "alien_technology",
-    ["promethium-science-pack"] = "interstellar"
+    ["promethium-science-pack"] = "interstellar",
+    ["hyperlanes-enlightenment-science-pack"] = "enlightenment",
 }
 
 utils.science_names = {
@@ -161,7 +173,8 @@ utils.science_names = {
     ["agricultural-science-pack"] = "Agricultural",
     ["electromagnetic-science-pack"] = "Electromagnetic",
     ["battlefield-science-pack"] = "Battlefield",
-    ["cerysian-science-pack"] = "Radiation",
+    ["cerysian-science-pack"] = "Nuclear",
+    ["hyperlanes-radiation-science-pack"] = "Radiation",
     ["planet-crucible-science-pack"] = "High-pressure",
     ["interstellar-science-pack"] = "Exploration",
     ["planetaris-compression-science-pack"] = "Compression",
@@ -170,6 +183,7 @@ utils.science_names = {
     ["acidworking-science-pack"] = "Acidworking",
     ["planetaris-polishing-science-pack"] = "Polishing",
     ["planetaris-refraction-science-pack"] = "Refraction",
+    ["hyperlanes-computation-science-pack"] = "Computation",
     ["cryogenic-science-pack"] = "Cryogenic",
     ["hydraulic-science-pack"] = "Hydraulic",
     ["gas-manipulation-science-pack"] = "Gas manipulation",
@@ -177,7 +191,8 @@ utils.science_names = {
     ["planetaris-pathological-science-pack"] = "Pathological",
     ["galvanization-science-pack"] = "Galvanization",
     ["carnal-science-pack"] = "Alien technology",
-    ["promethium-science-pack"] = "Interstellar"
+    ["promethium-science-pack"] = "Interstellar",
+    ["hyperlanes-enlightenment-science-pack"] = "Enlightenment",
 }
 
 utils.science_enlightenment_noun = {
@@ -193,6 +208,7 @@ utils.science_enlightenment_noun = {
     ["electromagnetic-science-pack"] = "electromagnetics",
     ["battlefield-science-pack"] = "advanced warfare",
     ["cerysian-science-pack"] = "radioactivity",
+    ["hyperlanes-radiation-science-pack"] = "radioactivity",
     ["planet-crucible-science-pack"] = "high pressure",
     ["interstellar-science-pack"] = "astronomy",
     ["planetaris-compression-science-pack"] = "compression",
@@ -201,6 +217,7 @@ utils.science_enlightenment_noun = {
     ["acidworking-science-pack"] = "acidworking",
     ["planetaris-polishing-science-pack"] = "polishing",
     ["planetaris-refraction-science-pack"] = "refraction",
+    ["hyperlanes-computation-science-pack"] = "computation",
     ["cryogenic-science-pack"] = "cryogenics",
     ["hydraulic-science-pack"] = "hydraulics",
     ["gas-manipulation-science-pack"] = "gas manipulation",
@@ -208,7 +225,8 @@ utils.science_enlightenment_noun = {
     ["planetaris-pathological-science-pack"] = "pathology",
     ["galvanization-science-pack"] = "galvanization",
     ["carnal-science-pack"] = "alien technology",
-    ["promethium-science-pack"] = "cosmology"
+    ["promethium-science-pack"] = "cosmology",
+    ["hyperlanes-enlightenment-science-pack"] = "enlightenment",
 }
 
 utils.progression_sciences = {
@@ -223,6 +241,7 @@ utils.progression_sciences = {
     "agricultural-science-pack",
     "electromagnetic-science-pack",
     "battlefield-science-pack",
+    "hyperlanes-radiation-science-pack",
     "planet-crucible-science-pack",
     "interstellar-science-pack",
     "planetaris-compression-science-pack",
@@ -230,6 +249,7 @@ utils.progression_sciences = {
     "acidworking-science-pack",
     "planetaris-polishing-science-pack",
     "planetaris-refraction-science-pack",
+    "hyperlanes-computation-science-pack",
     "cryogenic-science-pack",
     "hydraulic-science-pack",
     "gas-manipulation-science-pack",
@@ -251,8 +271,9 @@ utils.all_sciences = {
     "metallurgic-science-pack",
     "agricultural-science-pack",
     "electromagnetic-science-pack",
-    "cerysian-science-pack",
     "battlefield-science-pack",
+    "cerysian-science-pack",
+    "hyperlanes-radiation-science-pack",
     "planet-crucible-science-pack",
     "interstellar-science-pack",
     "planetaris-compression-science-pack",
@@ -261,6 +282,7 @@ utils.all_sciences = {
     "acidworking-science-pack",
     "planetaris-polishing-science-pack",
     "planetaris-refraction-science-pack",
+    "hyperlanes-computation-science-pack",
     "cryogenic-science-pack",
     "hydraulic-science-pack",
     "gas-manipulation-science-pack",
@@ -268,7 +290,8 @@ utils.all_sciences = {
     "planetaris-pathological-science-pack",
     "galvanization-science-pack",
     "carnal-science-pack",
-    "promethium-science-pack"
+    "promethium-science-pack",
+    "hyperlanes-enlightenment-science-pack"
 }
 
 utils.planets = {
@@ -878,7 +901,7 @@ utils.data_analysis_sciences = {
     "agricultural",
     "metallurgic",
     "battlefield",
-    "cerysian",
+    "hyperlanes-radiation",
     "planet-crucible",
     "interstellar",
     "planetaris-compression",
@@ -887,6 +910,7 @@ utils.data_analysis_sciences = {
     "rubia-biofusion",
     "planetaris-polishing",
     "planetaris-refraction",
+    "hyperlanes-computation",
     "cryogenic",
     "hydraulic",
     "galvanization",
@@ -909,7 +933,7 @@ utils.data_analysis_sciences_technology_associations = {
     ["agricultural"]                = "agricultural-science-pack",
     ["metallurgic"]                 = "metallurgic-science-pack",
     ["battlefield"]                 = "battlefield-science-pack",
-    ["cerysian"]                    = "cerysian-science-pack",
+    ["hyperlanes-radiation"]        = "hyperlanes-radiation-science-pack",
     ["planet-crucible"]             = "planet-crucible-science-pack",
     ["interstellar"]                = "interstellar-science-pack",
     ["planetaris-compression"]      = "planetaris-compression-science",
@@ -918,6 +942,7 @@ utils.data_analysis_sciences_technology_associations = {
     ["rubia-biofusion"]             = "rubia-biofusion-science-pack",
     ["planetaris-polishing"]        = "planetaris-polishing-science-pack",
     ["planetaris-refraction"]       = "planetaris-refraction-science-pack",
+    ["hyperlanes-computation"]      = "hyperlanes-computation-science-pack",
     ["cryogenic"]                   = "cryogenic-science-pack",
     ["hydraulic"]                   = "hydraulic-science-pack",
     ["galvanization"]               = "galvanization-science-pack",
