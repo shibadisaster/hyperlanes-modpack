@@ -290,7 +290,12 @@ local victory_tech = {
     name = "hyperlanes-victory",
     icon_size = 256,
     icon = "__hyperlanes-modpack__/graphics/technology/victory.png",
-    effects = {},
+    -- effects = {
+    --     {
+    --         type = "unlock-recipe",
+    --         recipe = "hyperlanes-enlightenment-science-pack"
+    --     }
+    -- },
     research_trigger = {
         type = "craft-item",
         item = "hyperlanes-enlightened-processor"
@@ -320,3 +325,64 @@ local endgame_science_pack = {
     random_tint_color = item_tints.bluish_science
 }
 data:extend({endgame_science_pack})
+
+
+-- Endgame science pack recipe
+local endgame_science_pack_recipe = {
+    type = "recipe",
+    name = "hyperlanes-enlightenment-science-pack",
+    enabled = false,
+    ingredients =
+    {
+        {type = "item", name = "hyperlanes-enlightened-processor", amount = 1},
+        {type = "item", name = "hyperlanes-sedative-barrel", amount = 10},
+        {type = "item", name = "automation-science-pack", amount = 1, quality_min = "mythic"}
+    },
+    energy_required = 60.0,
+    results = {
+        {type = "item", name = "hyperlanes-enlightened-processor", amount = 1, ignored_by_productivity = 1, affected_by_quality = false, shared_probability = {
+            min = 0.000,
+            max = 0.995
+        }},
+        {type = "item", name = "panglia_sentient_processor", amount = 1, ignored_by_productivity = 1, affected_by_quality = false, shared_probability = {
+            min = 0.995,
+            max = 1.000
+        }},
+        {type = "item", name = "hyperlanes-enlightenment-science-pack", amount = 10},
+    },
+    main_product = "hyperlanes-enlightenment-science-pack",
+    allow_productivity = true,
+    categories = {"particle-manipulation"},
+    surface_conditions = {
+        {
+            property = "gravity",
+            min = 0.0,
+            max = 0.0
+        }
+    },
+    auto_recycle = false
+}
+data:extend({endgame_science_pack_recipe})
+
+
+local endgame_science_pack_tech = {
+    type = "technology",
+    name = "hyperlanes-enlightenment-science-pack",
+    icon_size = 256,
+    icon = "__hyperlanes-modpack__/graphics/technology/enlightenment-science-pack.png",
+    effects = {
+        {
+            type = "unlock-recipe",
+            recipe = "hyperlanes-enlightenment-science-pack"
+        }
+    },
+    research_trigger = {
+        type = "craft-item",
+        item = "hyperlanes-enlightened-processor",
+        count = 100
+    },
+    prerequisites = {"hyperlanes-victory"},
+    order = "c-a",
+    essential = true
+}
+data:extend({endgame_science_pack_tech})

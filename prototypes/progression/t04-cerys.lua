@@ -130,7 +130,7 @@ data:extend({elca})
 -- Usable Cerys science pack
 local usable_cerys_scipack = {
     type = "item",
-    name = "hyperlanes-usable-cerysian-science-pack",
+    name = "hyperlanes-radiation-science-pack",
     icon = "__cerys-science-edit__/graphics/icon/radiation-science-pack.png",
     icon_size = 64,
     color_hint = { text = "R" },
@@ -145,3 +145,55 @@ local usable_cerys_scipack = {
     random_tint_color = item_tints.bluish_science
 }
 data:extend({usable_cerys_scipack})
+
+
+-- Radiation science pack recipe
+local radsci_recipe = {
+    type = "recipe",
+    name = "hyperlanes-radiation-science-pack",
+    enabled = false,
+    ingredients =
+    {
+        {type = "item", name = "cerysian-science-pack", amount = 1},
+        {type = "item", name = "uranium-235", amount = 5},
+        {type = "fluid", name = "mixed-oxide-waste-solution", amount = 5},
+    },
+    energy_required = 5.0,
+    results = {
+        {type = "item", name = "hyperlanes-radiation-science-pack", amount = 2},
+    },
+    main_product = "hyperlanes-radiation-science-pack",
+    allow_productivity = true,
+    categories = {"fulgoran-cryogenics"},
+    surface_conditions = {
+        {
+            property = "cerys-ambient-radiation",
+            min = 400.0
+        }
+    },
+    auto_recycle = false
+}
+data:extend({radsci_recipe})
+
+
+local radsci_tech = {
+    type = "technology",
+    name = "hyperlanes-radiation-science-pack",
+    icon_size = 256,
+    icon = "__cerys-science-edit__/graphics/tech/radiation-science-pack.png",
+    effects = {
+        {
+            type = "unlock-recipe",
+            recipe = "hyperlanes-radiation-science-pack"
+        }
+    },
+    research_trigger = {
+        type = "craft-item",
+        item = "raw-fish",
+        count = 100
+    },
+    prerequisites = {"planetslib-cerys-cargo-drops"},
+    order = "c-a",
+    essential = true
+}
+data:extend({radsci_tech})

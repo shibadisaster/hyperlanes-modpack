@@ -114,6 +114,60 @@ local usable_moshine_scipack = {
 data:extend({usable_moshine_scipack})
 
 
+-- Computation science pack recipe
+local compsci_recipe = {
+    type = "recipe",
+    name = "hyperlanes-computation-science-pack",
+    enabled = false,
+    ingredients =
+    {
+        {type = "item", name = "model-unstable", amount = 1},
+        {type = "item", name = "model-stable", amount = 1},
+        {type = "item", name = "magnet", amount = 10},
+        {type = "item", name = "glass", amount = 3},
+    },
+    energy_required = 30.0,
+    results = {
+        {type = "item", name = "hyperlanes-computation-science-pack", amount = 10},
+    },
+    main_product = "hyperlanes-computation-science-pack",
+    allow_productivity = true,
+    categories = {"advanced-crafting"},
+    surface_conditions = {
+        {
+            property = "pressure",
+            min = 701.0,
+            max = 701.0
+        }
+    },
+    auto_recycle = false
+}
+data:extend({compsci_recipe})
+
+
+local compsci_tech = {
+    type = "technology",
+    name = "hyperlanes-computation-science-pack",
+    icon_size = 256,
+    icon = "__hyperlanes-modpack__/graphics/technology/computation-science-pack.png",
+    effects = {
+        {
+            type = "unlock-recipe",
+            recipe = "hyperlanes-computation-science-pack"
+        }
+    },
+    research_trigger = {
+        type = "craft-item",
+        item = "ai-tier-8",
+        count = 1
+    },
+    prerequisites = {"moshine-tech-ai-tier-8"},
+    order = "c-a",
+    essential = true
+}
+data:extend({compsci_tech})
+
+
 -- ╒═════════╗   ╒════════╗  ╒══════════╗  ╒════════╗       ╒═════════╗ ╒═════════╗ ╒══════╗
 -- └┐  ╓───┐ ╚╗  │  ╓──┐  ║  │ ╓─┐  ╓─┐ ║  │  ╓──┐  ║       │  ╓────┐ ║ │  ╓────┐ ║ └─┐  ╓─╜
 --  │  ║   │  ║  │  ║  │  ║  └─╜ │  ║ └─╜  │  ║  │  ║       │  ║    └─╜ │  ║    └─╜   │  ║  
