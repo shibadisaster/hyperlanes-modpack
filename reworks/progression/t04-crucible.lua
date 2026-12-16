@@ -169,6 +169,9 @@ data.raw["technology"]["planet-discovery-crucible"].prerequisites = {"hyperlanes
 data.raw["technology"]["planet-discovery-crucible"].unit.ingredients = utils.t4_sp
 data.raw["technology"]["planet-discovery-crucible"].unit.count = utils.t4_spcost_planet
 
+data.raw["technology"]["planet-discovery-crucible"].essential = true
+data.raw["technology"]["planet-crucible-science-pack"].essential = true
+
 data.raw["technology"]["oil-processing-productivity"].unit.ingredients = utils.t4_sp_crucible
 data.raw["technology"]["oil-processing-productivity"].unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
 
