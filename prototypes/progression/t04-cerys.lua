@@ -91,7 +91,7 @@ local amms = {
         ingredients = utils.t4_sp_cerys,
         time = 60
     },
-    prerequisites = {"planetslib-cerys-cargo-drops"},
+    prerequisites = {"hyperlanes-radiation-science-pack"},
     order = "c-a",
     essential = false
 }
@@ -120,7 +120,7 @@ local elca = {
         ingredients = utils.t4_sp_cerys,
         time = 60
     },
-    prerequisites = {"planetslib-cerys-cargo-drops"},
+    prerequisites = {"hyperlanes-radiation-science-pack"},
     order = "c-a",
     essential = false
 }
@@ -131,7 +131,7 @@ data:extend({elca})
 local usable_cerys_scipack = {
     type = "item",
     name = "hyperlanes-radiation-science-pack",
-    icon = "__cerys-science-edit__/graphics/icon/radiation-science-pack.png",
+    icon = "__hyperlanes-modpack__/graphics/icons/radioactive-science-pack.png",
     icon_size = 64,
     color_hint = { text = "R" },
     weight = 1 * kg,
@@ -180,7 +180,7 @@ local radsci_tech = {
     type = "technology",
     name = "hyperlanes-radiation-science-pack",
     icon_size = 256,
-    icon = "__cerys-science-edit__/graphics/tech/radiation-science-pack.png",
+    icon = "__hyperlanes-modpack__/graphics/technology/radioactive-science-pack.png",
     effects = {
         {
             type = "unlock-recipe",

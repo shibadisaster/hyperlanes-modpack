@@ -164,7 +164,7 @@ local t7_epp = {
         ingredients = utils.t7_sp,
         time = 60
     },
-    prerequisites = {"hyperlanes-t6-epp", "planetaris-refraction-science-pack", "moshine-tech-ai-tier-8"},
+    prerequisites = {"hyperlanes-t6-epp", "planetaris-refraction-science-pack", "hyperlanes-computation-science-pack"},
     order = "c-a",
     essential = true
 }

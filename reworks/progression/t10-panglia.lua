@@ -427,10 +427,10 @@ data.raw["technology"]["panglia_simulation_chamber"].prerequisites = {"panglia_d
 data.raw["technology"]["snouz_better_asteroid_collector"].prerequisites = {"panglia_sentient_processor"}
 
 
-data.raw["technology"]["ipg-interplanetary-power-grid"].prerequisites = {"hyperlanes-victory"}
+data.raw["technology"]["ipg-interplanetary-power-grid"].prerequisites = {"hyperlanes-enlightenment-science-pack"}
 data.raw["technology"]["ipg-interplanetary-power-grid"].unit.ingredients = utils.t10_sp
 data.raw["technology"]["ipg-interplanetary-power-grid"].unit.count = utils.t10_spcost_bigtech
 
-data.raw["technology"]["teleporter"].prerequisites = {"hyperlanes-victory"}
+data.raw["technology"]["teleporter"].prerequisites = {"hyperlanes-enlightenment-science-pack"}
 data.raw["technology"]["teleporter"].unit.ingredients = utils.t10_sp
 data.raw["technology"]["teleporter"].unit.count = utils.t10_spcost_bigtech

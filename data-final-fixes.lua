@@ -25,7 +25,7 @@ data.raw["technology"]["return-inserter"].unit.count = utils.t3_spcost_bigtech
 -- Why (for T6 combo tech)
 data.raw["technology"]["planetaris-hyper-transport-belt"].prerequisites = {
     "planetaris-refraction-science-pack",
-    "moshine-tech-ai-tier-8",
+    "hyperlanes-computation-science-pack",
     "turbo-transport-belt"
 }
 data.raw["technology"]["planetaris-hyper-transport-belt"].unit.ingredients = utils.t7_sp
@@ -69,5 +69,5 @@ data.raw["item"]["datacell-empty-astronomical-data"].icons = {
 
 
 -- Cerysian science pack uses the #NewIcon!
-data.raw["item"]["cerysian-science-pack"].icon = "__hyperlanes-modpack__/graphics/icons/radioactive-science-pack.png"
-data.raw["technology"]["cerysian-science-pack"].icon = "__hyperlanes-modpack__/graphics/technology/radioactive-science-pack.png"
+-- data.raw["item"]["cerysian-science-pack"].icon = "__hyperlanes-modpack__/graphics/icons/radioactive-science-pack.png"
+-- data.raw["technology"]["cerysian-science-pack"].icon = "__hyperlanes-modpack__/graphics/technology/radioactive-science-pack.png"

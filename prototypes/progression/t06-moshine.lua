@@ -187,7 +187,7 @@ local data_analysis_tech = {
             icon_size = 256
         },
         {
-            icon = "__base__/graphics/icons/chemical-science-pack.png",
+            icon = data.raw["item"]["chemical-science-pack"].icon,
             icon_size = 64,
             scale = 1.0
         },
@@ -205,7 +205,7 @@ local data_analysis_tech = {
         ingredients = utils.t6_sp,
         time = 30
     },
-    prerequisites = {"moshine-tech-ai-tier-8"},
+    prerequisites = {"hyperlanes-computation-science-pack"},
     order = "c-a",
     essential = false
 }

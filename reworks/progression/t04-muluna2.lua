@@ -8,7 +8,7 @@ local utils = require("__hyperlanes-modpack__/utils")
 -- Nanofoamed polymers: tech moved to require Cerysian science pack 
 local nanopoly_tech = data.raw["technology"]["muluna-nanofoamed-polymers"]
 table.insert(nanopoly_tech.prerequisites, "battlefield-science-pack")
-table.insert(nanopoly_tech.prerequisites, "cerysian-science-pack")
+table.insert(nanopoly_tech.prerequisites, "hyperlanes-radiation-science-pack")
 table.insert(nanopoly_tech.prerequisites, "planet-crucible-science-pack")
 
 -- Telescope: tech moved to require nanofoamed polymers
@@ -200,7 +200,7 @@ data.raw["technology"]["muluna-asteroid-upcycling"].icons = {
 -- └─────────╜ └─────────╜ └────╜    └────╜ └─────────╜  └─────────╜ └─────────╜
 
 -- Castra + Cerys = lithium-battery
-data.raw["technology"]["lithium-battery"].prerequisites = {"battlefield-science-pack", "planetslib-cerys-cargo-drops"}
+data.raw["technology"]["lithium-battery"].prerequisites = {"battlefield-science-pack", "hyperlanes-radiation-science-pack"}
 data.raw["technology"]["lithium-battery"].unit.ingredients = utils.t4_sp_castra_cerys
 data.raw["technology"]["lithium-battery"].unit.count = utils.t4_spcost_bigtech
 
@@ -223,6 +223,6 @@ data.raw["technology"]["planet-crucible-military-2"].unit.count = utils.t4_spcos
 
 
 -- Cerys + Crucible = planet-crucible-lithium-hydride
-data.raw["technology"]["planet-crucible-lithium-hydride"].prerequisites = {"planetslib-cerys-cargo-drops", "planet-crucible-science-pack"}
+data.raw["technology"]["planet-crucible-lithium-hydride"].prerequisites = {"hyperlanes-radiation-science-pack", "planet-crucible-science-pack"}
 data.raw["technology"]["planet-crucible-lithium-hydride"].unit.ingredients = utils.t4_sp_cerys_crucible
 data.raw["technology"]["planet-crucible-lithium-hydride"].unit.count = utils.t4_spcost_bigtech

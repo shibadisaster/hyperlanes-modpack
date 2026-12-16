@@ -213,7 +213,7 @@ data.raw["recipe"]["cosmic-data-outsignal-creation"].results = {
 -- get it out of my sight
 data.raw["technology"]["sun_heat_cooler_1_tech"].essential = false
 data.raw["technology"]["sun_heat_cooler_2_tech"].essential = false
-data.raw["technology"]["moshine-tech-ai-tier-8"].essential = true
+data.raw["technology"]["moshine-tech-ai-tier-8"].essential = false
 data.raw["technology"]["moshine-tech-ai-tier-10"].essential = true
 
 
@@ -418,7 +418,7 @@ table.insert(data.raw["technology"]["moshine-tech-ai-tier-10"].effects, {
 
 data.raw["technology"]["rigor-module-3"].prerequisites = {
     "planetaris-refraction-science-pack",
-    "moshine-tech-ai-tier-8",
+    "hyperlanes-computation-science-pack",
     "rigor-module-2"
 }
 data.raw["technology"]["rigor-module-3"].unit.ingredients = utils.t7_sp
@@ -428,7 +428,7 @@ data.raw["technology"]["rigor-module-3"].unit.count = utils.t6_spcost_bigtech
 -- Move quality 3 here
 data.raw["technology"]["quality-module-3"].prerequisites = {
     "planetaris-refraction-science-pack",
-    "moshine-tech-ai-tier-8",
+    "hyperlanes-computation-science-pack",
     "quality-module-2"
 }
 data.raw["technology"]["quality-module-3"].unit.ingredients = utils.t6_sp_hyarion_refraction

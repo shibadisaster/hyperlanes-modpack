@@ -379,7 +379,7 @@ local endgame_science_pack_tech = {
     research_trigger = {
         type = "craft-item",
         item = "hyperlanes-enlightened-processor",
-        count = 100
+        count = 20
     },
     prerequisites = {"hyperlanes-victory"},
     order = "c-a",
