@@ -187,7 +187,7 @@ local data_analysis_tech = {
             icon_size = 256
         },
         {
-            icon = data.raw["item"]["chemical-science-pack"].icon,
+            icon = data.raw["item"]["automation-science-pack"].icon,
             icon_size = 64,
             scale = 1.0
         },

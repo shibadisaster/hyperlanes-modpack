@@ -326,6 +326,23 @@ data.raw["recipe"]["ai-trainer"].ingredients = {
 }
 
 
+-- Labs accept new scipack!
+table.insert(
+    data.raw["lab"]["lab"].inputs,
+    "hyperlanes-computation-science-pack"
+)
+
+table.insert(
+    data.raw["lab"]["biolab"].inputs,
+    "hyperlanes-computation-science-pack"
+)
+
+table.insert(
+    data.raw["lab"]["cryolab"].inputs,
+    "hyperlanes-computation-science-pack"
+)
+
+
 
 
 

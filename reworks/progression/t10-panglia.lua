@@ -299,6 +299,23 @@ data.raw["recipe"]["teleporter"].allow_quality = false
 data.raw["recipe"]["teleporter"].categories = {"thinkingbrain"}
 
 
+-- Labs accept new scipack!
+table.insert(
+    data.raw["lab"]["lab"].inputs,
+    "hyperlanes-enlightenment-science-pack"
+)
+
+table.insert(
+    data.raw["lab"]["biolab"].inputs,
+    "hyperlanes-enlightenment-science-pack"
+)
+
+table.insert(
+    data.raw["lab"]["cryolab"].inputs,
+    "hyperlanes-enlightenment-science-pack"
+)
+
+
 -- ╒═════════╗ ╒═════════╗ ╒═════════╗  ╒════════════╗  ╒══════╗ ╒═════════╗      ╒══════╗  ╒════╗   ╒════╗ ╒═════════╗    
 -- │  ╓────┐ ║ │  ╓───┐  ║ │  ╓────┐ ║  │  ╓─┐  ╓─┐  ║  └─┐  ╓─╜ │  ╓────┐ ║      └─┐  ╓─╜  │    ╚╗  └┐  ╓╜ │  ╓────┐ ║    
 -- │  ║    └─╜ │  ║   │  ║ │  ║    └─╜  │  ║ │  ║ │  ║    │  ║   │  ║    └─╜        │  ║    │  ╟┐ ╚╗  │  ║  │  ║    └─╜    

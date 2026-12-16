@@ -76,6 +76,23 @@ data.raw["recipe"]["mixed-oxide-reactor-equipment"].ingredients = {
 }
 
 
+-- Labs accept new scipack!
+table.insert(
+    data.raw["lab"]["lab"].inputs,
+    "hyperlanes-radiation-science-pack"
+)
+
+table.insert(
+    data.raw["lab"]["biolab"].inputs,
+    "hyperlanes-radiation-science-pack"
+)
+
+table.insert(
+    data.raw["lab"]["cryolab"].inputs,
+    "hyperlanes-radiation-science-pack"
+)
+
+
 -- ╒══════════╗ ╒═════════╗ ╒═════════╗ ╒════╗╒════╗ ╒═════════╗
 -- │ ╓─┐  ╓─┐ ║ └┐  ╓───┐ ║ │  ╓────┐ ║ └┐  ╓╜└┐  ╓╜ │  ╓────┐ ║
 -- └─╜ │  ║ └─╜  │  ║   └─╜ │  ║    └─╜  │  ║  │  ║  │  ║    └─╜
