@@ -77,7 +77,7 @@ local level7quality_tech = {
     unit =
     {
         count = utils.t10_spcost_bigtech,
-        ingredients = utils.t10_sp,
+        ingredients = utils.t10_sp_panglia,
         time = 60
     },
     prerequisites = {"hyperlanes-enlightenment-science-pack", "hyperlanes-quality-module-4"},

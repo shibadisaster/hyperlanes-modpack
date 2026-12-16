@@ -88,7 +88,7 @@ local amms = {
     unit =
     {
         count = utils.t4_spcost_tech,
-        ingredients = utils.t4_sp_cerys,
+        ingredients = utils.t4_sp_cerys_radiation,
         time = 60
     },
     prerequisites = {"hyperlanes-radiation-science-pack"},
@@ -117,7 +117,7 @@ local elca = {
     unit =
     {
         count = utils.t4_spcost_tech,
-        ingredients = utils.t4_sp_cerys,
+        ingredients = utils.t4_sp_cerys_radiation,
         time = 60
     },
     prerequisites = {"hyperlanes-radiation-science-pack"},

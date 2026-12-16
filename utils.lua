@@ -587,6 +587,9 @@ utils.t4_sp_cerys = {
     {"space-science-pack", 1},
 }
 
+utils.t4_sp_cerys_radiation = table.deepcopy(utils.t4_sp)
+table.insert(utils.t4_sp_cerys_radiation, {"hyperlanes-radiation-science-pack", 1})
+
 utils.t4_sp_castra = table.deepcopy(utils.t4_sp)
 table.insert(utils.t4_sp_castra, {"battlefield-science-pack", 1})
 
@@ -595,17 +598,20 @@ table.insert(utils.t4_sp_crucible, {"planet-crucible-science-pack", 1})
 
 utils.t4_sp_castra_cerys = table.deepcopy(utils.t4_sp)
 table.insert(utils.t4_sp_castra_cerys, {"battlefield-science-pack", 1})
+table.insert(utils.t4_sp_castra_cerys, {"hyperlanes-radiation-science-pack", 1})
 
 utils.t4_sp_castra_crucible = table.deepcopy(utils.t4_sp)
 table.insert(utils.t4_sp_castra_crucible, {"battlefield-science-pack", 1})
 table.insert(utils.t4_sp_castra_crucible, {"planet-crucible-science-pack", 1})
 
 utils.t4_sp_cerys_crucible = table.deepcopy(utils.t4_sp)
+table.insert(utils.t4_sp_cerys_crucible, {"hyperlanes-radiation-science-pack", 1})
 table.insert(utils.t4_sp_cerys_crucible, {"planet-crucible-science-pack", 1})
 
 utils.t4_sp_premuluna = table.deepcopy(utils.t4_sp)
 table.insert(utils.t4_sp_premuluna, {"battlefield-science-pack", 1})
 table.insert(utils.t4_sp_premuluna, {"planet-crucible-science-pack", 1})
+table.insert(utils.t4_sp_premuluna, {"hyperlanes-radiation-science-pack", 1})
 
 
 
@@ -631,6 +637,7 @@ local t5_sp = {
     {"agricultural-science-pack", 1},
     {"electromagnetic-science-pack", 1},
     {"battlefield-science-pack", 1},
+    {"hyperlanes-radiation-science-pack", 1},
     {"planet-crucible-science-pack", 1},
     {"interstellar-science-pack", 1}
 }
@@ -869,6 +876,7 @@ local t6_sp = {
     {"agricultural-science-pack", 1},
     {"electromagnetic-science-pack", 1},
     {"battlefield-science-pack", 1},
+    {"hyperlanes-radiation-science-pack", 1},
     {"planet-crucible-science-pack", 1},
     {"interstellar-science-pack", 1},
     {"planetaris-compression-science-pack", 1},
@@ -888,6 +896,9 @@ table.insert(utils.t6_sp_hyarion, {"planetaris-polishing-science-pack", 1})
 
 utils.t6_sp_hyarion_refraction = table.deepcopy(utils.t6_sp_hyarion)
 table.insert(utils.t6_sp_hyarion_refraction, {"planetaris-refraction-science-pack", 1})
+
+utils.t6_sp_moshine = table.deepcopy(utils.t6_sp)
+table.insert(utils.t6_sp_moshine, {"hyperlanes-computation-science-pack", 1})
 
 utils.data_analysis_sciences = {
     "automation",
@@ -976,13 +987,15 @@ local t7_sp = {
     {"agricultural-science-pack", 1},
     {"electromagnetic-science-pack", 1},
     {"battlefield-science-pack", 1},
+    {"hyperlanes-radiation-science-pack", 1},
     {"planet-crucible-science-pack", 1},
     {"interstellar-science-pack", 1},
     {"planetaris-compression-science-pack", 1},
     {"biorecycling-science-pack", 1},
     {"acidworking-science-pack", 1},
     {"planetaris-polishing-science-pack", 1},
-    {"planetaris-refraction-science-pack", 1}
+    {"planetaris-refraction-science-pack", 1},
+    {"hyperlanes-computation-science-pack", 1},
 }
 utils.t7_sp = t7_sp
 utils.t7_spcost_epp = 40000
@@ -1020,6 +1033,7 @@ local t8_sp = {
     {"agricultural-science-pack", 1},
     {"electromagnetic-science-pack", 1},
     {"battlefield-science-pack", 1},
+    {"hyperlanes-radiation-science-pack", 1},
     {"planet-crucible-science-pack", 1},
     {"interstellar-science-pack", 1},
     {"planetaris-compression-science-pack", 1},
@@ -1027,6 +1041,7 @@ local t8_sp = {
     {"acidworking-science-pack", 1},
     {"planetaris-polishing-science-pack", 1},
     {"planetaris-refraction-science-pack", 1},
+    {"hyperlanes-computation-science-pack", 1},
     {"cryogenic-science-pack", 1},
     {"hydraulic-science-pack", 1}
 }
@@ -1086,6 +1101,7 @@ local t9_sp = {
     {"agricultural-science-pack", 1},
     {"electromagnetic-science-pack", 1},
     {"battlefield-science-pack", 1},
+    {"hyperlanes-radiation-science-pack", 1},
     {"planet-crucible-science-pack", 1},
     {"interstellar-science-pack", 1},
     {"planetaris-compression-science-pack", 1},
@@ -1093,6 +1109,7 @@ local t9_sp = {
     {"acidworking-science-pack", 1},
     {"planetaris-polishing-science-pack", 1},
     {"planetaris-refraction-science-pack", 1},
+    {"hyperlanes-computation-science-pack", 1},
     {"cryogenic-science-pack", 1},
     {"hydraulic-science-pack", 1},
     {"gas-manipulation-science-pack", 1},
@@ -1133,6 +1150,7 @@ local t10_sp = {
     {"agricultural-science-pack", 1},
     {"electromagnetic-science-pack", 1},
     {"battlefield-science-pack", 1},
+    {"hyperlanes-radiation-science-pack", 1},
     {"planet-crucible-science-pack", 1},
     {"interstellar-science-pack", 1},
     {"planetaris-compression-science-pack", 1},
@@ -1140,6 +1158,7 @@ local t10_sp = {
     {"acidworking-science-pack", 1},
     {"planetaris-polishing-science-pack", 1},
     {"planetaris-refraction-science-pack", 1},
+    {"hyperlanes-computation-science-pack", 1},
     {"cryogenic-science-pack", 1},
     {"hydraulic-science-pack", 1},
     {"gas-manipulation-science-pack", 1},
@@ -1157,6 +1176,8 @@ utils.t10_spcost_bigtech = utils.t10_spcost_tech * 2
 utils.t10_spcost_smalltech = utils.t10_spcost_tech / 2
 
 
+utils.t10_sp_panglia = table.deepcopy(utils.t10_sp)
+table.insert(utils.t10_sp_panglia, {"hyperlanes-enlightenment-science-pack", 1})
 
 
 

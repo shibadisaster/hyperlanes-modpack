@@ -897,7 +897,7 @@ local q4_upcycling_tech = {
     unit =
     {
         count = utils.t6_spcost_bigtech,
-        ingredients = utils.t6_sp_hyarion_refraction,
+        ingredients = utils.t7_sp,
         time = 60
     },
     prerequisites = {"quality-module-3", "hyperlanes-upcycling-q2-to-q3"},
@@ -1128,7 +1128,7 @@ local q7_upcycling_tech = {
     unit =
     {
         count = utils.t10_spcost_bigtech,
-        ingredients = utils.t10_sp,
+        ingredients = utils.t10_sp_panglia,
         time = 60
     },
     prerequisites = {"hyperlanes-ethereal-quality", "hyperlanes-upcycling-q5-to-q6"},
@@ -1299,13 +1299,13 @@ local crushing_science_packs = {
     ["hyperlanes-gleba-asteroid-chunk"] = utils.t3_sp_gleba,
     ["hyperlanes-vulcanus-asteroid-chunk"] = utils.t3_sp_vulcanus,
     ["hyperlanes-castra-asteroid-chunk"] = utils.t4_sp_castra,
-    ["hyperlanes-cerys-asteroid-chunk"] = utils.t4_sp_cerys,
+    ["hyperlanes-cerys-asteroid-chunk"] = utils.t4_sp_cerys_radiation,
     ["hyperlanes-crucible-asteroid-chunk"] = utils.t4_sp_crucible,
     ["hyperlanes-arig-asteroid-chunk"] = utils.t5_sp_arig,
     ["hyperlanes-muria-asteroid-chunk"] = utils.t5_sp_muria,
     ["hyperlanes-rubia-asteroid-chunk"] = utils.t5_sp_rubia,
     ["bismuth-asteroid-chunk"] = nil,
-    ["hyperlanes-moshine-asteroid-chunk"] = utils.t6_sp,
+    ["hyperlanes-moshine-asteroid-chunk"] = utils.t6_sp_moshine,
     ["hyperlanes-aquilo-asteroid-chunk"] = utils.t7_sp_aquilo,
     ["hyperlanes-maraxsis-asteroid-chunk"] = utils.t7_sp_maraxsis,
     ["hyperlanes-paracelsin-asteroid-chunk"] = utils.t8_sp_paracelsin,
@@ -1340,7 +1340,7 @@ local advanced_crushing_science_packs = {
     ["hyperlanes-fulgora-asteroid-chunk"] = utils.t5_sp_arig,
     ["hyperlanes-gleba-asteroid-chunk"] = utils.t5_sp_muria,
     ["hyperlanes-vulcanus-asteroid-chunk"] = utils.t5_sp_rubia,
-    ["hyperlanes-castra-asteroid-chunk"] = utils.t6_sp,
+    ["hyperlanes-castra-asteroid-chunk"] = utils.t6_sp_moshine,
     ["hyperlanes-cerys-asteroid-chunk"] = utils.t6_sp_hyarion_refraction,
     ["hyperlanes-crucible-asteroid-chunk"] = utils.t6_sp_hyarion_refraction,
     ["hyperlanes-arig-asteroid-chunk"] = utils.t7_sp_maraxsis,
@@ -1354,7 +1354,7 @@ local advanced_crushing_science_packs = {
     ["hyperlanes-tellus-asteroid-chunk"] = utils.t9_sp_carna,
     ["hyperlanes-vesta-asteroid-chunk"] = utils.t9_sp_carna,
     ["hyperlanes-carna-asteroid-chunk"] = utils.t10_sp,
-    ["hyperlanes-panglia-asteroid-chunk"] = utils.t10_sp
+    ["hyperlanes-panglia-asteroid-chunk"] = utils.t10_sp_panglia
 }
 
 local advanced_crushing_science_costs = {

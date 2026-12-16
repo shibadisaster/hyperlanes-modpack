@@ -108,3 +108,8 @@ data.raw["technology"]["moon-discovery-cerys"].unit.count = utils.t4_spcost_plan
 data.raw["technology"]["planetslib-cerys-cargo-drops"].essential = false
 
 data.raw["technology"]["cerys-overclock-module"].prerequisites = {"hyperlanes-radiation-science-pack"}
+data.raw["technology"]["cerys-overclock-module"].unit.ingredients = utils.t4_sp_cerys_radiation
+data.raw["technology"]["cerys-overclock-module"].unit.count = utils.t4_spcost_bigtech
+
+data.raw["technology"]["cerys-radioactive-module"].unit.ingredients = utils.t4_sp_cerys_radiation
+data.raw["technology"]["cerys-radioactive-module"].unit.count = utils.t4_spcost_bigtech

@@ -202,7 +202,7 @@ local data_analysis_tech = {
     unit =
     {
         count = utils.t6_spcost_bigtech * 2,
-        ingredients = utils.t6_sp,
+        ingredients = utils.t6_sp_moshine,
         time = 30
     },
     prerequisites = {"hyperlanes-computation-science-pack"},

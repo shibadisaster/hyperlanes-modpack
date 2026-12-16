@@ -448,7 +448,7 @@ data.raw["technology"]["quality-module-3"].prerequisites = {
     "hyperlanes-computation-science-pack",
     "quality-module-2"
 }
-data.raw["technology"]["quality-module-3"].unit.ingredients = utils.t6_sp_hyarion_refraction
+data.raw["technology"]["quality-module-3"].unit.ingredients = utils.t7_sp
 data.raw["technology"]["quality-module-3"].unit.count = utils.t6_spcost_bigtech
 table.insert(
     data.raw["technology"]["quality-module-3"].effects,
