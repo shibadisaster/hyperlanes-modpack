@@ -66,3 +66,8 @@ data.raw["item"]["datacell-empty-astronomical-data"].icons = {
 -- for index, category_name in ipairs(utils.launch_categories) do
 --     data.raw["technology"]["hyperlanes-launching-" .. category_name].icons[2].icon = data.raw["item"]["yeet-" .. utils.resources_to_launch[category_name]].icon
 -- end
+
+
+-- Cerysian science pack uses the #NewIcon!
+data.raw["item"]["cerysian-science-pack"].icon = "__hyperlanes-modpack__/graphics/icons/radioactive-science-pack.png"
+data.raw["technology"]["cerysian-science-pack"].icon = "__hyperlanes-modpack__/graphics/technology/radioactive-science-pack.png"

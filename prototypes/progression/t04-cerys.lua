@@ -1,4 +1,6 @@
 local utils = require("__hyperlanes-modpack__/utils")
+local item_tints = require("__base__.prototypes.item-tints")
+local item_sounds = require("__base__.prototypes.item_sounds")
 
 
 -- Make lithium brine barrelable
@@ -123,3 +125,23 @@ local elca = {
     essential = false
 }
 data:extend({elca})
+
+
+-- Usable Cerys science pack
+local usable_cerys_scipack = {
+    type = "item",
+    name = "hyperlanes-usable-cerysian-science-pack",
+    icon = "__cerys-science-edit__/graphics/icon/radiation-science-pack.png",
+    icon_size = 64,
+    color_hint = { text = "R" },
+    weight = 1 * kg,
+    subgroup = "science-pack",
+    order = "a[automation-science-pack]-b[cerysian-science-pack]",
+    default_import_location = "cerys",
+    inventory_move_sound = item_sounds.science_inventory_move,
+    pick_sound = item_sounds.science_inventory_pickup,
+    drop_sound = item_sounds.science_inventory_move,
+    stack_size = 200,
+    random_tint_color = item_tints.bluish_science
+}
+data:extend({usable_cerys_scipack})
