@@ -71,3 +71,7 @@ data.raw["item"]["datacell-empty-astronomical-data"].icons = {
 -- Cerysian science pack uses the #NewIcon!
 -- data.raw["item"]["cerysian-science-pack"].icon = "__hyperlanes-modpack__/graphics/icons/radioactive-science-pack.png"
 -- data.raw["technology"]["cerysian-science-pack"].icon = "__hyperlanes-modpack__/graphics/technology/radioactive-science-pack.png"
+
+
+-- Arig stop it
+data.raw["technology"]["promethium-science-pack"].prerequisites = {"hyperlanes-time-crystal"}

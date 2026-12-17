@@ -188,9 +188,8 @@ local radsci_tech = {
         }
     },
     research_trigger = {
-        type = "craft-item",
-        item = "raw-fish",
-        count = 100
+        type = "craft-fluid",
+        fluid = "mixed-oxide-waste-solution"
     },
     prerequisites = {"planetslib-cerys-cargo-drops"},
     order = "c-a",

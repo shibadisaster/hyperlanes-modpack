@@ -229,36 +229,37 @@ utils.science_enlightenment_noun = {
     ["hyperlanes-enlightenment-science-pack"] = "enlightenment",
 }
 
-utils.progression_sciences = {
-    "automation-science-pack",
-    "logistic-science-pack",
-    "military-science-pack",
-    "chemical-science-pack",
-    "production-science-pack",
-    "utility-science-pack",
-    "space-science-pack",
-    "metallurgic-science-pack",
-    "agricultural-science-pack",
-    "electromagnetic-science-pack",
-    "battlefield-science-pack",
-    "hyperlanes-radiation-science-pack",
-    "planet-crucible-science-pack",
-    "interstellar-science-pack",
-    "planetaris-compression-science-pack",
-    "biorecycling-science-pack",
-    "acidworking-science-pack",
-    "planetaris-polishing-science-pack",
-    "planetaris-refraction-science-pack",
-    "hyperlanes-computation-science-pack",
-    "cryogenic-science-pack",
-    "hydraulic-science-pack",
-    "gas-manipulation-science-pack",
-    "planetaris-bioengineering-science-pack",
-    "planetaris-pathological-science-pack",
-    "galvanization-science-pack",
-    "carnal-science-pack",
-    "promethium-science-pack"
-}
+-- this list genuinely is not used for anything
+-- utils.progression_sciences = {
+--     "automation-science-pack",
+--     "logistic-science-pack",
+--     "military-science-pack",
+--     "chemical-science-pack",
+--     "production-science-pack",
+--     "utility-science-pack",
+--     "space-science-pack",
+--     "metallurgic-science-pack",
+--     "agricultural-science-pack",
+--     "electromagnetic-science-pack",
+--     "battlefield-science-pack",
+--     "hyperlanes-radiation-science-pack",
+--     "planet-crucible-science-pack",
+--     "interstellar-science-pack",
+--     "planetaris-compression-science-pack",
+--     "biorecycling-science-pack",
+--     "acidworking-science-pack",
+--     "planetaris-polishing-science-pack",
+--     "planetaris-refraction-science-pack",
+--     "hyperlanes-computation-science-pack",
+--     "cryogenic-science-pack",
+--     "hydraulic-science-pack",
+--     "gas-manipulation-science-pack",
+--     "planetaris-bioengineering-science-pack",
+--     "planetaris-pathological-science-pack",
+--     "galvanization-science-pack",
+--     "carnal-science-pack",
+--     "promethium-science-pack"
+-- }
 
 utils.all_sciences = {
     "automation-science-pack",
@@ -894,7 +895,7 @@ utils.t6_spcost_smalltech = utils.t6_spcost_tech / 2
 utils.t6_sp_hyarion = table.deepcopy(utils.t6_sp)
 table.insert(utils.t6_sp_hyarion, {"planetaris-polishing-science-pack", 1})
 
-utils.t6_sp_hyarion_refraction = table.deepcopy(utils.t6_sp_hyarion)
+utils.t6_sp_hyarion_refraction = table.deepcopy(utils.t6_sp)
 table.insert(utils.t6_sp_hyarion_refraction, {"planetaris-refraction-science-pack", 1})
 
 utils.t6_sp_moshine = table.deepcopy(utils.t6_sp)
@@ -919,13 +920,13 @@ utils.data_analysis_sciences = {
     "acidworking",
     "biorecycling",
     "rubia-biofusion",
-    "planetaris-polishing",
+    -- "planetaris-polishing",
     "planetaris-refraction",
     "hyperlanes-computation",
     "cryogenic",
     "hydraulic",
     "galvanization",
-    "planetaris-bioengineering",
+    -- "planetaris-bioengineering",
     "planetaris-pathological",
     "gas-manipulation",
     "carnal",
@@ -993,7 +994,6 @@ local t7_sp = {
     {"planetaris-compression-science-pack", 1},
     {"biorecycling-science-pack", 1},
     {"acidworking-science-pack", 1},
-    {"planetaris-polishing-science-pack", 1},
     {"planetaris-refraction-science-pack", 1},
     {"hyperlanes-computation-science-pack", 1},
 }
@@ -1039,7 +1039,6 @@ local t8_sp = {
     {"planetaris-compression-science-pack", 1},
     {"biorecycling-science-pack", 1},
     {"acidworking-science-pack", 1},
-    {"planetaris-polishing-science-pack", 1},
     {"planetaris-refraction-science-pack", 1},
     {"hyperlanes-computation-science-pack", 1},
     {"cryogenic-science-pack", 1},
@@ -1058,7 +1057,7 @@ table.insert(utils.t8_sp_paracelsin, {"galvanization-science-pack", 1})
 utils.t8_sp_tellus = table.deepcopy(utils.t8_sp)
 table.insert(utils.t8_sp_tellus, {"planetaris-bioengineering-science-pack", 1})
 
-utils.t8_sp_tellus_pathological = table.deepcopy(utils.t8_sp_tellus)
+utils.t8_sp_tellus_pathological = table.deepcopy(utils.t8_sp)
 table.insert(utils.t8_sp_tellus_pathological, {"planetaris-pathological-science-pack", 1})
 
 utils.t8_sp_vesta = table.deepcopy(utils.t8_sp)
@@ -1066,7 +1065,6 @@ table.insert(utils.t8_sp_vesta, {"gas-manipulation-science-pack", 1})
 
 utils.t8_sp_paracelsin_tellus = table.deepcopy(utils.t8_sp)
 table.insert(utils.t8_sp_paracelsin_tellus, {"galvanization-science-pack", 1})
-table.insert(utils.t8_sp_paracelsin_tellus, {"planetaris-bioengineering-science-pack", 1})
 table.insert(utils.t8_sp_paracelsin_tellus, {"planetaris-pathological-science-pack", 1})
 
 utils.t8_sp_paracelsin_vesta = table.deepcopy(utils.t8_sp)
@@ -1074,7 +1072,6 @@ table.insert(utils.t8_sp_paracelsin_vesta, {"galvanization-science-pack", 1})
 table.insert(utils.t8_sp_paracelsin_vesta, {"gas-manipulation-science-pack", 1})
 
 utils.t8_sp_tellus_vesta = table.deepcopy(utils.t8_sp)
-table.insert(utils.t8_sp_tellus_vesta, {"planetaris-bioengineering-science-pack", 1})
 table.insert(utils.t8_sp_tellus_vesta, {"planetaris-pathological-science-pack", 1})
 table.insert(utils.t8_sp_tellus_vesta, {"gas-manipulation-science-pack", 1})
 
@@ -1107,13 +1104,11 @@ local t9_sp = {
     {"planetaris-compression-science-pack", 1},
     {"biorecycling-science-pack", 1},
     {"acidworking-science-pack", 1},
-    {"planetaris-polishing-science-pack", 1},
     {"planetaris-refraction-science-pack", 1},
     {"hyperlanes-computation-science-pack", 1},
     {"cryogenic-science-pack", 1},
     {"hydraulic-science-pack", 1},
     {"gas-manipulation-science-pack", 1},
-    {"planetaris-bioengineering-science-pack", 1},
     {"planetaris-pathological-science-pack", 1},
     {"galvanization-science-pack", 1},
 }
@@ -1156,13 +1151,11 @@ local t10_sp = {
     {"planetaris-compression-science-pack", 1},
     {"biorecycling-science-pack", 1},
     {"acidworking-science-pack", 1},
-    {"planetaris-polishing-science-pack", 1},
     {"planetaris-refraction-science-pack", 1},
     {"hyperlanes-computation-science-pack", 1},
     {"cryogenic-science-pack", 1},
     {"hydraulic-science-pack", 1},
     {"gas-manipulation-science-pack", 1},
-    {"planetaris-bioengineering-science-pack", 1},
     {"planetaris-pathological-science-pack", 1},
     {"galvanization-science-pack", 1},
     {"carnal-science-pack", 1},

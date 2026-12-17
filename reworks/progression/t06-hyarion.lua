@@ -296,6 +296,22 @@ data.raw["technology"]["planetaris-polishing"].research_trigger = {
 }
 
 
+-- Refraction science pack telescopes from Polishing science pack
+data.raw["recipe"]["planetaris-refraction-science-pack"].ingredients = {
+    {type = "item", name = "planetaris-polishing-science-pack", amount = 1},
+    {type = "item", name = "planetaris-simulating-unit", amount = 2},
+    {type = "item", name = "planetaris-nanoscale-lens", amount = 2},
+    {type = "item", name = "planetaris-ruby-laser", amount = 2},
+    {type = "item", name = "planetaris-beryllium-nitride", amount = 2},
+    {type = "fluid", name = "planetaris-pure-light", amount = 2},
+}
+
+data.raw["recipe"]["planetaris-refraction-science-pack"].results = {
+    {type = "item", name = "planetaris-refraction-science-pack", amount = 2},
+}
+
+
+
 -- ╒══════════╗ ╒═════════╗ ╒═════════╗ ╒════╗╒════╗ ╒═════════╗
 -- │ ╓─┐  ╓─┐ ║ └┐  ╓───┐ ║ │  ╓────┐ ║ └┐  ╓╜└┐  ╓╜ │  ╓────┐ ║
 -- └─╜ │  ║ └─╜  │  ║   └─╜ │  ║    └─╜  │  ║  │  ║  │  ║    └─╜

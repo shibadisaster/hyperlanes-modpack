@@ -156,10 +156,10 @@ local enlightenment_recipe = {
     enabled = false,
     ingredients =
     {
-        {type = "item", name = "hyperlanes-enlightened-processor-step-28", amount = 1},
-        {type = "item", name = "datacell-cosmic-data", amount = 10000},
+        {type = "item", name = "hyperlanes-enlightened-processor-step-11", amount = 1},
+        {type = "item", name = "datacell-cosmic-data", amount = 500},
     },
-    energy_required = 300.0,
+    energy_required = 250.0,
     results = {
         {type = "item", name = "hyperlanes-enlightened-processor", amount = 1, ignored_by_productivity = 1},
     },

@@ -236,6 +236,18 @@ data.raw["recipe"]["planetaris-preservation-unit"].ingredients = {
 }
 
 
+-- Pathological science pack telescopes from Bioengineering science pack
+data.raw["recipe"]["planetaris-pathological-science-pack"].ingredients = {
+    {type = "item", name = "planetaris-bioengineering-science-pack", amount = 1},
+    {type = "item", name = "nutrients", amount = 5},
+    {type = "item", name = "planetaris-parasite-nest", amount = 1},
+    {type = "item", name = "planetaris-carbolyte-bacteria", amount = 1},
+    {type = "item", name = "planetaris-fulgoran-bacteria", amount = 1},
+    {type = "item", name = "planetaris-arigian-bacteria", amount = 1},
+    {type = "item", name = "planetaris-unstable-bacteria", amount = 1},
+}
+
+
 
 -- ╒══════════╗ ╒═════════╗ ╒═════════╗ ╒════╗╒════╗ ╒═════════╗
 -- │ ╓─┐  ╓─┐ ║ └┐  ╓───┐ ║ │  ╓────┐ ║ └┐  ╓╜└┐  ╓╜ │  ╓────┐ ║
