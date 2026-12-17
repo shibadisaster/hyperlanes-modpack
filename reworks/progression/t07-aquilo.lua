@@ -177,6 +177,7 @@ table.insert(data.raw["technology"]["quantum-processor"].effects, {
 data.raw["technology"]["quantum-processor"].unit.ingredients = utils.t7_sp_aquilo
 data.raw["technology"]["quantum-processor"].unit.count = utils.t7_spcost_tech
 
+data.raw["technology"]["cerys-radiative-heaters"].unit.ingredients = utils.t7_sp_aquilo
 data.raw["technology"]["cerys-radiative-heaters"].unit.count = utils.t7_spcost_smalltech
 
 data.raw["technology"]["rocket-part-productivity-aquilo"].unit.ingredients = utils.t7_sp_aquilo

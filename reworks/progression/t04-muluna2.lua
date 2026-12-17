@@ -212,6 +212,9 @@ data.raw["technology"]["battery-mk3-equipment"].prerequisites = {"lithium-batter
 data.raw["technology"]["battery-mk3-equipment"].unit.ingredients = utils.t4_sp_castra_cerys
 data.raw["technology"]["battery-mk3-equipment"].unit.count = utils.t4_spcost_bigtech
 
+data.raw["technology"]["jammed-data-collector"].unit.ingredients = utils.t4_sp_castra_cerys
+data.raw["technology"]["jammed-data-collector"].unit.count = utils.t4_spcost_bigtech
+
 
 -- Castra + Crucible = planet-crucible-military
 data.raw["technology"]["planet-crucible-military"].prerequisites = {"battlefield-science-pack", "planet-crucible-science-pack"}

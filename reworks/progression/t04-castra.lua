@@ -86,3 +86,21 @@ data.raw["technology"]["refined-flammables-7"].unit.ingredients = utils.t4_sp_ca
 data.raw["technology"]["physical-ammo-productivity"].prerequisites = {"battlefield-science-pack"}
 data.raw["technology"]["physical-ammo-productivity"].unit.ingredients = utils.t4_sp_castra
 data.raw["technology"]["physical-ammo-productivity"].unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
+
+data.raw["technology"]["engine-productivity"].unit.ingredients = utils.t4_sp_castra
+data.raw["technology"]["engine-productivity"].unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
+
+data.raw["technology"]["jammer-radar"].unit.ingredients = utils.t4_sp_castra
+data.raw["technology"]["jammer-radar"].unit.count = utils.t4_spcost_bigtech
+
+data.raw["technology"]["explosive-ammo-productivity"].unit.ingredients = utils.t4_sp_castra
+data.raw["technology"]["explosive-ammo-productivity"].unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
+
+data.raw["technology"]["special-ammo-productivity"].unit.ingredients = utils.t4_sp_castra
+data.raw["technology"]["special-ammo-productivity"].unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
+
+data.raw["technology"]["reverse-cracking"].unit.ingredients = utils.t4_sp_castra
+data.raw["technology"]["reverse-cracking"].unit.count = utils.t4_spcost_bigtech
+
+data.raw["technology"]["military-transport-belt"].unit.ingredients = utils.t4_sp_castra
+data.raw["technology"]["military-transport-belt"].unit.count = utils.t4_spcost_bigtech
