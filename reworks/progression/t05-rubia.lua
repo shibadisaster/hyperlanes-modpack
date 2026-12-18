@@ -72,6 +72,9 @@ data.raw["technology"]["rubia-efficiency-module4"].icon = "__hyperlanes-modpack_
 data.raw["technology"]["craptonite-processing"].icon = "__hyperlanes-modpack__/graphics/technology/biorecycling-science-pack.png"
 
 
+-- Redesign biorecycling science pack
+data.raw["item"]["biorecycling-science-pack"].icon = "__hyperlanes-modpack__/graphics/icons/biorecycling-science-pack.png"
+
 
 -- ╒══════════╗ ╒═════════╗ ╒═════════╗ ╒════╗╒════╗ ╒═════════╗
 -- │ ╓─┐  ╓─┐ ║ └┐  ╓───┐ ║ │  ╓────┐ ║ └┐  ╓╜└┐  ╓╜ │  ╓────┐ ║

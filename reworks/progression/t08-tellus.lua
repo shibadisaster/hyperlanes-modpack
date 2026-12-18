@@ -248,6 +248,10 @@ data.raw["recipe"]["planetaris-pathological-science-pack"].ingredients = {
 }
 
 
+-- Pathological science pack retexture
+data.raw["item"]["planetaris-pathological-science-pack"].icon = "__hyperlanes-modpack__/graphics/icons/pathological-science-pack.png"
+data.raw["technology"]["planetaris-pathological-science-pack"].icon = "__hyperlanes-modpack__/graphics/technology/pathological-science-pack.png"
+
 
 -- ╒══════════╗ ╒═════════╗ ╒═════════╗ ╒════╗╒════╗ ╒═════════╗
 -- │ ╓─┐  ╓─┐ ║ └┐  ╓───┐ ║ │  ╓────┐ ║ └┐  ╓╜└┐  ╓╜ │  ╓────┐ ║
