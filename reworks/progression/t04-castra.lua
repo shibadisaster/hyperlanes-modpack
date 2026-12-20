@@ -33,6 +33,47 @@ data.raw["recipe"]["lithium-battery"].ingredients = {
 data.raw["recipe"]["lithium-battery"].categories = {"electromagnetics"}
 
 
+-- Piercing rounds catalyzing
+data.raw["recipe"]["piercing-rounds-catalyzing"].ingredients = {
+    {type = "item", name = "copper-plate", amount = 2},
+    {type = "item", name = "nickel-plate", amount = 3},
+    {type = "item", name = "firearm-magazine", amount = 1},
+}
+
+data.raw["recipe"]["piercing-rounds-catalyzing"].results = {
+    {type = "item", name = "piercing-rounds-magazine", amount = 1, quality_change = 1},
+}
+
+
+-- Military belts
+data.raw["recipe"]["military-transport-belt"].ingredients = {
+    {type = "item", name = "express-transport-belt", amount = 1},
+    {type = "item", name = "nickel-plate", amount = 10},
+    {type = "item", name = "castra-data", amount = 2},
+    {type = "fluid", name = "lubricant", amount = 10},
+}
+
+data.raw["recipe"]["military-transport-belt"].results = {
+    {type = "item", name = "military-transport-belt", amount = 1},
+}
+
+-- data.raw["transport-belt"]["military-transport-belt"].speed = 60.0 / 480.0
+
+data.raw["recipe"]["military-underground-belt"].ingredients = {
+    {type = "item", name = "express-underground-belt", amount = 2},
+    {type = "item", name = "nickel-plate", amount = 20},
+    {type = "item", name = "castra-data", amount = 4},
+    {type = "fluid", name = "lubricant", amount = 10},
+}
+
+data.raw["recipe"]["military-splitter"].ingredients = {
+    {type = "item", name = "express-splitter", amount = 1},
+    {type = "item", name = "processing-unit", amount = 2},
+    {type = "item", name = "nickel-plate", amount = 8},
+    {type = "item", name = "castra-data", amount = 4},
+    {type = "fluid", name = "lubricant", amount = 20},
+}
+
 
 -- ╒══════════╗ ╒═════════╗ ╒═════════╗ ╒════╗╒════╗ ╒═════════╗
 -- │ ╓─┐  ╓─┐ ║ └┐  ╓───┐ ║ │  ╓────┐ ║ └┐  ╓╜└┐  ╓╜ │  ╓────┐ ║
