@@ -887,9 +887,7 @@ local science_prod_bonuses = {
         "planet-crucible-hydrogen-remetallization"
     },
     ["interstellar"] = {
-        0.025,
-        "muluna-microcellular-plastic",
-
+        0.050,
         "muluna-telescope-observation-nauvis",
         "muluna-telescope-observation-vulcanus",
         "muluna-telescope-observation-gleba",

@@ -76,6 +76,11 @@ data.raw["technology"]["craptonite-processing"].icon = "__hyperlanes-modpack__/g
 data.raw["item"]["biorecycling-science-pack"].icon = "__hyperlanes-modpack__/graphics/icons/biorecycling-science-pack.png"
 
 
+-- Fix weight of biorecycling science pack for consistency
+data.raw["item"]["biorecycling-science-pack"].weight = 1 * kg
+
+
+
 -- ╒══════════╗ ╒═════════╗ ╒═════════╗ ╒════╗╒════╗ ╒═════════╗
 -- │ ╓─┐  ╓─┐ ║ └┐  ╓───┐ ║ │  ╓────┐ ║ └┐  ╓╜└┐  ╓╜ │  ╓────┐ ║
 -- └─╜ │  ║ └─╜  │  ║   └─╜ │  ║    └─╜  │  ║  │  ║  │  ║    └─╜

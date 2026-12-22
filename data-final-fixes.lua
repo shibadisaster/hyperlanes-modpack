@@ -75,3 +75,30 @@ data.raw["item"]["datacell-empty-astronomical-data"].icons = {
 
 -- Arig stop it
 data.raw["technology"]["promethium-science-pack"].prerequisites = {"hyperlanes-time-crystal"}
+
+
+-- Thruster fuel productivity affects plasmafuel and fluorofuel
+data.raw["technology"]["thruster-fuel-productivity"].effects = data.raw["technology"]["thruster-fuel-productivity"].effects or {}
+
+table.insert(
+    data.raw["technology"]["thruster-fuel-productivity"].effects,
+    {
+        type = "change-recipe-productivity",
+        recipe = "plasmafuel",
+        change = 0.10
+    }
+)
+
+-- table.insert(data.raw["technology"]["hyperlanes-upcycling-q2-to-q3"].effects, {
+--     type = "unlock-recipe",
+--     recipe = asteroid_name .. "-upcycling-q2-to-q3"
+-- })
+
+table.insert(
+    data.raw["technology"]["thruster-fuel-productivity"].effects,
+    {
+        type = "change-recipe-productivity",
+        recipe = "fluorofuel",
+        change = 0.10
+    }
+)

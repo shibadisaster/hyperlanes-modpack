@@ -51,3 +51,39 @@ local sealant_tech = {
     essential = false
 }
 data:extend({sealant_tech})
+
+
+local bfuel_barreling_tech = {
+    type = "technology",
+    name = "hyperlanes-booster-fuel-barreling",
+    icon_size = 256,
+    icon = "__hyperlanes-modpack__/graphics/technology/tech-placeholder.png",
+    effects = {
+        {
+            type = "unlock-recipe",
+            recipe = "planet-crucible-thruster-fuel-barrel"
+        },
+        {
+            type = "unlock-recipe",
+            recipe = "empty-planet-crucible-thruster-fuel-barrel"
+        },
+        {
+            type = "unlock-recipe",
+            recipe = "planet-crucible-thruster-oxidizer-barrel"
+        },
+        {
+            type = "unlock-recipe",
+            recipe = "empty-planet-crucible-thruster-oxidizer-barrel"
+        },
+    },
+    unit =
+    {
+        count = utils.t5_spcost_bigtech,
+        ingredients = utils.t5_sp_arig,
+        time = 60
+    },
+    prerequisites = {"planetaris-compression-science"},
+    order = "c-a",
+    essential = false
+}
+data:extend({bfuel_barreling_tech})

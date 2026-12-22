@@ -190,6 +190,42 @@ data.raw["technology"]["muluna-asteroid-upcycling"].icons = {
 }
 
 
+-- Make all fuels/oxys unbarrelable UNTIL their research is unlocked
+local new_effects = {}
+for i, effect in ipairs(data.raw["technology"]["fluid-handling"].effects) do
+    if effect.type == "unlock-recipe" then
+        local carried_over = true
+
+        if string.find(effect.recipe, "thruster-fuel", 1, true) then carried_over = false end
+        if string.find(effect.recipe, "thruster-oxidizer", 1, true) then carried_over = false end
+        if string.find(effect.recipe, "plasmafuel", 1, true) then carried_over = false end
+        if string.find(effect.recipe, "fluorofuel", 1, true) then carried_over = false end
+
+        if carried_over then
+            table.insert(new_effects, effect)
+        end
+    end
+end
+data.raw["technology"]["fluid-handling"].effects = new_effects
+
+data.raw["recipe"]["thruster-fuel-barrel"].enabled = false
+data.raw["recipe"]["thruster-oxidizer-barrel"].enabled = false
+data.raw["recipe"]["planet-crucible-thruster-fuel-barrel"].enabled = false
+data.raw["recipe"]["planet-crucible-thruster-oxidizer-barrel"].enabled = false
+data.raw["recipe"]["fluorofuel-barrel"].enabled = false
+data.raw["recipe"]["plasmafuel-barrel"].enabled = false
+
+data.raw["recipe"]["empty-thruster-fuel-barrel"].enabled = false
+data.raw["recipe"]["empty-thruster-oxidizer-barrel"].enabled = false
+data.raw["recipe"]["empty-planet-crucible-thruster-fuel-barrel"].enabled = false
+data.raw["recipe"]["empty-planet-crucible-thruster-oxidizer-barrel"].enabled = false
+data.raw["recipe"]["empty-fluorofuel-barrel"].enabled = false
+data.raw["recipe"]["empty-plasmafuel-barrel"].enabled = false
+
+
+
+
+
 -- ╒═════════╗ ╒═════════╗  ╒════════════╗  ╒═════════╗  ╒═════════╗ ╒═════════╗
 -- │  ╓────┐ ║ │  ╓───┐  ║  │  ╓─┐  ╓─┐  ║  └┐  ╓───┐ ╚╗ │  ╓───┐  ║ │  ╓────┐ ║
 -- │  ║    └─╜ │  ║   │  ║  │  ║ │  ║ │  ║   │  ║   │  ║ │  ║   │  ║ │  ║    └─╜
