@@ -2,6 +2,9 @@
 local utils = require("__hyperlanes-modpack__/utils")
 
 
+require("reworks.rocket-component-bonuses")
+
+
 -- Arig + Muria combo tech
 data.raw["technology"]["long-stack-inserter"].prerequisites = {
     "planetaris-silica-processing",

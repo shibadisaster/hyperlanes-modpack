@@ -15,7 +15,7 @@ data.raw["recipe"]["promethium-science-pack"].ingredients = {
     {type = "item", name = "datacell-cosmic-data", amount = 1},
     {type = "item", name = "quantum-processor", amount = 1, quality_min = "rare"},
     {type = "item", name = "rubia-biofusion-science-pack", amount = 1, quality_min = "legendary"},
-    {type = "item", name = "promethium-asteroid-chunk", amount = 25},
+    {type = "item", name = "promethium-asteroid-chunk", amount = 5},
     {type = "item", name = "hyperlanes-time-crystal-a", amount = 1},
     {type = "item", name = "hyperlanes-unstable-substrate", amount = 1},
 }

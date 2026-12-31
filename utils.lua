@@ -444,6 +444,75 @@ utils.upcyclable_asteroids = {
     "hyperlanes-panglia-asteroid-chunk",
 }
 
+-- This only considers the recipes that lead to the *final* science pack in the form that they are usually transported in (e.g. only recipes that make Pathological science are affected and not Bioengineering science, and this includes inert Acidworking science rather than active Acidworking science)
+utils.science_recipes = {
+    "automation-science-pack",
+    "maraxsis-deepsea-research-automation-science-pack",
+
+    "logistic-science-pack",
+    "maraxsis-deepsea-research-logistic-science-pack",
+
+    "military-science-pack",
+    "maraxsis-deepsea-research-military-science-pack",
+
+    "chemical-science-pack",
+    "maraxsis-deepsea-research-chemical-science-pack",
+
+    "space-science-pack",
+    "cerys-space-science-pack-from-methane-ice",
+    "space-science-pack-muluna",
+    "planetaris-space-science-pack",
+
+    "production-science-pack",
+    "maraxsis-deepsea-research-production-science-pack",
+
+    "utility-science-pack",
+    "rubia-bio-utility-science-pack",
+    "maraxsis-deepsea-research-utility-science-pack",
+
+    "metallurgic-science-pack",
+
+    "agricultural-science-pack",
+
+    "electromagnetic-science-pack",
+
+    "battlefield-science-pack",
+
+    "hyperlanes-radiation-science-pack",
+
+    "planet-crucible-science-pack",
+
+    "interstellar-science-pack",
+
+    "planetaris-compression-science-pack",
+
+    "biorecycling-science-pack",
+
+    "rubia-biofusion-science-pack",
+
+    "inert-acidworking-science-pack",
+
+    "planetaris-refraction-science-pack",
+
+    "hyperlanes-computation-science-pack",
+
+    "cryogenic-science-pack",
+
+    "hydraulic-science-pack",
+
+    "gas-manipulation-science-pack",
+
+    "planetaris-pathological-science-pack",
+
+    "galvanization-science-pack",
+
+    "carnal-science-pack",
+
+    "promethium-science-pack",
+
+    "hyperlanes-enlightenment-science-pack"
+}
+
 
 
 
