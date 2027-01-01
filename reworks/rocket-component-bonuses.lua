@@ -379,9 +379,24 @@ local pa = {
             tint = {0.75, 0.75, 0.75, 0.75},
         },
         {
+            icon = data.raw["technology"]["logistic-science-pack"].icon,
+            icon_size = 256,
+            floating = true,
+            scale = 0.250,
+            shift = {-24, -16}
+        },
+        {
+            icon = data.raw["technology"]["chemical-science-pack"].icon,
+            icon_size = 256,
+            floating = true,
+            scale = 0.250,
+            shift = {24, -16}
+        },
+        {
             icon = data.raw["technology"]["automation-science-pack"].icon,
             icon_size = 256,
-            floating = true
+            floating = true,
+            scale = 0.375
         },
         data.raw["technology"]["steel-plate-productivity"].icons[2]
     },
@@ -423,9 +438,24 @@ local te = {
             tint = {0.75, 0.75, 0.75, 0.75},
         },
         {
+            icon = data.raw["technology"]["logistic-science-pack"].icon,
+            icon_size = 256,
+            floating = true,
+            scale = 0.250,
+            shift = {-24, -16}
+        },
+        {
+            icon = data.raw["technology"]["chemical-science-pack"].icon,
+            icon_size = 256,
+            floating = true,
+            scale = 0.250,
+            shift = {24, -16}
+        },
+        {
             icon = data.raw["technology"]["automation-science-pack"].icon,
             icon_size = 256,
-            floating = true
+            floating = true,
+            scale = 0.375
         },
         data.raw["technology"]["steel-plate-productivity"].icons[2]
     },
@@ -467,9 +497,24 @@ local ve = {
             tint = {0.75, 0.75, 0.75, 0.75},
         },
         {
+            icon = data.raw["technology"]["logistic-science-pack"].icon,
+            icon_size = 256,
+            floating = true,
+            scale = 0.250,
+            shift = {-24, -16}
+        },
+        {
+            icon = data.raw["technology"]["chemical-science-pack"].icon,
+            icon_size = 256,
+            floating = true,
+            scale = 0.250,
+            shift = {24, -16}
+        },
+        {
             icon = data.raw["technology"]["automation-science-pack"].icon,
             icon_size = 256,
-            floating = true
+            floating = true,
+            scale = 0.375
         },
         data.raw["technology"]["steel-plate-productivity"].icons[2]
     },
