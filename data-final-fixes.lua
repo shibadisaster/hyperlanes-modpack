@@ -105,3 +105,38 @@ table.insert(
         change = 0.10
     }
 )
+
+
+-- Fix barreling tech textures
+-- data.raw["technology"]["hyperlanes-fuel-barreling"].icon = nil
+-- data.raw["technology"]["hyperlanes-fuel-barreling"].icon_size = 64
+
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons = table.deepcopy(data.raw["recipe"]["empty-thruster-fuel-barrel"].icons)
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons[1].scale = 4.0
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons[2].scale = 4.0
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons[2].floating = true
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons[3].scale = 4.0
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons[3].floating = true
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons[4].scale = 1.75
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons[4].floating = true
+data.raw["technology"]["hyperlanes-fuel-barreling"].icons[4].shift = {72, 64}
+
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons = table.deepcopy(data.raw["recipe"]["empty-planet-crucible-thruster-fuel-barrel"].icons)
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons[1].scale = 4.0
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons[2].scale = 4.0
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons[2].floating = true
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons[3].scale = 4.0
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons[3].floating = true
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons[4].scale = 1.75
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons[4].floating = true
+data.raw["technology"]["hyperlanes-booster-fuel-barreling"].icons[4].shift = {72, 64}
+
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons = table.deepcopy(data.raw["recipe"]["empty-plasmafuel-barrel"].icons)
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[1].scale = 4.0
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[2].scale = 4.0
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[2].floating = true
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[3].scale = 4.0
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[3].floating = true
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[4].scale = 1.75
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[4].floating = true
+data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[4].shift = {72, 64}

@@ -33,6 +33,15 @@ data.raw["quality"]["legendary"].previous_chain_probability = 0.0
 data.raw["quality"]["mythic"].previous_chain_probability = 0.0
 data.raw["quality"]["ethereal"].previous_chain_probability = 0.0
 
+-- Rework to prevent chained probability increases to make builds forwards-compatible without having to deal with the extra complexity?
+data.raw["quality"]["normal"].chain_probability = 0.0
+data.raw["quality"]["uncommon"].chain_probability = 0.0
+data.raw["quality"]["rare"].chain_probability = 0.0
+data.raw["quality"]["epic"].chain_probability = 0.0
+data.raw["quality"]["legendary"].chain_probability = 0.0
+data.raw["quality"]["mythic"].chain_probability = 0.0
+data.raw["quality"]["ethereal"].chain_probability = 0.0
+
 
 
 -- Quality properties
@@ -67,20 +76,20 @@ data.raw["quality"]["legendary"].default_multiplier = 3.0
 data.raw["quality"]["mythic"].default_multiplier = 3.5
 data.raw["quality"]["ethereal"].default_multiplier = 4.0
 
-data.raw["quality"]["uncommon"].mining_drill_resource_drain_multiplier = 1.0 / 4.0
-data.raw["quality"]["rare"].mining_drill_resource_drain_multiplier = 1.0 / 16.0
-data.raw["quality"]["epic"].mining_drill_resource_drain_multiplier = 1.0 / 64.0
-data.raw["quality"]["legendary"].mining_drill_resource_drain_multiplier = 1.0 / 100.0
-data.raw["quality"]["mythic"].mining_drill_resource_drain_multiplier = 1.0 / 100.0
-data.raw["quality"]["ethereal"].mining_drill_resource_drain_multiplier = 1.0 / 100.0
+data.raw["quality"]["uncommon"].mining_drill_resource_drain_multiplier = 1.0 / 2.0
+data.raw["quality"]["rare"].mining_drill_resource_drain_multiplier = 1.0 / 4.0
+data.raw["quality"]["epic"].mining_drill_resource_drain_multiplier = 1.0 / 8.0
+data.raw["quality"]["legendary"].mining_drill_resource_drain_multiplier = 1.0 / 16.0
+data.raw["quality"]["mythic"].mining_drill_resource_drain_multiplier = 1.0 / 32.0
+data.raw["quality"]["ethereal"].mining_drill_resource_drain_multiplier = 1.0 / 64.0
 
 data.raw["quality"]["broken"].beacon_power_usage_multiplier = 10.0
 data.raw["quality"]["uncommon"].beacon_power_usage_multiplier = 0.8 ^ 1
-data.raw["quality"]["rare"].beacon_module_slots_bonus = 0.8 ^ 2
-data.raw["quality"]["epic"].beacon_module_slots_bonus = 0.8 ^ 3
-data.raw["quality"]["legendary"].beacon_module_slots_bonus = 0.8 ^ 4
-data.raw["quality"]["mythic"].beacon_module_slots_bonus = 0.8 ^ 5
-data.raw["quality"]["ethereal"].beacon_module_slots_bonus = 0.8 ^ 6
+data.raw["quality"]["rare"].beacon_power_usage_multiplier = 0.8 ^ 2
+data.raw["quality"]["epic"].beacon_power_usage_multiplier = 0.8 ^ 3
+data.raw["quality"]["legendary"].beacon_power_usage_multiplier = 0.8 ^ 4
+data.raw["quality"]["mythic"].beacon_power_usage_multiplier = 0.8 ^ 5
+data.raw["quality"]["ethereal"].beacon_power_usage_multiplier = 0.8 ^ 6
 
 data.raw["quality"]["uncommon"].beacon_module_slots_bonus = 0
 data.raw["quality"]["rare"].beacon_module_slots_bonus = 0
