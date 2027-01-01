@@ -148,3 +148,11 @@ data.raw["item"]["acidworking-science-pack"].localised_description = nil
 data.raw["item"]["planetaris-polishing-science-pack"].localised_description = nil
 data.raw["item"]["planetaris-refraction-science-pack"].localised_description = nil
 data.raw["item"]["promethium-science-pack"].localised_description = nil
+
+-- Test/example
+-- data.raw["item"]["steel-plate"].custom_tooltip_fields = {
+--     {
+--         name = "hell",
+--         value = "40.0"
+--     }
+-- }
