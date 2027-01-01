@@ -764,6 +764,56 @@ for index, planet_name in ipairs(utils.planets) do
             allow_decomposition = false
         }
 
+        local astronomical_data = {
+            type = "recipe",
+            name = asteroid_name .. "-to-astronomical-data",
+            localised_name = "[font=moshine-data][color=#FF8080]astronomical.data[/color][/font] from " .. utils.asteroid_prefix_lowercase[asteroid_name] .. " asteroid chunk",
+            enabled = false,
+            -- subgroup = data.raw["recipe"]["muluna-telescope-observation-space-platform"].subgroup,
+            order = "c-a-z-" .. utils.tier_order[utils.planet_tier_associations[planet_name]],
+            icons = {
+                {
+                    icon = "__hyperlanes-modpack__/graphics/icons/empty.png",
+                    icon_size = 64
+                },
+                {
+                    icon = "__muluna-graphics__/graphics/icons/raw-astronomical-data.png",
+                    icon_size = 64,
+                    floating = true,
+                    scale = 0.375,
+                    shift = {-5, 5}
+                },
+                {
+                    icon = asteroid_item_graphics[asteroid_name],
+                    icon_size = 64,
+                    floating = true,
+                    scale = 0.33,
+                    shift = {4, -4}
+                },
+            },
+            ingredients = {
+                {type = "item", name = asteroid_name, amount = 10},
+            },
+            energy_required = 10.0,
+            results = {
+                {
+                    type = "fluid",
+                    name = "muluna-astronomical-data",
+                    amount_min = 0,
+                    amount_max = math.ceil(data_base * (data_req_mult_per_quality ^ 3) * data_req_mult_per_tier ^ (utils.planet_tier_associations[planet_name] - 1))
+                },
+            },
+            main_product = "muluna-astronomical-data",
+            allow_productivity = true,
+            categories = {"muluna-telescope"},
+            auto_recycle = false,
+            allow_decomposition = false
+        }
+
+        table.insert(data.raw["technology"]["muluna-telescope"].effects, {
+            type = "unlock-recipe",
+            recipe = asteroid_name .. "-to-astronomical-data"
+        })
 
         data:extend({
             asteroid_chunk_upcycle_broken_to_normal,
@@ -773,6 +823,7 @@ for index, planet_name in ipairs(utils.planets) do
             asteroid_chunk_upcycle_epic_to_legendary,
             asteroid_chunk_upcycle_legendary_to_mythic,
             asteroid_chunk_upcycle_mythic_to_ethereal,
+            astronomical_data
         })
     end
 end
