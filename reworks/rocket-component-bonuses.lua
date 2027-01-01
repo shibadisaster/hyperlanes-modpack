@@ -4,40 +4,155 @@ local utils = require("__hyperlanes-modpack__/utils")
 -- We do this in data-final-fixes so other mods can inject their prod bonuses into the base tech first
 
 
+-- Change original tech icons
+data.raw["technology"]["low-density-structure-productivity"].icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-vulcanus"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/low-density-structure-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
+
+data.raw["technology"]["processing-unit-productivity"].icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-fulgora"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/processing-unit-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
+
+data.raw["technology"]["rocket-fuel-productivity"].icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-gleba"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/rocket-fuel-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
+
+
+
+
 -- Castra = LDS
-local rocket_component_tech_castra = table.deepcopy(data.raw["technology"]["low-density-structure-productivity"])
-rocket_component_tech_castra.name = "hyperlanes-castra-low-density-structure-productivity"
-rocket_component_tech_castra.prerequisites = {"battlefield-science-pack"}
-rocket_component_tech_castra.unit.ingredients = utils.t4_sp_castra
-rocket_component_tech_castra.unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
-for index, effect in ipairs(rocket_component_tech_castra.effects) do
+local castra = table.deepcopy(data.raw["technology"]["low-density-structure-productivity"])
+castra.name = "hyperlanes-castra-low-density-structure-productivity"
+castra.prerequisites = {"battlefield-science-pack"}
+castra.unit.ingredients = utils.t4_sp_castra
+castra.unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
+for index, effect in ipairs(castra.effects) do
     effect.change = 0.05
 end
-data:extend({rocket_component_tech_castra})
+castra.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-castra"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/low-density-structure-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
+data:extend({castra})
 
 
 -- Cerys = PU
-local rocket_component_tech_cerys = table.deepcopy(data.raw["technology"]["processing-unit-productivity"])
-rocket_component_tech_cerys.name = "hyperlanes-cerys-processing-unit-productivity"
-rocket_component_tech_cerys.prerequisites = {"hyperlanes-radiation-science-pack"}
-rocket_component_tech_cerys.unit.ingredients = utils.t4_sp_cerys_radiation
-rocket_component_tech_cerys.unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
-for index, effect in ipairs(rocket_component_tech_cerys.effects) do
+local ce = table.deepcopy(data.raw["technology"]["processing-unit-productivity"])
+ce.name = "hyperlanes-cerys-processing-unit-productivity"
+ce.prerequisites = {"hyperlanes-radiation-science-pack"}
+ce.unit.ingredients = utils.t4_sp_cerys_radiation
+ce.unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
+for index, effect in ipairs(ce.effects) do
     effect.change = 0.05
 end
-data:extend({rocket_component_tech_cerys})
+ce.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["moon-discovery-cerys"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/processing-unit-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
+data:extend({ce})
 
 
 -- Crucible = RF
-local rocket_component_tech_crucible = table.deepcopy(data.raw["technology"]["rocket-fuel-productivity"])
-rocket_component_tech_crucible.name = "hyperlanes-crucible-rocket-fuel-productivity"
-rocket_component_tech_crucible.prerequisites = {"planet-crucible-science-pack"}
-rocket_component_tech_crucible.unit.ingredients = utils.t4_sp_castra
-rocket_component_tech_crucible.unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
-for index, effect in ipairs(rocket_component_tech_crucible.effects) do
+local cr = table.deepcopy(data.raw["technology"]["rocket-fuel-productivity"])
+cr.name = "hyperlanes-crucible-rocket-fuel-productivity"
+cr.prerequisites = {"planet-crucible-science-pack"}
+cr.unit.ingredients = utils.t4_sp_crucible
+cr.unit.count_formula = "1.5^(L-1)*" .. utils.t4_spcost_tech
+for index, effect in ipairs(cr.effects) do
     effect.change = 0.05
 end
-data:extend({rocket_component_tech_crucible})
+cr.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-crucible"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/rocket-fuel-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
+data:extend({cr})
 
 
 -- Muluna = Thruster fuel/oxy
@@ -45,27 +160,63 @@ data:extend({rocket_component_tech_crucible})
 
 
 -- Arig = LDS
-local rocket_component_tech_arig = table.deepcopy(data.raw["technology"]["low-density-structure-productivity"])
-rocket_component_tech_arig.name = "hyperlanes-arig-low-density-structure-productivity"
-rocket_component_tech_arig.prerequisites = {"planetaris-compression-science"}
-rocket_component_tech_arig.unit.ingredients = utils.t5_sp_arig
-rocket_component_tech_arig.unit.count_formula = "1.5^(L-1)*" .. utils.t5_spcost_tech
-for index, effect in ipairs(rocket_component_tech_arig.effects) do
+local ar = table.deepcopy(data.raw["technology"]["low-density-structure-productivity"])
+ar.name = "hyperlanes-arig-low-density-structure-productivity"
+ar.prerequisites = {"planetaris-compression-science"}
+ar.unit.ingredients = utils.t5_sp_arig
+ar.unit.count_formula = "1.5^(L-1)*" .. utils.t5_spcost_tech
+for index, effect in ipairs(ar.effects) do
     effect.change = 0.05
 end
-data:extend({rocket_component_tech_arig})
+ar.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-arig"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/low-density-structure-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
+data:extend({ar})
 
 
 -- Muria = PU
-local rocket_component_tech_muria = table.deepcopy(data.raw["technology"]["processing-unit-productivity"])
-rocket_component_tech_muria.name = "hyperlanes-muria-processing-unit-productivity"
-rocket_component_tech_muria.prerequisites = {"acidworking-science-pack"}
-rocket_component_tech_muria.unit.ingredients = utils.t5_sp_muria
-rocket_component_tech_muria.unit.count_formula = "1.5^(L-1)*" .. utils.t5_spcost_tech
-for index, effect in ipairs(rocket_component_tech_muria.effects) do
+local mu = table.deepcopy(data.raw["technology"]["processing-unit-productivity"])
+mu.name = "hyperlanes-muria-processing-unit-productivity"
+mu.prerequisites = {"acidworking-science-pack"}
+mu.unit.ingredients = utils.t5_sp_muria
+mu.unit.count_formula = "1.5^(L-1)*" .. utils.t5_spcost_tech
+for index, effect in ipairs(mu.effects) do
     effect.change = 0.05
 end
-data:extend({rocket_component_tech_muria})
+mu.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-muria"].icons[2].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/processing-unit-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
+data:extend({mu})
 
 
 -- Rubia = RF
@@ -77,6 +228,24 @@ ru.unit.count_formula = "1.5^(L-1)*" .. utils.t5_spcost_tech
 for index, effect in ipairs(ru.effects) do
     effect.change = 0.05
 end
+ru.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-rubia"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/rocket-fuel-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
 data:extend({ru})
 
 
@@ -89,6 +258,24 @@ hy.unit.count_formula = "1.5^(L-1)*" .. utils.t6_spcost_tech
 for index, effect in ipairs(hy.effects) do
     effect.change = 0.05
 end
+hy.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-hyarion"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/rocket-part-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
 data:extend({hy})
 
 
@@ -101,6 +288,24 @@ mo.unit.count_formula = "1.5^(L-1)*" .. utils.t6_spcost_tech
 for index, effect in ipairs(mo.effects) do
     effect.change = 0.05
 end
+mo.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-moshine"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/rocket-part-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
 data:extend({mo})
 
 
@@ -108,6 +313,24 @@ data:extend({mo})
 for index, effect in ipairs(data.raw["technology"]["rocket-part-productivity-aquilo"].effects) do
     effect.change = 0.05
 end
+data.raw["technology"]["rocket-part-productivity-aquilo"].icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-aquilo"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/rocket-part-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
 
 
 -- Maraxsis = Rocket part
@@ -119,6 +342,24 @@ ma.unit.count_formula = "1.5^(L-1)*" .. utils.t7_spcost_tech
 for index, effect in ipairs(ma.effects) do
     effect.change = 0.05
 end
+ma.icons = {
+    {
+        icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
+        icon_size = 256
+    },
+    {
+        icon = data.raw["technology"]["planet-discovery-maraxsis"].icons[1].icon,
+        icon_size = 256,
+        floating = true,
+        tint = {0.75, 0.75, 0.75, 0.75},
+    },
+    {
+        icon = "__space-age__/graphics/technology/rocket-part-productivity.png",
+        icon_size = 256,
+        floating = true
+    },
+    data.raw["technology"]["steel-plate-productivity"].icons[2]
+}
 data:extend({ma})
 
 
@@ -128,14 +369,21 @@ local pa = {
     name = "hyperlanes-paracelsin-science-productivity",
     icons = {
         {
-            icon = "__hyperlanes-modpack__/graphics/technology/epp-tech-base.png",
+            icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
             icon_size = 256
         },
         {
-            icon = "__hyperlanes-modpack__/graphics/technology/bioslurry.png",
+            icon = data.raw["technology"]["planet-discovery-paracelsin"].icons[2].icon,
+            icon_size = 256,
+            floating = true,
+            tint = {0.75, 0.75, 0.75, 0.75},
+        },
+        {
+            icon = data.raw["technology"]["automation-science-pack"].icon,
             icon_size = 256,
             floating = true
-        }
+        },
+        data.raw["technology"]["steel-plate-productivity"].icons[2]
     },
     effects = {},
     unit =
@@ -165,14 +413,21 @@ local te = {
     name = "hyperlanes-tellus-science-productivity",
     icons = {
         {
-            icon = "__hyperlanes-modpack__/graphics/technology/epp-tech-base.png",
+            icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
             icon_size = 256
         },
         {
-            icon = "__hyperlanes-modpack__/graphics/technology/bioslurry.png",
+            icon = data.raw["technology"]["planet-discovery-tellus"].icons[1].icon,
+            icon_size = 256,
+            floating = true,
+            tint = {0.75, 0.75, 0.75, 0.75},
+        },
+        {
+            icon = data.raw["technology"]["automation-science-pack"].icon,
             icon_size = 256,
             floating = true
-        }
+        },
+        data.raw["technology"]["steel-plate-productivity"].icons[2]
     },
     effects = {},
     unit =
@@ -202,14 +457,21 @@ local ve = {
     name = "hyperlanes-vesta-science-productivity",
     icons = {
         {
-            icon = "__hyperlanes-modpack__/graphics/technology/epp-tech-base.png",
+            icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
             icon_size = 256
         },
         {
-            icon = "__hyperlanes-modpack__/graphics/technology/bioslurry.png",
+            icon = data.raw["technology"]["planet-discovery-vesta"].icons[1].icon,
+            icon_size = 256,
+            floating = true,
+            tint = {0.75, 0.75, 0.75, 0.75},
+        },
+        {
+            icon = data.raw["technology"]["automation-science-pack"].icon,
             icon_size = 256,
             floating = true
-        }
+        },
+        data.raw["technology"]["steel-plate-productivity"].icons[2]
     },
     effects = {},
     unit =
@@ -239,14 +501,21 @@ local ca = {
     name = "hyperlanes-carna-lab-speed",
     icons = {
         {
-            icon = "__hyperlanes-modpack__/graphics/technology/epp-tech-base.png",
+            icon = "__hyperlanes-modpack__/graphics/technology/empty.png",
             icon_size = 256
         },
         {
-            icon = "__hyperlanes-modpack__/graphics/technology/bioslurry.png",
+            icon = data.raw["technology"]["planet-discovery-carna"].icons[1].icon,
+            icon_size = 256,
+            floating = true,
+            tint = {0.75, 0.75, 0.75, 0.75},
+        },
+        {
+            icon = data.raw["technology"]["research-speed-1"].icons[1].icon,
             icon_size = 256,
             floating = true
-        }
+        },
+        data.raw["technology"]["research-speed-1"].icons[2]
     },
     effects = {
         {
