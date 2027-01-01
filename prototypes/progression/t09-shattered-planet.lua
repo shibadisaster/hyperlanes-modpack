@@ -100,8 +100,8 @@ local time_crystal_recipe = {
     enabled = false,
     ingredients =
     {
-        {type = "item", name = "planetaris-polished-diamond", amount = 4, quality_min = "legendary"},
-        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, quality_min = "legendary"},
+        {type = "item", name = "planetaris-polished-diamond", amount = 4, quality_min = utils.quality_set[5]},
+        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, quality_min = utils.quality_set[5]},
         {type = "item", name = "exotic-matter", amount = 250},
         {type = "item", name = "hyperlanes-antimatter-particulate", amount = 20},
         {type = "fluid", name = "planetaris-pure-light", amount = 20}
@@ -109,7 +109,7 @@ local time_crystal_recipe = {
     energy_required = 10.0,
     results = {
         {type = "item", name = "hyperlanes-time-crystal-a", amount = 1, reset_freshness_on_craft = true},
-        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, quality_min = "legendary", independent_probability = 0.98, affected_by_quality = false},
+        {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[5], independent_probability = 0.98, affected_by_quality = false},
     },
     main_product = "hyperlanes-time-crystal-a",
     allow_productivity = true,
@@ -150,12 +150,12 @@ local speed_5_recipe = {
     enabled = false,
     ingredients =
     {
-        {type = "item", name = "cerys-overclock-module", amount = 1, quality_min = "legendary"},
-        {type = "item", name = "quantum-processor", amount = 5, quality_min = "rare"},
+        {type = "item", name = "cerys-overclock-module", amount = 1, quality_min = utils.quality_set[5]},
+        {type = "item", name = "quantum-processor", amount = 5, quality_min = utils.quality_set[3]},
         {type = "item", name = "exotic-matter", amount = 100},
         {type = "item", name = "hyperlanes-antimatter-chunk", amount = 1},
         {type = "fluid", name = "hyperlanes-bose-einstein-condensate", amount = 100},
-        {type = "item", name = "electric-coil", amount = 3, quality_min = "uncommon"},
+        {type = "item", name = "electric-coil", amount = 3, quality_min = utils.quality_set[2]},
     },
     energy_required = 10.0,
     results = {
@@ -174,12 +174,12 @@ local productivity_5_recipe = {
     enabled = false,
     ingredients =
     {
-        {type = "item", name = "cerys-radioactive-module-charged", amount = 1, quality_min = "legendary"},
-        {type = "item", name = "quantum-processor", amount = 5, quality_min = "rare"},
+        {type = "item", name = "cerys-radioactive-module-charged", amount = 1, quality_min = utils.quality_set[5]},
+        {type = "item", name = "quantum-processor", amount = 5, quality_min = utils.quality_set[3]},
         {type = "item", name = "exotic-matter", amount = 100},
         {type = "item", name = "hyperlanes-antimatter-chunk", amount = 1},
         {type = "fluid", name = "hyperlanes-bose-einstein-condensate", amount = 100},
-        {type = "item", name = "planetaris-wasp-egg", amount = 3, quality_min = "uncommon"},
+        {type = "item", name = "planetaris-wasp-egg", amount = 3, quality_min = utils.quality_set[2]},
     },
     energy_required = 10.0,
     results = {
@@ -198,12 +198,12 @@ local efficiency_5_recipe = {
     enabled = false,
     ingredients =
     {
-        {type = "item", name = "rubia-efficiency-module4", amount = 1, quality_min = "legendary"},
-        {type = "item", name = "quantum-processor", amount = 5, quality_min = "rare"},
+        {type = "item", name = "rubia-efficiency-module4", amount = 1, quality_min = utils.quality_set[5]},
+        {type = "item", name = "quantum-processor", amount = 5, quality_min = utils.quality_set[3]},
         {type = "item", name = "exotic-matter", amount = 100},
         {type = "item", name = "hyperlanes-antimatter-chunk", amount = 1},
         {type = "fluid", name = "hyperlanes-bose-einstein-condensate", amount = 100},
-        {type = "item", name = "ske_algea_clump_rare", amount = 3, quality_min = "uncommon"},
+        {type = "item", name = "ske_algea_clump_rare", amount = 3, quality_min = utils.quality_set[2]},
     },
     energy_required = 10.0,
     results = {
@@ -222,12 +222,12 @@ local quality_4_recipe = {
     enabled = false,
     ingredients =
     {
-        {type = "item", name = "quality-module-3", amount = 1, quality_min = "legendary"},
-        {type = "item", name = "quantum-processor", amount = 10, quality_min = "epic"},
+        {type = "item", name = "quality-module-3", amount = 1, quality_min = utils.quality_set[5]},
+        {type = "item", name = "quantum-processor", amount = 10, quality_min = utils.quality_set[4]},
         {type = "item", name = "exotic-matter", amount = 100},
         {type = "item", name = "hyperlanes-antimatter-particulate", amount = 50},
         {type = "fluid", name = "hyperlanes-bose-einstein-condensate", amount = 200},
-        {type = "item", name = "promethium-asteroid-chunk", amount = 3, quality_min = "rare"},
+        {type = "item", name = "promethium-asteroid-chunk", amount = 3, quality_min = utils.quality_set[3]},
     },
     energy_required = 10.0,
     results = {

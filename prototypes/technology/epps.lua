@@ -354,7 +354,7 @@ local t2_epp_recipe = {
     },
     energy_required = 30.0,
     results = {
-        {type = "item", name = "hyperlanes-t2-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t2-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},
@@ -388,7 +388,7 @@ local t3_epp_recipe = {
     },
     energy_required = 45.0,
     results = {
-        {type = "item", name = "hyperlanes-t3-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t3-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},
@@ -411,13 +411,13 @@ local t4_epp_recipe = {
         {type = "item", name = "tungsten-carbide", amount = 400},
         {type = "item", name = "bioflux", amount = 400},
         {type = "item", name = "supercapacitor", amount = 400},
-        {type = "item", name = "tungsten-plate", amount = 50, quality_min = "uncommon"},
-        {type = "item", name = "carbon-fiber", amount = 50, quality_min = "uncommon"},
-        {type = "item", name = "superconductor", amount = 50, quality_min = "uncommon"},
+        {type = "item", name = "tungsten-plate", amount = 50, quality_min = utils.quality_set[2]},
+        {type = "item", name = "carbon-fiber", amount = 50, quality_min = utils.quality_set[2]},
+        {type = "item", name = "superconductor", amount = 50, quality_min = utils.quality_set[2]},
     },
     energy_required = 60.0,
     results = {
-        {type = "item", name = "hyperlanes-t4-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t4-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},
@@ -440,11 +440,11 @@ local t5_epp_recipe = {
         {type = "item", name = "plutonium-238", amount = 50},
         {type = "item", name = "plutonium-239", amount = 200},
         {type = "item", name = "muluna-basic-hard-drive-astronomical-data", amount = 50},
-        {type = "item", name = "muluna-microcellular-plastic", amount = 100, quality_min = "uncommon"},
+        {type = "item", name = "muluna-microcellular-plastic", amount = 100, quality_min = utils.quality_set[2]},
     },
     energy_required = 75.0,
     results = {
-        {type = "item", name = "hyperlanes-t5-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t5-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},
@@ -467,13 +467,13 @@ local t6_epp_recipe = {
         {type = "item", name = "planetaris-glass-panel", amount = 350},
         {type = "item", name = "lead-plate", amount = 350},
         {type = "item", name = "craptonite-frame", amount = 350},
-        {type = "item", name = "planetaris-heavy-glass", amount = 100, quality_min = "rare"},
-        {type = "item", name = "anti-corrosion-cladding", amount = 50, quality_min = "rare"},
+        {type = "item", name = "planetaris-heavy-glass", amount = 100, quality_min = utils.quality_set[3]},
+        {type = "item", name = "anti-corrosion-cladding", amount = 50, quality_min = utils.quality_set[3]},
         {type = "item", name = "hyperlanes-metamaterial-microsuspension-barrel", amount = 50},
     },
     energy_required = 90.0,
     results = {
-        {type = "item", name = "hyperlanes-t6-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t6-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},
@@ -495,12 +495,12 @@ local t7_epp_recipe = {
         {type = "item", name = "hyperlanes-t6-epp-equipment", amount = 1},
         {type = "item", name = "ai-tier-8", amount = 10},
         {type = "item", name = "planetaris-crystalization-motor", amount = 500},
-        {type = "item", name = "glass", amount = 200, quality_min = "epic"},
-        {type = "item", name = "planetaris-polished-diamond", amount = 200, quality_min = "epic"},
+        {type = "item", name = "glass", amount = 200, quality_min = utils.quality_set[4]},
+        {type = "item", name = "planetaris-polished-diamond", amount = 200, quality_min = utils.quality_set[4]},
     },
     energy_required = 105.0,
     results = {
-        {type = "item", name = "hyperlanes-t7-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t7-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},
@@ -522,12 +522,12 @@ local t8_epp_recipe = {
         {type = "item", name = "hyperlanes-t7-epp-equipment", amount = 1},
         {type = "item", name = "quantum-processor", amount = 750},
         {type = "item", name = "maraxsis-glass-panes", amount = 750},
-        {type = "item", name = "lithium-plate", amount = 250, quality_min = "legendary"},
-        {type = "item", name = "limestone", amount = 250, quality_min = "legendary"},
+        {type = "item", name = "lithium-plate", amount = 250, quality_min = utils.quality_set[5]},
+        {type = "item", name = "limestone", amount = 250, quality_min = utils.quality_set[5]},
     },
     energy_required = 120.0,
     results = {
-        {type = "item", name = "hyperlanes-t8-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t8-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},
@@ -550,13 +550,13 @@ local t9_epp_recipe = {
         {type = "item", name = "hyperlanes-osmiridium-alloy-plate", amount = 1000},
         {type = "item", name = "planetaris-polimer-skin", amount = 1000},
         {type = "item", name = "galvanized-steel-plate", amount = 1000},
-        {type = "item", name = "ske_mesh", amount = 500, quality_min = "legendary"},
-        {type = "item", name = "planetaris-magnesium-sheet", amount = 500, quality_min = "legendary"},
-        {type = "item", name = "electric-coil", amount = 500, quality_min = "legendary"},
+        {type = "item", name = "ske_mesh", amount = 500, quality_min = utils.quality_set[5]},
+        {type = "item", name = "planetaris-magnesium-sheet", amount = 500, quality_min = utils.quality_set[5]},
+        {type = "item", name = "electric-coil", amount = 500, quality_min = utils.quality_set[5]},
     },
     energy_required = 135.0,
     results = {
-        {type = "item", name = "hyperlanes-t9-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t9-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},
@@ -579,13 +579,13 @@ local t10_epp_recipe = {
         {type = "item", name = "hyperlanes-antimatter-particulate", amount = 200},
         {type = "item", name = "hyperlanes-time-crystal-a", amount = 5},
         {type = "item", name = "hyperlanes-time-crystal-b", amount = 5},
-        {type = "item", name = "iron-plate", amount = 1000, quality_min = "mythic"},
-        {type = "item", name = "ice", amount = 1000, quality_min = "mythic"},
-        {type = "item", name = "carbon", amount = 1000, quality_min = "mythic"},
+        {type = "item", name = "iron-plate", amount = 1000, quality_min = utils.quality_set[6]},
+        {type = "item", name = "ice", amount = 1000, quality_min = utils.quality_set[6]},
+        {type = "item", name = "carbon", amount = 1000, quality_min = utils.quality_set[6]},
     },
     energy_required = 150.0,
     results = {
-        {type = "item", name = "hyperlanes-t10-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal"}
+        {type = "item", name = "hyperlanes-t10-epp-equipment", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]}
     },
     allow_productivity = false,
     categories = {"advanced-crafting"},

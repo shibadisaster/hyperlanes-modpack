@@ -18,10 +18,10 @@ data.raw["recipe"]["quality-condenser-forked"].ingredients = {
     {type = "item", name = "tungsten-plate", amount = 200},
     {type = "item", name = "carbon-fiber", amount = 200},
     {type = "item", name = "superconductor", amount = 200},
-    {type = "item", name = "steel-plate", amount = 100, quality_min = "uncommon"},
-    {type = "item", name = "copper-cable", amount = 100, quality_min = "uncommon"},
-    {type = "item", name = "aluminum-plate", amount = 100, quality_min = "uncommon"},
-    {type = "item", name = "centrifuge", amount = 1, quality_min = "uncommon"},
+    {type = "item", name = "steel-plate", amount = 100, quality_min = utils.quality_set[2]},
+    {type = "item", name = "copper-cable", amount = 100, quality_min = utils.quality_set[2]},
+    {type = "item", name = "aluminum-plate", amount = 100, quality_min = utils.quality_set[2]},
+    {type = "item", name = "centrifuge", amount = 1, quality_min = utils.quality_set[2]},
 }
 
 

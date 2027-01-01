@@ -4,10 +4,10 @@ local utils = require("__hyperlanes-modpack__/utils")
 -- Pressure turbine
 data.raw["recipe"]["pressure-turbine"].ingredients = {
     {type = "item", name = "muluna-cycling-steam-turbine", amount = 1},
-    {type = "item", name = "pumpjack", amount = 1, quality_min = "legendary"},
+    {type = "item", name = "pumpjack", amount = 1, quality_min = utils.quality_set[5]},
     {type = "item", name = "planetaris-crystalization-motor", amount = 5},
-    {type = "item", name = "aluminum-plate", amount = 50, quality_min = "legendary"},
-    {type = "item", name = "lithium-plate", amount = 20, quality_min = "uncommon"},
+    {type = "item", name = "aluminum-plate", amount = 50, quality_min = utils.quality_set[5]},
+    {type = "item", name = "lithium-plate", amount = 20, quality_min = utils.quality_set[2]},
 }
 data.raw["recipe"]["pressure-turbine"].surface_conditions = {
     {
@@ -31,7 +31,7 @@ data.raw["recipe"]["sphalerite-processing"].ingredients = {
 
 data.raw["recipe"]["sphalerite-melting"].ingredients = {
     {type = "item", name = "sphalerite", amount = 50},
-    {type = "item", name = "calcite", amount = 20, quality_min = "legendary"},
+    {type = "item", name = "calcite", amount = 20, quality_min = utils.quality_set[5]},
     {type = "fluid", name = "steam", amount = 50},
     {type = "fluid", name = "hyperlanes-superacid", amount = 100},
 }
@@ -46,7 +46,7 @@ data.raw["recipe"]["tetrahedrite-processing"].ingredients = {
 
 data.raw["recipe"]["tetrahedrite-melting"].ingredients = {
     {type = "item", name = "tetrahedrite", amount = 50},
-    {type = "item", name = "calcite", amount = 20, quality_min = "legendary"},
+    {type = "item", name = "calcite", amount = 20, quality_min = utils.quality_set[5]},
     {type = "fluid", name = "steam", amount = 50},
     {type = "fluid", name = "hyperlanes-superacid", amount = 100},
 }
@@ -54,7 +54,7 @@ data.raw["recipe"]["tetrahedrite-melting"].ingredients = {
 
 -- Zinc leaching
 data.raw["recipe"]["zinc-leaching"].ingredients = {
-    {type = "item", name = "calcite", amount = 20, quality_min = "legendary"},
+    {type = "item", name = "calcite", amount = 20, quality_min = utils.quality_set[5]},
     {type = "fluid", name = "nitric-acid", amount = 40},
     {type = "fluid", name = "zinc-concentrate", amount = 40},
     {type = "fluid", name = "planetaris-aluminium", amount = 10},
@@ -70,7 +70,7 @@ data.raw["recipe"]["zinc-leaching"].main_product = "dirty-zinc-solution"
 
 -- Zinc purification
 data.raw["recipe"]["zinc-purification"].ingredients = {
-    {type = "item", name = "planetaris-bismuth-transistor", amount = 2, quality_min = "rare"},
+    {type = "item", name = "planetaris-bismuth-transistor", amount = 2, quality_min = utils.quality_set[3]},
     {type = "item", name = "hyperlanes-microcellular-filter", amount = 1},
     {type = "fluid", name = "dirty-zinc-solution", amount = 20},
     {type = "fluid", name = "steam", amount = 20},
@@ -78,7 +78,7 @@ data.raw["recipe"]["zinc-purification"].ingredients = {
 data.raw["recipe"]["zinc-purification"].results = {
     {type = "item", name = "stone", amount_min = 5, amount_max = 20},
     {type = "item", name = "hyperlanes-microcellular-filter", amount = 1, independent_probability = 0.95, ignored_by_productivity = 1, affected_by_quality = false},
-    {type = "item", name = "planetaris-bismuth-transistor", amount = 1, ignored_by_productivity = 1, quality_min = "rare", affected_by_quality = false},
+    {type = "item", name = "planetaris-bismuth-transistor", amount = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[3], affected_by_quality = false},
     {type = "fluid", name = "zinc-solution", amount = 20},
 }
 data.raw["recipe"]["zinc-purification"].categories = {"electrochemistry", "electromagnetics"}
@@ -86,10 +86,10 @@ data.raw["recipe"]["zinc-purification"].categories = {"electrochemistry", "elect
 
 -- Electrochemical plant
 data.raw["recipe"]["electrochemical-plant"].ingredients = {
-    {type = "item", name = "electromagnetic-plant", amount = 1, quality_min = "epic"},
-    {type = "item", name = "chemical-plant", amount = 1, quality_min = "epic"},
+    {type = "item", name = "electromagnetic-plant", amount = 1, quality_min = utils.quality_set[4]},
+    {type = "item", name = "chemical-plant", amount = 1, quality_min = utils.quality_set[4]},
     {type = "item", name = "quantum-processor", amount = 30},
-    {type = "item", name = "zinc-plate", amount = 25, quality_min = "rare"},
+    {type = "item", name = "zinc-plate", amount = 25, quality_min = utils.quality_set[3]},
     {type = "item", name = "zinc-solder", amount = 20},
     {type = "item", name = "maraxsis-super-sealant-substance", amount = 20},
     {type = "item", name = "ai-tier-10", amount = 1},
@@ -98,10 +98,10 @@ data.raw["recipe"]["electrochemical-plant"].ingredients = {
 
 -- Mechanical plant
 data.raw["recipe"]["mechanical-plant"].ingredients = {
-    {type = "item", name = "planetaris-assembling-machine-4", amount = 2, quality_min = "rare"},
+    {type = "item", name = "planetaris-assembling-machine-4", amount = 2, quality_min = utils.quality_set[3]},
     {type = "item", name = "quantum-processor", amount = 30},
     {type = "item", name = "planetaris-crystalization-motor", amount = 30},
-    {type = "item", name = "zinc-plate", amount = 25, quality_min = "rare"},
+    {type = "item", name = "zinc-plate", amount = 25, quality_min = utils.quality_set[3]},
     {type = "item", name = "zinc-rivets", amount = 20},
     {type = "item", name = "maraxsis-super-sealant-substance", amount = 20},
     {type = "item", name = "ai-tier-10", amount = 1},
@@ -117,7 +117,7 @@ table.insert(
 
 -- Super accumulator
 data.raw["recipe"]["accumulator-v2"].ingredients = {
-    {type = "item", name = "supercapacitor", amount = 60, quality_min = "legendary"},
+    {type = "item", name = "supercapacitor", amount = 60, quality_min = utils.quality_set[5]},
     {type = "item", name = "zinc-solder", amount = 5},
     {type = "item", name = "electric-coil", amount = 5},
     {type = "item", name = "galvanized-steel-plate", amount = 10},
@@ -148,15 +148,15 @@ table.insert(
 
 -- Zinc solder
 data.raw["recipe"]["zinc-solder"].ingredients = {
-    {type = "item", name = "copper-cable", amount = 4, quality_min = "legendary"},
+    {type = "item", name = "copper-cable", amount = 4, quality_min = utils.quality_set[5]},
     {type = "item", name = "zinc-plate", amount = 4},
 }
 
 
 -- Electric coil
 data.raw["recipe"]["electric-coil"].ingredients = {
-    {type = "item", name = "iron-gear-wheel", amount = 5, quality_min = "legendary"},
-    {type = "item", name = "copper-cable", amount = 10, quality_min = "legendary"},
+    {type = "item", name = "iron-gear-wheel", amount = 5, quality_min = utils.quality_set[5]},
+    {type = "item", name = "copper-cable", amount = 10, quality_min = utils.quality_set[5]},
     {type = "item", name = "zinc-rivets", amount = 5},
     {type = "item", name = "zinc-solder", amount = 2},
     {type = "fluid", name = "nitric-acid", amount = 20},
@@ -165,8 +165,8 @@ data.raw["recipe"]["electric-coil"].ingredients = {
 
 -- Casting galvanized steel
 data.raw["recipe"]["casting-galvanized-steel-plate"].ingredients = {
-    {type = "item", name = "carbon", amount = 5, quality_min = "legendary"},
-    {type = "item", name = "nickel-plate", amount = 3, quality_min = "legendary"},
+    {type = "item", name = "carbon", amount = 5, quality_min = utils.quality_set[5]},
+    {type = "item", name = "nickel-plate", amount = 3, quality_min = utils.quality_set[5]},
     {type = "item", name = "zinc", amount = 3},
     {type = "fluid", name = "molten-iron", amount = 150},
     {type = "fluid", name = "nitrogen", amount = 20},
@@ -175,7 +175,7 @@ data.raw["recipe"]["casting-galvanized-steel-plate"].ingredients = {
 
 -- Zinc rivets
 data.raw["recipe"]["zinc-rivets"].ingredients = {
-    {type = "item", name = "iron-stick", amount = 2, quality_min = "legendary"},
+    {type = "item", name = "iron-stick", amount = 2, quality_min = utils.quality_set[5]},
     {type = "item", name = "zinc-plate", amount = 2},
 }
 

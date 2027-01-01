@@ -32,7 +32,7 @@ table.remove(data.raw["technology"]["cerys-fulgoran-cryogenics"].effects, 6)
 -- Radioactive module
 data.raw["recipe"]["cerys-radioactive-module-charged"].ingredients = {
     {type = "item", name = "uranium-235", amount = 4},
-    {type = "item", name = "biter-egg", amount = 4, quality_min = "uncommon"},
+    {type = "item", name = "biter-egg", amount = 4, quality_min = utils.quality_set[2]},
     {type = "item", name = "productivity-module-3", amount = 2},
     {type = "fluid", name = "nitric-acid", amount = 25},
 }
@@ -42,7 +42,7 @@ data.raw["technology"]["cerys-radioactive-module"].prerequisites = {"cerys-overc
 -- Overclock module
 data.raw["recipe"]["cerys-overclock-module"].ingredients = {
     {type = "item", name = "plutonium-239", amount = 4},
-    {type = "item", name = "tungsten-carbide", amount = 4, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-carbide", amount = 4, quality_min = utils.quality_set[2]},
     {type = "item", name = "speed-module-3", amount = 2},
     {type = "fluid", name = "nitric-acid", amount = 25},
 }
@@ -51,17 +51,17 @@ data.raw["technology"]["cerys-overclock-module"].prerequisites = {"planetslib-ce
 
 -- Radiative heater (post-Aquilo)
 data.raw["recipe"]["cerys-radiative-heater"].ingredients = {
-    {type = "item", name = "plutonium-238", amount = 4, quality_min = "uncommon"},
-    {type = "item", name = "steel-plate", amount = 20, quality_min = "epic"},
+    {type = "item", name = "plutonium-238", amount = 4, quality_min = utils.quality_set[2]},
+    {type = "item", name = "steel-plate", amount = 20, quality_min = utils.quality_set[4]},
     {type = "item", name = "quantum-processor", amount = 10},
-    {type = "item", name = "refined-concrete", amount = 20, quality_min = "epic"},
+    {type = "item", name = "refined-concrete", amount = 20, quality_min = utils.quality_set[4]},
     {type = "item", name = "muluna-vacuum-heating-tower", amount = 1},
 }
 
 
 -- Radiation-proof inserter
 data.raw["recipe"]["cerys-radiation-proof-inserter"].ingredients = {
-    {type = "item", name = "uranium-238", amount = 1, quality_min = "uncommon"},
+    {type = "item", name = "uranium-238", amount = 1, quality_min = utils.quality_set[2]},
     {type = "item", name = "inserter", amount = 1},
 }
 

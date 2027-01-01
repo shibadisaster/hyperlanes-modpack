@@ -4,7 +4,7 @@ local utils = require("__hyperlanes-modpack__/utils")
 -- Kiln
 data.raw["recipe"]["planet-crucible-kiln"].ingredients = {
     {type = "item", name = "electric-furnace", amount = 1},
-    {type = "item", name = "tungsten-plate", amount = 100, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-plate", amount = 100, quality_min = utils.quality_set[2]},
     {type = "item", name = "heat-pipe", amount = 50},
     {type = "item", name = "planet-crucible-emery", amount = 50},
     {type = "item", name = "stone-brick", amount = 50},
@@ -23,7 +23,7 @@ data.raw["recipe"]["planet-crucible-alum"].ingredients = {
 -- Pressure forge
 data.raw["recipe"]["planet-crucible-pressure-forge"].ingredients = {
     {type = "item", name = "chemical-plant", amount = 1},
-    {type = "item", name = "tungsten-plate", amount = 50, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-plate", amount = 50, quality_min = utils.quality_set[2]},
     {type = "item", name = "planet-crucible-ruby", amount = 20},
     {type = "item", name = "planet-crucible-diamond", amount = 10},
     {type = "item", name = "planet-crucible-emery", amount = 50},
@@ -71,7 +71,7 @@ table.insert(data.raw["recipe"]["planet-crucible-offshore-pump"].ingredients,
 -- Thruster
 data.raw["recipe"]["planet-crucible-thruster"].ingredients = {
     {type = "item", name = "thruster", amount = 1},
-    {type = "item", name = "processing-unit", amount = 10, quality_min = "uncommon"},
+    {type = "item", name = "processing-unit", amount = 10, quality_min = utils.quality_set[2]},
     {type = "item", name = "electric-engine-unit", amount = 10},
     {type = "item", name = "planet-crucible-ruby", amount = 10},
     {type = "item", name = "planet-crucible-diamond", amount = 5},
@@ -82,7 +82,7 @@ data.raw["recipe"]["planet-crucible-thruster"].ingredients = {
 table.insert(data.raw["recipe"]["planet-crucible-lens-1"].categories, "chemistry")
 data.raw["recipe"]["planet-crucible-lens-1"].ingredients = {
     {type = "item", name = "planet-crucible-lens-0", amount = 1},
-    {type = "item", name = "tungsten-plate", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-plate", amount = 5, quality_min = utils.quality_set[2]},
     {type = "fluid", name = "sulfuric-acid", amount = 20},
 }
 data.raw["recipe"]["planet-crucible-lens-1"].results = {
@@ -101,7 +101,7 @@ data.raw["recipe"]["planet-crucible-lens-2"].results = {
 table.insert(data.raw["recipe"]["planet-crucible-lens-3"].categories, "chemistry")
 data.raw["recipe"]["planet-crucible-lens-3"].ingredients = {
     {type = "item", name = "planet-crucible-lens-0", amount = 1},
-    {type = "item", name = "heat-pipe", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "heat-pipe", amount = 5, quality_min = utils.quality_set[2]},
     {type = "fluid", name = "sulfuric-acid", amount = 20},
 }
 data.raw["recipe"]["planet-crucible-lens-3"].results = {
@@ -111,7 +111,7 @@ data.raw["recipe"]["planet-crucible-lens-3"].results = {
 table.insert(data.raw["recipe"]["planet-crucible-lens-4"].categories, "chemistry")
 data.raw["recipe"]["planet-crucible-lens-4"].ingredients = {
     {type = "item", name = "planet-crucible-lens-0", amount = 1},
-    {type = "item", name = "superconductor", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "superconductor", amount = 5, quality_min = utils.quality_set[2]},
     {type = "fluid", name = "sulfuric-acid", amount = 20},
 }
 data.raw["recipe"]["planet-crucible-lens-4"].results = {
@@ -132,8 +132,8 @@ data.raw["recipe"]["planet-crucible-lens-5"].results = {
 -- Thruster fuel and oxidizer (rename to Booster fuel and Booster oxidizer)
 data.raw["recipe"]["planet-crucible-thruster-fuel"].ingredients = {
     {type = "item", name = "planet-crucible-hydrogen-plate-activated", amount = 1, ignored_by_stats = 1},
-    {type = "item", name = "copper-plate", amount = 5, quality_min = "uncommon"},
-    {type = "item", name = "coal", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "copper-plate", amount = 5, quality_min = utils.quality_set[2]},
+    {type = "item", name = "coal", amount = 5, quality_min = utils.quality_set[2]},
     {type = "fluid", name = "hydrogen", amount = 200},
     {type = "fluid", name = "thruster-fuel", amount = 100},
 }
@@ -144,8 +144,8 @@ data.raw["recipe"]["planet-crucible-thruster-fuel"].results = {
 
 data.raw["recipe"]["planet-crucible-thruster-oxidizer"].ingredients = {
     {type = "item", name = "planet-crucible-hydrogen-plate-activated", amount = 1, ignored_by_stats = 1},
-    {type = "item", name = "iron-plate", amount = 5, quality_min = "uncommon"},
-    {type = "item", name = "ice", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "iron-plate", amount = 5, quality_min = utils.quality_set[2]},
+    {type = "item", name = "ice", amount = 5, quality_min = utils.quality_set[2]},
     {type = "fluid", name = "oxygen", amount = 200},
     {type = "fluid", name = "thruster-oxidizer", amount = 100},
 }

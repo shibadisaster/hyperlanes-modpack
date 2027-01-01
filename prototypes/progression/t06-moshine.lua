@@ -247,7 +247,7 @@ for index, science_name in ipairs(utils.data_analysis_sciences) do
         enabled = false,
         ingredients =
         {
-            {type = "item", name = science_name .. "-science-pack", amount = 10, quality_min = "rare"},
+            {type = "item", name = science_name .. "-science-pack", amount = 10, quality_min = utils.quality_set[3]},
             {type = "fluid", name = "raw-data", amount = 10},
         },
         energy_required = 10.0,
@@ -388,7 +388,7 @@ for index, science_name in ipairs(utils.data_analysis_sciences) do
         },
         research_trigger = {
             type = "craft-item",
-            item = {name = science_name .. "-science-pack", quality = "rare", comparator = ">="},
+            item = {name = science_name .. "-science-pack", quality = utils.quality_set[3], comparator = ">="},
             count = 200
         },
         prerequisites = {"hyperlanes-data-analysis", utils.data_analysis_sciences_technology_associations[science_name]},
@@ -1281,36 +1281,14 @@ local science_prod_bonuses = {
     },
     ["promethium"] = {
         0.050,
-        "automation-science-pack",
-        "logistic-science-pack",
-        "military-science-pack",
-        "chemical-science-pack",
-        "production-science-pack",
-        "utility-science-pack",
-        "space-science-pack",
-        "metallurgic-science-pack",
-        "agricultural-science-pack",
-        "electromagnetic-science-pack",
-        "battlefield-science-pack",
-        "cerysian-science-pack",
-        "hyperlanes-radiation-science-pack",
-        "planet-crucible-science-pack",
-        "interstellar-science-pack",
-        "planetaris-compression-science-pack",
-        "biorecycling-science-pack",
-        "inert-acidworking-science-pack",
-        "planetaris-polishing-science-pack",
-        "planetaris-refraction-science-pack",
-        "hyperlanes-computation-science-pack",
-        "cryogenic-science-pack",
-        "hydraulic-science-pack",
-        "gas-manipulation-science-pack",
-        "planetaris-bioengineering-science-pack",
-        "planetaris-pathological-science-pack",
-        "galvanization-science-pack",
-        "promethium-science-pack"
     },
 }
+
+-- Add promethium bonuses
+for index, recipe_name in ipairs(utils.science_recipes) do
+    table.insert(science_prod_bonuses["promethium"], recipe_name)
+end
+
 
 for index, science_name in ipairs(utils.data_analysis_sciences) do
     if science_prod_bonuses[science_name] then

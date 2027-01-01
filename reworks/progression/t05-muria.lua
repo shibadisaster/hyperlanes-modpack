@@ -12,8 +12,8 @@ data.raw["recipe"]["molten-lead"].ingredients = {
 
 -- Acidworking plant
 data.raw["recipe"]["acidworking-plant"].ingredients = {
-    {type = "item", name = "tungsten-plate", amount = 20, quality_min = "uncommon"},
-    {type = "item", name = "processing-unit", amount = 20, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-plate", amount = 20, quality_min = utils.quality_set[2]},
+    {type = "item", name = "processing-unit", amount = 20, quality_min = utils.quality_set[2]},
     {type = "item", name = "lead-plate", amount = 10},
     {type = "item", name = "refined-concrete", amount = 20},
     {type = "item", name = "chemical-plant", amount = 3},
@@ -22,8 +22,8 @@ data.raw["recipe"]["acidworking-plant"].ingredients = {
 
 -- Smelting plant
 data.raw["recipe"]["smelting-plant"].ingredients = {
-    {type = "item", name = "aluminum-plate", amount = 20, quality_min = "uncommon"},
-    {type = "item", name = "processing-unit", amount = 20, quality_min = "uncommon"},
+    {type = "item", name = "aluminum-plate", amount = 20, quality_min = utils.quality_set[2]},
+    {type = "item", name = "processing-unit", amount = 20, quality_min = utils.quality_set[2]},
     {type = "item", name = "lead-plate", amount = 10},
     {type = "item", name = "refined-concrete", amount = 20},
     {type = "item", name = "foundry", amount = 1},
@@ -50,7 +50,7 @@ data.raw["recipe"]["lead-construction-robot"].ingredients = {
 
 -- Aqua regia
 data.raw["recipe"]["aqua-regia"].ingredients = {
-    {type = "item", name = "calcite", amount = 2, quality_min = "uncommon"},
+    {type = "item", name = "calcite", amount = 2, quality_min = utils.quality_set[2]},
     {type = "fluid", name = "nitric-acid", amount = 50},
     {type = "fluid", name = "hydrogen-chloride", amount = 150},
 }
@@ -65,8 +65,8 @@ data.raw["assembling-machine"]["smelting-plant"].effect_receiver.base_effect = {
 
 -- Scrubber
 data.raw["recipe"]["scrubber"].ingredients = {
-    {type = "item", name = "iron-gear-wheel", amount = 15, quality_min = "uncommon"},
-    {type = "item", name = "carbon-fiber", amount = 10, quality_min = "uncommon"},
+    {type = "item", name = "iron-gear-wheel", amount = 15, quality_min = utils.quality_set[2]},
+    {type = "item", name = "carbon-fiber", amount = 10, quality_min = utils.quality_set[2]},
     {type = "item", name = "lead-plate", amount = 10},
     {type = "item", name = "anti-corrosion-cladding", amount = 10},
     {type = "item", name = "pipe", amount = 5},
@@ -80,7 +80,7 @@ table.insert(data.raw["recipe"]["gleban-air-scrubbing"].surface_conditions, {
 
 -- Hydrogen chloride
 data.raw["recipe"]["hydrogen-chloride"].ingredients = {
-    {type = "item", name = "copper-plate", amount = 1, quality_min = "uncommon"},
+    {type = "item", name = "copper-plate", amount = 1, quality_min = utils.quality_set[2]},
     {type = "fluid", name = "chlorine", amount = 50},
     {type = "fluid", name = "hydrogen", amount = 50},
 }
@@ -96,7 +96,7 @@ data.raw["assembling-machine"]["biovat"].crafting_speed = 0.75
 -- Biovat
 data.raw["recipe"]["biovat"].ingredients = {
     {type = "item", name = "biochamber", amount = 1},
-    {type = "item", name = "copper-plate", amount = 10, quality_min = "uncommon"},
+    {type = "item", name = "copper-plate", amount = 10, quality_min = utils.quality_set[2]},
     {type = "item", name = "processing-unit", amount = 5},
     {type = "item", name = "nutrients", amount = 5},
     {type = "item", name = "eschatotaxite-sprout", amount = 5},

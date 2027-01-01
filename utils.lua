@@ -1248,7 +1248,7 @@ table.insert(utils.t10_sp_panglia, {"hyperlanes-enlightenment-science-pack", 1})
 -- Quality configuration
 utils.quality_set_standard = {
     [0] = "broken",
-    [1] = "normal",
+    [1] = nil,
     [2] = "uncommon",
     [3] = "rare",
     [4] = "epic",
@@ -1259,13 +1259,13 @@ utils.quality_set_standard = {
 
 utils.quality_set_off = {
     [0] = "broken",
-    [1] = "normal",
-    [2] = "normal",
-    [3] = "normal",
-    [4] = "normal",
-    [5] = "normal",
-    [6] = "normal",
-    [7] = "normal"
+    [1] = nil,
+    [2] = nil,
+    [3] = nil,
+    [4] = nil,
+    [5] = nil,
+    [6] = nil,
+    [7] = nil
 }
 
 utils.quality_set = utils.quality_set_standard

@@ -21,8 +21,8 @@ data.raw["technology"]["planetaris-polishing"].prerequisites = {"planetaris-meta
 
 -- Polishing compound
 data.raw["recipe"]["planetaris-polishing-compound"].ingredients = {
-    {type = "item", name = "iron-ore", amount = 20, quality_min = "rare"},
-    {type = "item", name = "planet-crucible-ruby", amount = 1, quality_min = "uncommon"}, -- DUDE irl corundum is used as a polishing abrasive YES!!!!!
+    {type = "item", name = "iron-ore", amount = 20, quality_min = utils.quality_set[3]},
+    {type = "item", name = "planet-crucible-ruby", amount = 1, quality_min = utils.quality_set[2]}, -- DUDE irl corundum is used as a polishing abrasive YES!!!!!
     {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1},
     {type = "fluid", name = "hyperlanes-metamaterial-microsuspension", amount = 10},
 }
@@ -49,20 +49,20 @@ data.raw["recipe"]["planetaris-raw-diamond"].main_product = "planetaris-raw-diam
 
 -- Polisher
 data.raw["recipe"]["planetaris-polisher"].ingredients = {
-    {type = "item", name = "tungsten-plate", amount = 25, quality_min = "rare"},
-    {type = "item", name = "processing-unit", amount = 25, quality_min = "rare"},
+    {type = "item", name = "tungsten-plate", amount = 25, quality_min = utils.quality_set[3]},
+    {type = "item", name = "processing-unit", amount = 25, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-raw-quartz", amount = 50},
     {type = "item", name = "hyperlanes-sealant", amount = 5},
-    {type = "item", name = "centrifuge", amount = 1, quality_min = "uncommon"},
+    {type = "item", name = "centrifuge", amount = 1, quality_min = utils.quality_set[2]},
 }
 
 
 -- Geode mining drill
 data.raw["recipe"]["hyarion-geode-mining-drill"].ingredients = {
-    {type = "item", name = "tungsten-plate", amount = 10, quality_min = "rare"},
-    {type = "item", name = "processing-unit", amount = 5, quality_min = "rare"},
+    {type = "item", name = "tungsten-plate", amount = 10, quality_min = utils.quality_set[3]},
+    {type = "item", name = "processing-unit", amount = 5, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-polished-quartz", amount = 10},
-    {type = "item", name = "big-mining-drill", amount = 1, quality_min = "uncommon"},
+    {type = "item", name = "big-mining-drill", amount = 1, quality_min = utils.quality_set[2]},
 }
 
 
@@ -72,14 +72,14 @@ data.raw["recipe"]["planetaris-fiber-optics-cable"].ingredients = {
     {type = "item", name = "planetaris-polished-diamond", amount = 1},
     {type = "item", name = "planetaris-polished-sapphire", amount = 1},
     {type = "item", name = "planet-crucible-hydrogen-cable", amount = 1},
-    {type = "item", name = "muluna-data-cable", amount = 2, quality_min = "rare"},
+    {type = "item", name = "muluna-data-cable", amount = 2, quality_min = utils.quality_set[3]},
 }
 
 
 -- Silica (accessible in T5)
 data.raw["recipe"]["planetaris-silica"].ingredients = {
-    {type = "item", name = "calcite", amount = 1, quality_min = "uncommon"},
-    {type = "item", name = "silicon", amount = 1, quality_min = "uncommon"},
+    {type = "item", name = "calcite", amount = 1, quality_min = utils.quality_set[2]},
+    {type = "item", name = "silicon", amount = 1, quality_min = utils.quality_set[2]},
     {type = "item", name = "planetaris-raw-quartz", amount = 5},
     {type = "fluid", name = "sulfuric-acid", amount = 1},
 }
@@ -87,8 +87,8 @@ data.raw["recipe"]["planetaris-silica"].ingredients = {
 
 -- Crystallization motor
 data.raw["recipe"]["planetaris-crystalization-motor"].ingredients = {
-    {type = "item", name = "electric-engine-unit", amount = 1, quality_min = "rare"},
-    {type = "item", name = "processing-unit", amount = 3, quality_min = "rare"},
+    {type = "item", name = "electric-engine-unit", amount = 1, quality_min = utils.quality_set[3]},
+    {type = "item", name = "processing-unit", amount = 3, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-polished-emerald", amount = 5},
     {type = "item", name = "planetaris-polished-quartz", amount = 5},
     {type = "item", name = "planetaris-heavy-glass", amount = 1},
@@ -104,7 +104,7 @@ data.raw["recipe"]["planetaris-crystalization-motor"].surface_conditions = {
 
 -- Simulating unit
 data.raw["recipe"]["planetaris-simulating-unit"].ingredients = {
-    {type = "item", name = "processing-unit", amount = 1, quality_min = "rare"},
+    {type = "item", name = "processing-unit", amount = 1, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-silica", amount = 5},
     {type = "item", name = "planetaris-fiber-optics-cable", amount = 2},
     {type = "item", name = "supercapacitor", amount = 1},
@@ -121,10 +121,10 @@ data.raw["recipe"]["planetaris-simulating-unit"].surface_conditions = {
 
 -- Assembling machine 4
 data.raw["recipe"]["planetaris-assembling-machine-4"].ingredients = {
-    {type = "item", name = "assembling-machine-3", amount = 2, quality_min = "uncommon"},
+    {type = "item", name = "assembling-machine-3", amount = 2, quality_min = utils.quality_set[2]},
     {type = "item", name = "planetaris-simulating-unit", amount = 5},
-    {type = "item", name = "speed-module-3", amount = 2, quality_min = "rare"},
-    {type = "item", name = "steel-plate", amount = 50, quality_min = "rare"},
+    {type = "item", name = "speed-module-3", amount = 2, quality_min = utils.quality_set[3]},
+    {type = "item", name = "steel-plate", amount = 50, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-heavy-glass", amount = 5},
     {type = "fluid", name = "planet-crucible-hydraulic-fluid", amount = 50},
 }
@@ -154,21 +154,21 @@ data.raw["recipe"]["planetaris-nanoscale-lens"].ingredients = {
 
 
 -- Particle manipulator
-table.insert(data.raw["recipe"]["planetaris-particle-manipulator"].ingredients, {type = "item", name = "electromagnetic-plant", amount = 1, quality_min = "uncommon"})
+table.insert(data.raw["recipe"]["planetaris-particle-manipulator"].ingredients, {type = "item", name = "electromagnetic-plant", amount = 1, quality_min = utils.quality_set[2]})
 
 
 -- Refraction ray collectors
 data.raw["recipe"]["planetaris-refraction-ray-collector"].ingredients = {
-    {type = "item", name = "aluminum-plate", amount = 5, quality_min = "rare"},
+    {type = "item", name = "aluminum-plate", amount = 5, quality_min = utils.quality_set[3]},
     {type = "item", name = "copper-cable", amount = 10},
     {type = "item", name = "planetaris-raw-quartz", amount = 5},
-    {type = "item", name = "lightning-collector", amount = 1, quality_min = "uncommon"},
+    {type = "item", name = "lightning-collector", amount = 1, quality_min = utils.quality_set[2]},
 }
 
 data.raw["recipe"]["planetaris-big-refraction-ray-collector"].ingredients = {
     {type = "item", name = "planetaris-heavy-glass", amount = 2},
-    {type = "item", name = "tungsten-plate", amount = 10, quality_min = "rare"},
-    {type = "item", name = "processing-unit", amount = 5, quality_min = "rare"},
+    {type = "item", name = "tungsten-plate", amount = 10, quality_min = utils.quality_set[3]},
+    {type = "item", name = "processing-unit", amount = 5, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-crystalization-motor", amount = 1},
     {type = "item", name = "planetaris-refraction-ray-collector", amount = 1},
 }
@@ -182,7 +182,7 @@ data.raw["technology"]["planetaris-space-facilities-1"].essential = false
 data.raw["recipe"]["planetaris-space-manufacturer"].ingredients = {
     {type = "item", name = "planetaris-assembling-machine-4", amount = 1},
     {type = "item", name = "planetaris-fiber-optics-cable", amount = 30},
-    {type = "item", name = "tungsten-plate", amount = 50, quality_min = "rare"},
+    {type = "item", name = "tungsten-plate", amount = 50, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-simulating-unit", amount = 15},
     {type = "item", name = "planetaris-crystalization-motor", amount = 10},
     {type = "item", name = "planetaris-beryllium-plate", amount = 60},
@@ -222,8 +222,8 @@ data.raw["recipe"]["planetaris-hyper-splitter"].results = {
 
 -- Carbon nanotube
 data.raw["recipe"]["planetaris-carbon-nanotube"].ingredients = {
-    {type = "item", name = "carbon", amount = 20, quality_min = "uncommon"},
-    {type = "item", name = "carbon-fiber", amount = 10, quality_min = "uncommon"},
+    {type = "item", name = "carbon", amount = 20, quality_min = utils.quality_set[2]},
+    {type = "item", name = "carbon-fiber", amount = 10, quality_min = utils.quality_set[2]},
     {type = "item", name = "planetaris-polished-quartz", amount = 5},
     {type = "fluid", name = "lava", amount = 50},
     {type = "item", name = "hyperlanes-activated-elementary-catalyst", amount = 1},
@@ -237,8 +237,8 @@ data.raw["recipe"]["planetaris-carbon-nanotube"].main_product = "planetaris-carb
 
 -- Advanced carbon nanotube
 data.raw["recipe"]["planetaris-advanced-carbon-nanotube"].ingredients = {
-    {type = "item", name = "carbon", amount = 20, quality_min = "rare"},
-    {type = "item", name = "carbon-fiber", amount = 10, quality_min = "rare"},
+    {type = "item", name = "carbon", amount = 20, quality_min = utils.quality_set[3]},
+    {type = "item", name = "carbon-fiber", amount = 10, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-polished-diamond", amount = 3},
     {type = "fluid", name = "molten-copper", amount = 50},
     {type = "fluid", name = "molten-iron", amount = 50},
@@ -253,7 +253,7 @@ data.raw["recipe"]["planetaris-advanced-carbon-nanotube"].main_product = "planet
 
 -- EM radar
 data.raw["recipe"]["planetaris-electromagnetic-radar"].ingredients = {
-    {type = "item", name = "tungsten-plate", amount = 35, quality_min = "rare"},
+    {type = "item", name = "tungsten-plate", amount = 35, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-simulating-unit", amount = 20},
     {type = "item", name = "planetaris-refractory-ceramics", amount = 10},
     {type = "item", name = "planetaris-bismuth-transistor", amount = 10},
@@ -263,7 +263,7 @@ data.raw["recipe"]["planetaris-electromagnetic-radar"].ingredients = {
 
 -- Ruby laser
 data.raw["recipe"]["planetaris-ruby-laser-turret"].ingredients = {
-    {type = "item", name = "tungsten-plate", amount = 20, quality_min = "rare"},
+    {type = "item", name = "tungsten-plate", amount = 20, quality_min = utils.quality_set[3]},
     {type = "item", name = "advanced-circuit", amount = 5},
     {type = "item", name = "planetaris-ruby-laser", amount = 2},
     {type = "item", name = "planet-crucible-laser-turret", amount = 2},
@@ -272,8 +272,8 @@ data.raw["recipe"]["planetaris-ruby-laser-turret"].ingredients = {
 
 -- Bismuth transistor
 data.raw["recipe"]["planetaris-bismuth-transistor"].ingredients = {
-    {type = "item", name = "plastic-bar", amount = 5, quality_min = "rare"},
-    {type = "item", name = "copper-cable", amount = 20, quality_min = "rare"},
+    {type = "item", name = "plastic-bar", amount = 5, quality_min = utils.quality_set[3]},
+    {type = "item", name = "copper-cable", amount = 20, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-polished-bismuth", amount = 2},
     {type = "fluid", name = "sulfuric-acid", amount = 50},
 }

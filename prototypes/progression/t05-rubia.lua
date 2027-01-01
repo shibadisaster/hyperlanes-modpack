@@ -11,7 +11,7 @@ local metamicrosuspension_recipe = {
         {type = "item", name = "rubia-bacteria-A", amount = 3},
         {type = "item", name = "rubia-bacteria-B", amount = 3},
         {type = "item", name = "craptonite-frame", amount = 10},
-        {type = "item", name = "muluna-microcellular-plastic", amount = 10, quality_min = "rare"},
+        {type = "item", name = "muluna-microcellular-plastic", amount = 10, quality_min = utils.quality_set[3]},
     },
     energy_required = 30.0,
     results = {
@@ -124,7 +124,7 @@ for index, category_name in ipairs(utils.launch_categories) do
         effects = {},
         research_trigger = {
             type = "craft-item",
-            -- item = {name = "yeet-" .. utils.resources_to_launch[category_name], quality = "broken", comparator = "="},
+            -- item = {name = "yeet-" .. utils.resources_to_launch[category_name], quality = utils.quality_set[0], comparator = "="},
             item = "yeet-" .. utils.resources_to_launch[category_name],
             count = utils.resource_base_cost[category_name]
         },

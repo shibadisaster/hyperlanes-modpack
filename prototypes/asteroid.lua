@@ -503,13 +503,13 @@ for index, planet_name in ipairs(utils.planets) do
                 }
             },
             ingredients = {
-                {type = "item", name = asteroid_name, amount = 1, quality_min = "broken", quality_max = "broken"},
+                {type = "item", name = asteroid_name, amount = 1, quality_min = utils.quality_set[0], quality_max = utils.quality_set[0]},
                 {type = "fluid", name = "water", amount = math.ceil(data_base * (data_req_mult_per_quality ^ -1) * data_req_mult_per_tier ^ (utils.planet_tier_associations[planet_name] - 1))}
             },
             energy_required = 2.0 * 1.35 ^ (utils.planet_tier_associations[planet_name] - 1),
             results = {
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "broken", quality_max = "broken", shared_probability = {min = 0.00, max = 0.80}},
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal", shared_probability = {min = 0.80, max = 1.00}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[0], quality_max = utils.quality_set[0], shared_probability = {min = 0.00, max = 0.80}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1], shared_probability = {min = 0.80, max = 1.00}},
             },
             -- main_product = asteroid_name,
             allow_productivity = false,
@@ -544,13 +544,13 @@ for index, planet_name in ipairs(utils.planets) do
                 }
             },
             ingredients = {
-                {type = "item", name = asteroid_name, amount = 1, quality_min = "normal", quality_max = "normal"},
+                {type = "item", name = asteroid_name, amount = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]},
                 {type = "fluid", name = "muluna-astronomical-data", amount = math.ceil(data_base * (data_req_mult_per_quality ^ 0) * data_req_mult_per_tier ^ (utils.planet_tier_associations[planet_name] - 1)), fluidbox_index = 30}
             },
             energy_required = 3.0 * 1.35 ^ (utils.planet_tier_associations[planet_name] - 1),
             results = {
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "normal", quality_max = "normal", shared_probability = {min = 0.00, max = 0.40}},
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "uncommon", quality_max = "uncommon", shared_probability = {min = 0.40, max = 0.50}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1], shared_probability = {min = 0.00, max = 0.40}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[2], quality_max = utils.quality_set[2], shared_probability = {min = 0.40, max = 0.50}},
             },
             -- main_product = asteroid_name,
             allow_productivity = false,
@@ -585,13 +585,13 @@ for index, planet_name in ipairs(utils.planets) do
                 }
             },
             ingredients = {
-                {type = "item", name = asteroid_name, amount = 1, quality_min = "uncommon", quality_max = "uncommon"},
+                {type = "item", name = asteroid_name, amount = 1, quality_min = utils.quality_set[2], quality_max = utils.quality_set[2]},
                 {type = "fluid", name = "muluna-astronomical-data", amount = math.ceil(data_base * (data_req_mult_per_quality ^ 1) * data_req_mult_per_tier ^ (utils.planet_tier_associations[planet_name] - 1)), fluidbox_index = 30}
             },
             energy_required = 4.0 * 1.35 ^ (utils.planet_tier_associations[planet_name] - 1),
             results = {
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "uncommon", quality_max = "uncommon", shared_probability = {min = 0.00, max = 0.40}},
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "rare", quality_max = "rare", shared_probability = {min = 0.40, max = 0.50}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[2], quality_max = utils.quality_set[2], shared_probability = {min = 0.00, max = 0.40}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[3], quality_max = utils.quality_set[3], shared_probability = {min = 0.40, max = 0.50}},
             },
             -- main_product = asteroid_name,
             allow_productivity = false,
@@ -626,13 +626,13 @@ for index, planet_name in ipairs(utils.planets) do
                 }
             },
             ingredients = {
-                {type = "item", name = asteroid_name, amount = 1, quality_min = "rare", quality_max = "rare"},
+                {type = "item", name = asteroid_name, amount = 1, quality_min = utils.quality_set[3], quality_max = utils.quality_set[3]},
                 {type = "fluid", name = "solved-equation-data", amount = math.ceil(data_base * (data_req_mult_per_quality ^ 2) * data_req_mult_per_tier ^ (utils.planet_tier_associations[planet_name] - 1)), fluidbox_index = 30},
             },
             energy_required = 5.0 * 1.35 ^ (utils.planet_tier_associations[planet_name] - 1),
             results = {
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "rare", quality_max = "rare", shared_probability = {min = 0.00, max = 0.40}},
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "epic", quality_max = "epic", shared_probability = {min = 0.40, max = 0.50}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[3], quality_max = utils.quality_set[3], shared_probability = {min = 0.00, max = 0.40}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[4], quality_max = utils.quality_set[4], shared_probability = {min = 0.40, max = 0.50}},
             },
             -- main_product = asteroid_name,
             allow_productivity = false,
@@ -667,13 +667,13 @@ for index, planet_name in ipairs(utils.planets) do
                 }
             },
             ingredients = {
-                {type = "item", name = asteroid_name, amount = 1, quality_min = "epic", quality_max = "epic"},
+                {type = "item", name = asteroid_name, amount = 1, quality_min = utils.quality_set[4], quality_max = utils.quality_set[4]},
                 {type = "fluid", name = "cosmic-data", amount = math.ceil(data_base * (data_req_mult_per_quality ^ 3) * data_req_mult_per_tier ^ (utils.planet_tier_associations[planet_name] - 1)), fluidbox_index = 30}
             },
             energy_required = 6.0 * 1.35 ^ (utils.planet_tier_associations[planet_name] - 1),
             results = {
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "epic", quality_max = "epic", shared_probability = {min = 0.00, max = 0.40}},
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "legendary", quality_max = "legendary", shared_probability = {min = 0.40, max = 0.50}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[4], quality_max = utils.quality_set[4], shared_probability = {min = 0.00, max = 0.40}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[5], quality_max = utils.quality_set[5], shared_probability = {min = 0.40, max = 0.50}},
             },
             -- main_product = asteroid_name,
             allow_productivity = false,
@@ -708,13 +708,13 @@ for index, planet_name in ipairs(utils.planets) do
                 }
             },
             ingredients = {
-                {type = "item", name = asteroid_name, amount = 1, quality_min = "legendary", quality_max = "legendary"},
+                {type = "item", name = asteroid_name, amount = 1, quality_min = utils.quality_set[5], quality_max = utils.quality_set[5]},
                 {type = "fluid", name = "cosmic-data", amount = math.ceil(data_base * (data_req_mult_per_quality ^ 4) * data_req_mult_per_tier ^ (utils.planet_tier_associations[planet_name] - 1)), fluidbox_index = 30}
             },
             energy_required = 7.0 * 1.35 ^ (utils.planet_tier_associations[planet_name] - 1),
             results = {
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "legendary", quality_max = "legendary", shared_probability = {min = 0.00, max = 0.40}},
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "mythic", quality_max = "mythic", shared_probability = {min = 0.40, max = 0.50}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[5], quality_max = utils.quality_set[5], shared_probability = {min = 0.00, max = 0.40}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[6], quality_max = utils.quality_set[6], shared_probability = {min = 0.40, max = 0.50}},
             },
             -- main_product = asteroid_name,
             allow_productivity = false,
@@ -749,13 +749,13 @@ for index, planet_name in ipairs(utils.planets) do
                 }
             },
             ingredients = {
-                {type = "item", name = asteroid_name, amount = 1, quality_min = "mythic", quality_max = "mythic"},
+                {type = "item", name = asteroid_name, amount = 1, quality_min = utils.quality_set[6], quality_max = utils.quality_set[6]},
                 {type = "fluid", name = "timewarp_data", amount = math.ceil(data_base * (data_req_mult_per_quality ^ 5) * data_req_mult_per_tier ^ (utils.planet_tier_associations[planet_name] - 1)), fluidbox_index = 30}
             },
             energy_required = 8.0 * 1.35 ^ (utils.planet_tier_associations[planet_name] - 1),
             results = {
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "mythic", quality_max = "mythic", shared_probability = {min = 0.00, max = 0.40}},
-                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = "ethereal", quality_max = "ethereal", shared_probability = {min = 0.40, max = 0.50}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[6], quality_max = utils.quality_set[6], shared_probability = {min = 0.00, max = 0.40}},
+                {type = "item", name = asteroid_name, amount = 1, ignored_by_stats = 1, ignored_by_productivity = 1, quality_min = utils.quality_set[7], quality_max = utils.quality_set[7], shared_probability = {min = 0.40, max = 0.50}},
             },
             -- main_product = asteroid_name,
             allow_productivity = false,

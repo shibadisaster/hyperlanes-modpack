@@ -8,7 +8,7 @@ data.raw["technology"]["craptonite-processing"].essential = true
 
 -- Quality module 2
 data.raw["recipe"]["quality-module-2"].ingredients = {
-    {type = "item", name = "quality-module", amount = 4, quality_min = "uncommon"},
+    {type = "item", name = "quality-module", amount = 4, quality_min = utils.quality_set[2]},
     {type = "item", name = "advanced-circuit", amount = 5},
     {type = "item", name = "processing-unit", amount = 5},
     {type = "item", name = "planetaris-heavy-glass", amount = 2},
@@ -55,8 +55,8 @@ data.raw["technology"]["rubia-craptonite-sunglasses"].hidden = true
 
 -- Long stack inserter
 data.raw["recipe"]["long-stack-inserter"].ingredients = {
-    {type = "item", name = "tungsten-plate", amount = 4, quality_min = "uncommon"},
-    {type = "item", name = "carbon-fiber", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-plate", amount = 4, quality_min = utils.quality_set[2]},
+    {type = "item", name = "carbon-fiber", amount = 5, quality_min = utils.quality_set[2]},
     {type = "item", name = "processing-unit", amount = 2},
     {type = "item", name = "long-handed-inserter", amount = 1},
 }

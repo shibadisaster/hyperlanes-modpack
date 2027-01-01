@@ -10,8 +10,8 @@ data.raw["technology"]["planetaris-tellus-rocket-silo"].essential = false
 
 -- Bioassembler
 data.raw["recipe"]["planetaris-bioassembler-seed"].ingredients = {
-    {type = "item", name = "planetaris-assembling-machine-4", amount = 1, quality_min = "rare"},
-    {type = "item", name = "biochamber", amount = 1, quality_min = "epic"},
+    {type = "item", name = "planetaris-assembling-machine-4", amount = 1, quality_min = utils.quality_set[3]},
+    {type = "item", name = "biochamber", amount = 1, quality_min = utils.quality_set[4]},
     {type = "item", name = "ai-tier-10", amount = 1},
     {type = "item", name = "planetaris-magnesium-sheet", amount = 20},
     {type = "item", name = "planetaris-crystalization-motor", amount = 20},
@@ -25,11 +25,11 @@ data.raw["recipe"]["planetaris-bioassembler-seed"].categories = {"organic"}
 
 -- Incubator
 data.raw["recipe"]["planetaris-incubator"].ingredients = {
-    {type = "item", name = "biochamber", amount = 1, quality_min = "epic"},
+    {type = "item", name = "biochamber", amount = 1, quality_min = utils.quality_set[4]},
     {type = "item", name = "ai-tier-10", amount = 1},
     {type = "item", name = "quantum-processor", amount = 20},
     {type = "item", name = "planetaris-magnesium-sheet", amount = 20},
-    {type = "item", name = "anti-corrosion-cladding", amount = 20, quality_min = "legendary"},
+    {type = "item", name = "anti-corrosion-cladding", amount = 20, quality_min = utils.quality_set[5]},
     {type = "item", name = "planetaris-root", amount = 50},
     {type = "fluid", name = "hyperlanes-bioslurry", amount = 50},
 }
@@ -38,11 +38,11 @@ data.raw["recipe"]["planetaris-incubator"].categories = {"organic"}
 
 -- Roots
 data.raw["recipe"]["planetaris-root"].ingredients = {
-    {type = "item", name = "cellulose", amount = 10, quality_min = "legendary"},
+    {type = "item", name = "cellulose", amount = 10, quality_min = utils.quality_set[5]},
     {type = "item", name = "planetaris-compost", amount = 20},
     {type = "item", name = "planetaris-magnesium-sheet", amount = 5},
     {type = "item", name = "maraxsis-super-sealant-substance", amount = 2},
-    {type = "item", name = "anti-corrosion-cladding", amount = 2, quality_min = "legendary"},
+    {type = "item", name = "anti-corrosion-cladding", amount = 2, quality_min = utils.quality_set[5]},
     {type = "fluid", name = "hyperlanes-bioslurry", amount = 5},
 }
 
@@ -54,7 +54,7 @@ data.raw["recipe"]["planetaris-root-filler"].ingredients = {
 
 data.raw["recipe"]["planetaris-root-to-ground"].ingredients = {
     {type = "item", name = "planetaris-root", amount = 10},
-    {type = "item", name = "cellulose", amount = 10, quality_min = "legendary"},
+    {type = "item", name = "cellulose", amount = 10, quality_min = utils.quality_set[5]},
 }
 
 data.raw["recipe"]["planetaris-root-pump"].ingredients = {
@@ -65,8 +65,8 @@ data.raw["recipe"]["planetaris-root-pump"].ingredients = {
 
 data.raw["recipe"]["planetaris-root-storage-tank"].ingredients = {
     {type = "item", name = "planetaris-root", amount = 5},
-    {type = "item", name = "cellulose", amount = 20, quality_min = "legendary"},
-    {type = "item", name = "storage-tank", amount = 1, quality_min = "epic"},
+    {type = "item", name = "cellulose", amount = 20, quality_min = utils.quality_set[5]},
+    {type = "item", name = "storage-tank", amount = 1, quality_min = utils.quality_set[4]},
 }
 
 
@@ -83,18 +83,18 @@ table.insert(
 
 -- Air purifier
 data.raw["recipe"]["planetaris-air-purifier"].ingredients = {
-    {type = "item", name = "scrubber", amount = 1, quality_min = "epic"},
+    {type = "item", name = "scrubber", amount = 1, quality_min = utils.quality_set[4]},
     {type = "item", name = "ai-tier-10", amount = 1},
     {type = "item", name = "quantum-processor", amount = 5},
     {type = "item", name = "planetaris-magnesium-sheet", amount = 10},
-    {type = "item", name = "anti-corrosion-cladding", amount = 10, quality_min = "legendary"},
+    {type = "item", name = "anti-corrosion-cladding", amount = 10, quality_min = utils.quality_set[5]},
     {type = "item", name = "planetaris-crystalization-motor", amount = 2},
 }
 
 
 -- Artificial soils
 data.raw["recipe"]["planetaris-artificial-chlorophyll-soil"].ingredients = {
-    {type = "item", name = "nutrients", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "nutrients", amount = 5, quality_min = utils.quality_set[2]},
     {type = "item", name = "planetaris-chloroplast-seed", amount = 2},
     {type = "item", name = "artificial-yumako-soil", amount = 5},
     {type = "fluid", name = "planetaris-seed-compound", amount = 20},
@@ -102,7 +102,7 @@ data.raw["recipe"]["planetaris-artificial-chlorophyll-soil"].ingredients = {
 }
 
 data.raw["recipe"]["planetaris-artificial-mycelia-soil"].ingredients = {
-    {type = "item", name = "nutrients", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "nutrients", amount = 5, quality_min = utils.quality_set[2]},
     {type = "item", name = "planetaris-myceliae-seed", amount = 2},
     {type = "item", name = "artificial-jellynut-soil", amount = 5},
     {type = "fluid", name = "planetaris-seed-compound", amount = 20},
@@ -112,7 +112,7 @@ data.raw["recipe"]["planetaris-artificial-mycelia-soil"].ingredients = {
 
 -- Overgrowth soils
 data.raw["recipe"]["planetaris-overgrowth-chlorophyll-soil"].ingredients = {
-    {type = "item", name = "nutrients", amount = 10, quality_min = "rare"},
+    {type = "item", name = "nutrients", amount = 10, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-magnesium-dust", amount = 50},
     {type = "item", name = "planetaris-chloroplast-seed", amount = 5},
     {type = "item", name = "planetaris-wasp-egg", amount = 10},
@@ -122,7 +122,7 @@ data.raw["recipe"]["planetaris-overgrowth-chlorophyll-soil"].ingredients = {
 }
 
 data.raw["recipe"]["planetaris-overgrowth-mycelia-soil"].ingredients = {
-    {type = "item", name = "nutrients", amount = 10, quality_min = "rare"},
+    {type = "item", name = "nutrients", amount = 10, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-magnesium-dust", amount = 50},
     {type = "item", name = "planetaris-myceliae-seed", amount = 5},
     {type = "item", name = "planetaris-wasp-egg", amount = 10},
@@ -167,8 +167,8 @@ data.raw["recipe"]["planetaris-mycelia-processing"].categories = {"organic"}
 --     {type = "item", name = "maraxsis-super-sealant-substance", amount = 2}
 -- )
 data.raw["recipe"]["planetaris-polimer-skin"].ingredients = {
-    {type = "item", name = "muluna-microcellular-plastic", amount = 1, quality_min = "legendary"},
-    {type = "item", name = "nutrients", amount = 5, quality_min = "legendary"},
+    {type = "item", name = "muluna-microcellular-plastic", amount = 1, quality_min = utils.quality_set[5]},
+    {type = "item", name = "nutrients", amount = 5, quality_min = utils.quality_set[5]},
     {type = "item", name = "planetaris-mycelia-composite", amount = 2},
     {type = "item", name = "maraxsis-super-sealant-substance", amount = 2},
     {type = "fluid", name = "hyperlanes-bioslurry", amount = 20}
@@ -196,7 +196,7 @@ data.raw["logistic-robot"]["planetaris-logistic-robowasp"].max_payload_size = 1
 data.raw["logistic-robot"]["planetaris-logistic-robowasp"].speed = 0.05 * 4.0
 
 data.raw["recipe"]["planetaris-logistic-robowasp"].ingredients = {
-    {type = "item", name = "lead-logistic-robot", amount = 1, quality_min = "rare"},
+    {type = "item", name = "lead-logistic-robot", amount = 1, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-artificial-heart", amount = 1},
     {type = "item", name = "planetaris-polimer-skin", amount = 1},
     {type = "item", name = "planetaris-magnesium-sheet", amount = 5},
@@ -218,7 +218,7 @@ data.raw["assembling-machine"]["planetaris-bioassembler"].effect_receiver.base_e
 
 -- Three long handed inserter
 data.raw["recipe"]["planetaris-three-long-handed-inserter"].ingredients = {
-    {type = "item", name = "iron-plate", amount = 10, quality_min = "legendary"},
+    {type = "item", name = "iron-plate", amount = 10, quality_min = utils.quality_set[5]},
     {type = "item", name = "planetaris-magnesium-sheet", amount = 10},
     {type = "item", name = "long-handed-inserter", amount = 1},
 }
@@ -226,7 +226,7 @@ data.raw["recipe"]["planetaris-three-long-handed-inserter"].ingredients = {
 
 -- Preservation unit
 data.raw["recipe"]["planetaris-preservation-unit"].ingredients = {
-    {type = "item", name = "cryogenic-plant", amount = 1, quality_min = "epic"},
+    {type = "item", name = "cryogenic-plant", amount = 1, quality_min = utils.quality_set[4]},
     {type = "item", name = "planetaris-beryllium-plate", amount = 100},
     {type = "item", name = "quantum-processor", amount = 100},
     {type = "item", name = "planetaris-magnesium-sheet", amount = 50},

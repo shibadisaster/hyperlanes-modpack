@@ -17,7 +17,7 @@ data:extend({item})
 -- Forge
 data.raw["recipe"]["forge"].ingredients = {
     {type = "item", name = "assembling-machine-3", amount = 1},
-    {type = "item", name = "tungsten-plate", amount = 50, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-plate", amount = 50, quality_min = utils.quality_set[2]},
     {type = "item", name = "electric-engine-unit", amount = 50},
     {type = "item", name = "nickel-plate", amount = 100},
     {type = "item", name = "gunpowder", amount = 250},
@@ -26,7 +26,7 @@ data.raw["recipe"]["forge"].ingredients = {
 
 -- Lithium battery uses Lithium brine
 data.raw["recipe"]["lithium-battery"].ingredients = {
-    {type = "item", name = "battery", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "battery", amount = 5, quality_min = utils.quality_set[2]},
     {type = "item", name = "supercapacitor", amount = 10},
     {type = "fluid", name = "lithium-brine", amount = 100},
 }

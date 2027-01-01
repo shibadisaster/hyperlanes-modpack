@@ -11,7 +11,7 @@ local aeratedwater_recipe = {
     enabled = false,
     ingredients =
     {
-        {type = "item", name = "nutrients", amount = 5, quality_min = "legendary"},
+        {type = "item", name = "nutrients", amount = 5, quality_min = utils.quality_set[5]},
         {type = "fluid", name = "water", amount = 100},
         {type = "fluid", name = "carbon-dioxide", amount = 500},
     },
@@ -34,8 +34,8 @@ local oac_recipe = {
     ingredients =
     {
         {type = "item", name = "ske_algea_clump_iridium", amount = 1},
-        {type = "item", name = "iron-plate", amount = 5, quality_min = "legendary"},
-        {type = "item", name = "plutonium-238", amount = 5, quality_min = "uncommon"},
+        {type = "item", name = "iron-plate", amount = 5, quality_min = utils.quality_set[5]},
+        {type = "item", name = "plutonium-238", amount = 5, quality_min = utils.quality_set[2]},
     },
     energy_required = 10.0,
     results = {
@@ -76,7 +76,7 @@ local oip_recipe = {
     {
         {type = "item", name = "hyperlanes-osmium-plate", amount = 1},
         {type = "item", name = "iridium-plate", amount = 1},
-        {type = "item", name = "ske_ammonia_chilled_plate", amount = 5, quality_min = "rare"},
+        {type = "item", name = "ske_ammonia_chilled_plate", amount = 5, quality_min = utils.quality_set[3]},
         {type = "fluid", name = "deuterium", amount = 20},
     },
     energy_required = 15.0,

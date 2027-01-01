@@ -20,8 +20,8 @@ data.raw["recipe"]["petroleum-from-sand-sulfur-steam-carbon"].ingredients = {
 data.raw["recipe"]["glass"].ingredients = {
     {type = "item", name = "planetaris-heavy-glass", amount = 3},
     {type = "item", name = "planetaris-raw-diamond", amount = 3},
-    {type = "item", name = "silicon-carbide", amount = 5, quality_min = "rare"},
-    {type = "item", name = "carbon-fiber", amount = 5, quality_min = "rare"},
+    {type = "item", name = "silicon-carbide", amount = 5, quality_min = utils.quality_set[3]},
+    {type = "item", name = "carbon-fiber", amount = 5, quality_min = utils.quality_set[3]},
     {type = "fluid", name = "hyperlanes-superacid", amount = 20},
 }
 
@@ -37,8 +37,8 @@ data.raw["recipe"]["magnet"].ingredients = {
 
 -- Advanced data cable
 data.raw["recipe"]["optical-cable"].ingredients = {
-    {type = "item", name = "muluna-data-cable", amount = 2, quality_min = "rare"},
-    {type = "item", name = "silicon-carbide", amount = 1, quality_min = "rare"},
+    {type = "item", name = "muluna-data-cable", amount = 2, quality_min = utils.quality_set[3]},
+    {type = "item", name = "silicon-carbide", amount = 1, quality_min = utils.quality_set[3]},
     {type = "item", name = "glass", amount = 1},
     {type = "item", name = "planet-crucible-hydrogen-cable", amount = 1},
     {type = "item", name = "hyperlanes-sealant", amount = 1},
@@ -81,13 +81,13 @@ data.raw["recipe"]["datacell-empty"].ingredients = {
     {type = "item", name = "silicon-cell", amount = 1},
     {type = "item", name = "glass", amount = 1},
     {type = "item", name = "muluna-basic-hard-drive", amount = 1},
-    {type = "item", name = "processing-unit", amount = 1, quality_min = "rare"}
+    {type = "item", name = "processing-unit", amount = 1, quality_min = utils.quality_set[3]}
 }
 
 
 -- Cosmic scanner
 data.raw["recipe"]["moshine_cosmicscanner-construction-stage-1"].ingredients = {
-    {type = "item", name = "refined-concrete", amount = 1200, quality_min = "rare"},
+    {type = "item", name = "refined-concrete", amount = 1200, quality_min = utils.quality_set[3]},
     {type = "item", name = "tungsten-plate", amount = 600},
     {type = "item", name = "low-density-space-platform-foundation", amount = 500},
     {type = "item", name = "radar", amount = 50},
@@ -143,7 +143,7 @@ data.raw["recipe"]["data-processor"].categories = {
 data.raw["recipe"]["neural_computer"].ingredients = {
     {type = "item", name = "data-processor", amount = 1},
     {type = "item", name = "datacell-empty", amount = 100},
-    {type = "item", name = "processing-unit", amount = 50, quality_min = "rare"},
+    {type = "item", name = "processing-unit", amount = 50, quality_min = utils.quality_set[3]},
     {type = "item", name = "silicon-carbide", amount = 40},
     {type = "item", name = "magnet", amount = 20},
     {type = "item", name = "lithium-battery", amount = 10},
@@ -153,7 +153,7 @@ data.raw["recipe"]["neural_computer"].ingredients = {
 -- Optical fiber storage tank
 data.raw["recipe"]["opticalfiber-storage-tank"].ingredients = {
     {type = "item", name = "datacell-empty", amount = 100},
-    {type = "item", name = "processing-unit", amount = 15, quality_min = "rare"},
+    {type = "item", name = "processing-unit", amount = 15, quality_min = utils.quality_set[3]},
     {type = "item", name = "optical-cable", amount = 5},
     {type = "fluid", name = "hyperlanes-superacid", amount = 50},
 }
@@ -182,7 +182,7 @@ data.raw["recipe"]["opticalfiber-storage-tank"].categories = {
 -- Webbed processor
 data.raw["recipe"]["webbed_processor_tile"].ingredients = {
     {type = "item", name = "low-density-space-platform-foundation", amount = 1},
-    {type = "item", name = "processing-unit", amount = 1, quality_min = "rare"},
+    {type = "item", name = "processing-unit", amount = 1, quality_min = utils.quality_set[3]},
     {type = "item", name = "optical-cable", amount = 1},
     {type = "item", name = "model-stable", amount = 1},
 }
@@ -233,7 +233,7 @@ data.raw["recipe"]["rigor-module-3"].main_product = "rigor-module-3"
 
 -- Quality module 3
 data.raw["recipe"]["quality-module-3"].ingredients = {
-    {type = "item", name = "quality-module-2", amount = 4, quality_min = "rare"},
+    {type = "item", name = "quality-module-2", amount = 4, quality_min = utils.quality_set[3]},
     {type = "item", name = "processing-unit", amount = 5},
     {type = "item", name = "planetaris-simulating-unit", amount = 5},
     {type = "item", name = "ai-tier-6", amount = 1},
@@ -248,9 +248,9 @@ data.raw["recipe"]["quality-module-3"].main_product = "quality-module-3"
 -- Big solar panel
 data.raw["recipe"]["big-solar-panel"].ingredients = {
     {type = "item", name = "supercapacitor", amount = 30},
-    {type = "item", name = "silicon-cell", amount = 10, quality_min = "rare"},
+    {type = "item", name = "silicon-cell", amount = 10, quality_min = utils.quality_set[3]},
     {type = "item", name = "glass", amount = 5},
-    {type = "item", name = "refined-concrete", amount = 200, quality_min = "rare"},
+    {type = "item", name = "refined-concrete", amount = 200, quality_min = utils.quality_set[3]},
     {type = "item", name = "planetaris-advanced-solar-panel", amount = 8},
 }
 
@@ -258,18 +258,18 @@ data.raw["recipe"]["big-solar-panel"].ingredients = {
 -- Big accumulator
 data.raw["recipe"]["big-accumulator"].ingredients = {
     {type = "item", name = "supercapacitor", amount = 60},
-    {type = "item", name = "copper-cable", amount = 60, quality_min = "rare"},
+    {type = "item", name = "copper-cable", amount = 60, quality_min = utils.quality_set[3]},
     {type = "item", name = "magnet", amount = 10},
     {type = "item", name = "lithium-battery", amount = 20},
-    {type = "item", name = "refined-concrete", amount = 80, quality_min = "rare"},
+    {type = "item", name = "refined-concrete", amount = 80, quality_min = utils.quality_set[3]},
     {type = "item", name = "accumulator", amount = 12},
 }
 
 
 -- Space locomotive
 data.raw["recipe"]["space-locomotive"].ingredients = {
-    {type = "item", name = "steel-plate", amount = 20, quality_min = "rare"},
-    {type = "item", name = "processing-unit", amount = 20, quality_min = "rare"},
+    {type = "item", name = "steel-plate", amount = 20, quality_min = utils.quality_set[3]},
+    {type = "item", name = "processing-unit", amount = 20, quality_min = utils.quality_set[3]},
     {type = "item", name = "superconductor", amount = 10},
     {type = "item", name = "supercapacitor", amount = 5},
     {type = "item", name = "magnet", amount = 5},
@@ -277,38 +277,38 @@ data.raw["recipe"]["space-locomotive"].ingredients = {
 }
 
 data.raw["recipe"]["space-cargo-wagon"].ingredients = {
-    {type = "item", name = "steel-plate", amount = 20, quality_min = "rare"},
-    {type = "item", name = "processing-unit", amount = 10, quality_min = "rare"},
+    {type = "item", name = "steel-plate", amount = 20, quality_min = utils.quality_set[3]},
+    {type = "item", name = "processing-unit", amount = 10, quality_min = utils.quality_set[3]},
     {type = "item", name = "superconductor", amount = 10},
     {type = "item", name = "magnet", amount = 5},
     {type = "item", name = "cargo-wagon", amount = 1},
 }
 
 data.raw["recipe"]["space-fluid-wagon"].ingredients = {
-    {type = "item", name = "steel-plate", amount = 20, quality_min = "rare"},
-    {type = "item", name = "processing-unit", amount = 10, quality_min = "rare"},
+    {type = "item", name = "steel-plate", amount = 20, quality_min = utils.quality_set[3]},
+    {type = "item", name = "processing-unit", amount = 10, quality_min = utils.quality_set[3]},
     {type = "item", name = "superconductor", amount = 10},
     {type = "item", name = "magnet", amount = 5},
     {type = "item", name = "fluid-wagon", amount = 1},
 }
 
 data.raw["recipe"]["space-train-battery-charging-station"].ingredients = {
-    {type = "item", name = "steel-plate", amount = 20, quality_min = "rare"},
-    {type = "item", name = "processing-unit", amount = 10, quality_min = "rare"},
+    {type = "item", name = "steel-plate", amount = 20, quality_min = utils.quality_set[3]},
+    {type = "item", name = "processing-unit", amount = 10, quality_min = utils.quality_set[3]},
     {type = "item", name = "holmium-plate", amount = 2},
     {type = "item", name = "superconductor", amount = 5},
-    {type = "item", name = "battery", amount = 10, quality_min = "rare"},
+    {type = "item", name = "battery", amount = 10, quality_min = utils.quality_set[3]},
 }
 
 
 -- Sun heat cooler
 data.raw["recipe"]["sun_heat_cooler_1"].ingredients = {
-    {type = "item", name = "ice", amount = 20, quality_min = "rare"},
+    {type = "item", name = "ice", amount = 20, quality_min = utils.quality_set[3]},
     {type = "item", name = "offshore-pump", amount = 1},
 }
 data.raw["recipe"]["sun_heat_cooler_2"].ingredients = {
-    {type = "item", name = "silicon-carbide", amount = 10, quality_min = "epic"},
-    {type = "item", name = "electric-engine-unit", amount = 5, quality_min = "epic"},
+    {type = "item", name = "silicon-carbide", amount = 10, quality_min = utils.quality_set[4]},
+    {type = "item", name = "electric-engine-unit", amount = 5, quality_min = utils.quality_set[4]},
     {type = "item", name = "energy-shield-equipment", amount = 1},
     {type = "fluid", name = "fluoroketone-cold", amount = 10},
     {type = "item", name = "sun_heat_cooler_1", amount = 1},
@@ -317,9 +317,9 @@ data.raw["recipe"]["sun_heat_cooler_2"].ingredients = {
 
 -- AI trainer
 data.raw["recipe"]["ai-trainer"].ingredients = {
-    {type = "item", name = "concrete", amount = 100, quality_min = "rare"},
+    {type = "item", name = "concrete", amount = 100, quality_min = utils.quality_set[3]},
     {type = "item", name = "glass", amount = 100},
-    {type = "item", name = "processing-unit", amount = 50, quality_min = "rare"},
+    {type = "item", name = "processing-unit", amount = 50, quality_min = utils.quality_set[3]},
     {type = "item", name = "model-stable", amount = 10},
     {type = "item", name = "data-processor", amount = 1},
     {type = "item", name = "model-unstable", amount = 1},

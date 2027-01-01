@@ -6,7 +6,7 @@ data.raw["technology"]["s1_gas_manipulation_science_pack"].essential = true
 
 -- Ceramic
 data.raw["recipe"]["ceramic"].ingredients = {
-    {type = "item", name = "maraxsis-glass-panes", amount = 1, quality_min = "rare"},
+    {type = "item", name = "maraxsis-glass-panes", amount = 1, quality_min = utils.quality_set[3]},
     {type = "item", name = "foundation", amount = 1},
     {type = "fluid", name = "planetaris-pure-sand", amount = 100},
     {type = "fluid", name = "steam", amount = 150},
@@ -21,7 +21,7 @@ data.raw["recipe"]["ceramic"].categories = {"compressing"}
 data.raw["recipe"]["ske_mesh"].ingredients = {
     {type = "item", name = "ceramic", amount = 1},
     {type = "item", name = "planetaris-carbon-nanotube", amount = 5},
-    {type = "item", name = "carbon-fiber", amount = 10, quality_min = "legendary"},
+    {type = "item", name = "carbon-fiber", amount = 10, quality_min = utils.quality_set[5]},
 }
 
 
@@ -68,14 +68,14 @@ data.raw["recipe"]["nutrients-from-co2"].ingredients = {
     {type = "item", name = "algea_nutrient_clump", amount = 1},
 }
 data.raw["recipe"]["nutrients-from-co2"].results = {
-    {type = "item", name = "nutrients", amount = 10, quality_min = "rare"},
+    {type = "item", name = "nutrients", amount = 10, quality_min = utils.quality_set[3]},
     {type = "item", name = "algea_nutrient_clump", amount = 1, ignored_by_productivity = 1, affected_by_quality = false},
 }
 
 
 -- Water filter
 data.raw["recipe"]["ske_water_filter"].ingredients = {
-    {type = "item", name = "maraxsis-salt-filter", amount = 1, quality_min = "uncommon"},
+    {type = "item", name = "maraxsis-salt-filter", amount = 1, quality_min = utils.quality_set[2]},
     {type = "item", name = "ske_mesh", amount = 1},
     {type = "item", name = "ske_charcoal", amount = 1},
 }
@@ -83,9 +83,9 @@ data.raw["recipe"]["ske_water_filter"].ingredients = {
 
 -- Combustion furnace
 data.raw["recipe"]["combustion-furnace"].ingredients = {
-    {type = "item", name = "electric-furnace", amount = 1, quality_min = "epic"},
+    {type = "item", name = "electric-furnace", amount = 1, quality_min = utils.quality_set[4]},
     {type = "item", name = "flare-stack", amount = 1},
-    {type = "item", name = "lithium-plate", amount = 50, quality_min = "uncommon"},
+    {type = "item", name = "lithium-plate", amount = 50, quality_min = utils.quality_set[2]},
     {type = "item", name = "quantum-processor", amount = 10},
     {type = "item", name = "maraxsis-super-sealant-substance", amount = 20},
     {type = "item", name = "ske_algea_clump", amount = 2},
@@ -94,21 +94,21 @@ data.raw["recipe"]["combustion-furnace"].ingredients = {
 
 -- Electrolyzer
 data.raw["recipe"]["vesta-electrolyzer"].ingredients = {
-    {type = "item", name = "electromagnetic-plant", amount = 1, quality_min = "epic"},
+    {type = "item", name = "electromagnetic-plant", amount = 1, quality_min = utils.quality_set[4]},
     {type = "item", name = "planetaris-bismuth-transistor", amount = 10},
-    {type = "item", name = "lithium-plate", amount = 50, quality_min = "uncommon"},
+    {type = "item", name = "lithium-plate", amount = 50, quality_min = utils.quality_set[2]},
     {type = "item", name = "ske_ammonia_chilled_plate", amount = 20},
     {type = "item", name = "quantum-processor", amount = 20},
     {type = "item", name = "maraxsis-super-sealant-substance", amount = 20},
-    {type = "item", name = "superconductor", amount = 20, quality_min = "legendary"},
+    {type = "item", name = "superconductor", amount = 20, quality_min = utils.quality_set[5]},
 }
 
 
 -- Heating conductor
 data.raw["recipe"]["heating-conductor"].ingredients = {
-    {type = "item", name = "heat-exchanger", amount = 2, quality_min = "epic"},
-    {type = "item", name = "storage-tank", amount = 1, quality_min = "legendary"},
-    {type = "item", name = "heat-pipe", amount = 50, quality_min = "legendary"},
+    {type = "item", name = "heat-exchanger", amount = 2, quality_min = utils.quality_set[4]},
+    {type = "item", name = "storage-tank", amount = 1, quality_min = utils.quality_set[5]},
+    {type = "item", name = "heat-pipe", amount = 50, quality_min = utils.quality_set[5]},
     {type = "item", name = "ske_ammonia_chilled_plate", amount = 20},
     {type = "item", name = "quantum-processor", amount = 20},
     {type = "item", name = "maraxsis-super-sealant-substance", amount = 20},
@@ -118,7 +118,7 @@ data.raw["recipe"]["heating-conductor"].ingredients = {
 
 -- Supermagnet
 data.raw["recipe"]["supermagnet"].ingredients = {
-    {type = "item", name = "electromagnetic-plant", amount = 1, quality_min = "epic"},
+    {type = "item", name = "electromagnetic-plant", amount = 1, quality_min = utils.quality_set[4]},
     {type = "item", name = "hyperlanes-supercooled-magnet", amount = 20},
     {type = "item", name = "ske_ammonia_chilled_plate", amount = 20},
     {type = "item", name = "iridium-plate", amount = 10},
@@ -132,22 +132,22 @@ data.raw["recipe"]["supermagnet"].ingredients = {
 
 -- Ammonia chilled plate
 data.raw["recipe"]["ske_ammonia_chilled_plate"].ingredients = {
-    {type = "item", name = "lead-plate", amount = 1, quality_min = "legendary"},
-    {type = "item", name = "tungsten-plate", amount = 1, quality_min = "legendary"},
-    {type = "item", name = "aluminum-plate", amount = 1, quality_min = "legendary"},
-    {type = "item", name = "steel-plate", amount = 1, quality_min = "legendary"},
+    {type = "item", name = "lead-plate", amount = 1, quality_min = utils.quality_set[5]},
+    {type = "item", name = "tungsten-plate", amount = 1, quality_min = utils.quality_set[5]},
+    {type = "item", name = "aluminum-plate", amount = 1, quality_min = utils.quality_set[5]},
+    {type = "item", name = "steel-plate", amount = 1, quality_min = utils.quality_set[5]},
     {type = "item", name = "maraxsis-super-sealant-substance", amount = 1},
     {type = "fluid", name = "ammonia", amount = 50},
 }
 data.raw["recipe"]["ske_ammonia_chilled_plate"].results = {
-    {type = "item", name = "ske_ammonia_chilled_plate", amount = 2, quality_min = "normal", quality_max = "normal"},
+    {type = "item", name = "ske_ammonia_chilled_plate", amount = 2, quality_min = utils.quality_set[1], quality_max = utils.quality_set[1]},
 }
 
 
 -- Oxygenated fuel
 data.raw["recipe"]["fluorofuel"].ingredients = {
     {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_stats = 1},
-    {type = "item", name = "ice", amount = 10, quality_min = "legendary"},
+    {type = "item", name = "ice", amount = 10, quality_min = utils.quality_set[5]},
     {type = "fluid", name = "fluoroketone-cold", amount = 50},
     {type = "fluid", name = "oxygen", amount = 1000},
     {type = "fluid", name = "planet-crucible-thruster-oxidizer", amount = 200},
@@ -161,7 +161,7 @@ data.raw["recipe"]["fluorofuel"].main_product = "fluorofuel"
 -- Hydrogenated fuel
 data.raw["recipe"]["plasmafuel"].ingredients = {
     {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1, ignored_by_stats = 1},
-    {type = "item", name = "coal", amount = 10, quality_min = "legendary"},
+    {type = "item", name = "coal", amount = 10, quality_min = utils.quality_set[5]},
     {type = "fluid", name = "fusion-plasma", amount = 10},
     {type = "fluid", name = "hydrogen", amount = 1000},
     {type = "fluid", name = "planet-crucible-thruster-fuel", amount = 200},
@@ -214,11 +214,11 @@ data.raw["recipe"]["fusion-construction-robot"].ingredients = {
 }
 
 data.raw["recipe"]["ske_fusion_framework"].ingredients = {
-    {type = "item", name = "flying-robot-frame", amount = 2, quality_min = "legendary"},
+    {type = "item", name = "flying-robot-frame", amount = 2, quality_min = utils.quality_set[5]},
     {type = "item", name = "quantum-processor", amount = 1},
     {type = "item", name = "planetaris-crystalization-motor", amount = 1},
     {type = "item", name = "ske_empty_dt_canister", amount = 2},
-    {type = "item", name = "accumulator", amount = 1, quality_min = "legendary"},
+    {type = "item", name = "accumulator", amount = 1, quality_min = utils.quality_set[5]},
     {type = "fluid", name = "ske_dt_fuel", amount = 200},
 }
 data.raw["recipe"]["ske_fusion_framework"].categories = {"magnetics"}
@@ -256,10 +256,10 @@ data.raw["recipe"]["ske_supermagnetic"].results = {
 
 -- Fusion thruster
 data.raw["recipe"]["ske_fusion_thruster"].ingredients = {
-    {type = "item", name = "thruster", amount = 1, quality_min = "epic"},
-    {type = "item", name = "heating-conductor", amount = 1, quality_min = "rare"},
-    {type = "item", name = "refined-concrete", amount = 500, quality_min = "legendary"},
-    {type = "item", name = "steel-plate", amount = 500, quality_min = "legendary"},
+    {type = "item", name = "thruster", amount = 1, quality_min = utils.quality_set[4]},
+    {type = "item", name = "heating-conductor", amount = 1, quality_min = utils.quality_set[3]},
+    {type = "item", name = "refined-concrete", amount = 500, quality_min = utils.quality_set[5]},
+    {type = "item", name = "steel-plate", amount = 500, quality_min = utils.quality_set[5]},
     {type = "item", name = "quantum-processor", amount = 50},
     {type = "item", name = "iridium-plate", amount = 10},
     {type = "item", name = "hyperlanes-supercooled-magnet", amount = 10},
@@ -269,7 +269,7 @@ data.raw["recipe"]["ske_fusion_thruster"].ingredients = {
 
 -- DT fuel
 data.raw["recipe"]["ske_dt_fuel"].ingredients = {
-    {type = "item", name = "fusion-power-cell", amount = 1, quality_min = "rare"},
+    {type = "item", name = "fusion-power-cell", amount = 1, quality_min = utils.quality_set[3]},
     {type = "item", name = "hyperlanes-volatile-catalyst", amount = 1},
     {type = "fluid", name = "tritium", amount = 25},
     {type = "fluid", name = "deuterium", amount = 15},
@@ -287,7 +287,7 @@ data.raw["item"]["ske_dt_fuel_cell"].fuel_value = "100.0GJ"
 
 -- Fusion missile
 data.raw["recipe"]["fusion-missile"].ingredients = {
-    {type = "item", name = "steel-plate", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "steel-plate", amount = 5, quality_min = utils.quality_set[2]},
     {type = "item", name = "copper-cable", amount = 10},
     {type = "fluid", name = "fusion-plasma", amount = 5},
 }
@@ -299,7 +299,7 @@ data.raw["recipe"]["fusion-missile"].results = {
 
 -- Gas manipulation science pack
 data.raw["recipe"]["gas-manipulation-science-pack"].ingredients = {
-    {type = "item", name = "carbon", amount = 5, quality_min = "legendary"},
+    {type = "item", name = "carbon", amount = 5, quality_min = utils.quality_set[5]},
     {type = "item", name = "iridium-plate", amount = 5},
     {type = "item", name = "ske_algea_clump", amount = 5},
     {type = "fluid", name = "deuterium", amount = 25},

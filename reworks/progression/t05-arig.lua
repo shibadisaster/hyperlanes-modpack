@@ -6,14 +6,14 @@ data.raw["recipe"]["planetaris-sifter"].ingredients = {
     {type = "item", name = "steel-plate", amount = 10},
     {type = "item", name = "iron-gear-wheel", amount = 10},
     {type = "item", name = "processing-unit", amount = 5},
-    {type = "item", name = "carbon-fiber", amount = 20, quality_min = "uncommon"},
+    {type = "item", name = "carbon-fiber", amount = 20, quality_min = utils.quality_set[2]},
     {type = "item", name = "crusher", amount = 1},
     {type = "item", name = "hyperlanes-sealant", amount = 5},
 }
 
 -- Press
 data.raw["recipe"]["planetaris-press"].ingredients = {
-    {type = "item", name = "tungsten-plate", amount = 20, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-plate", amount = 20, quality_min = utils.quality_set[2]},
     {type = "item", name = "electric-engine-unit", amount = 10},
     {type = "item", name = "processing-unit", amount = 10},
     {type = "item", name = "planetaris-glass-panel", amount = 10},
@@ -24,7 +24,7 @@ data.raw["recipe"]["planetaris-press"].categories = {"crafting-with-fluid", "adv
 
 -- Condensing agricultural tower
 data.raw["recipe"]["condensing-agricultural-tower"].ingredients = {
-    {type = "item", name = "carbon-fiber", amount = 20, quality_min = "uncommon"},
+    {type = "item", name = "carbon-fiber", amount = 20, quality_min = utils.quality_set[2]},
     {type = "item", name = "processing-unit", amount = 25},
     {type = "item", name = "planetaris-glass-panel", amount = 10},
     {type = "item", name = "hyperlanes-sealant", amount = 10},
@@ -43,7 +43,7 @@ data.raw["recipe"]["condensing-agricultural-tower"].surface_conditions = {
 -- Heavy glass
 data.raw["recipe"]["planetaris-heavy-glass"].ingredients = {
     {type = "item", name = "planetaris-glass-panel", amount = 2},
-    {type = "item", name = "tungsten-plate", amount = 4, quality_min = "uncommon"},
+    {type = "item", name = "tungsten-plate", amount = 4, quality_min = utils.quality_set[2]},
     {type = "item", name = "silicon-carbide", amount = 2},
     {type = "item", name = "hyperlanes-sealant", amount = 4},
 }
@@ -94,7 +94,7 @@ data.raw["recipe"]["rigor-module-2"].ingredients = {
 -- Big chest
 table.insert(
     data.raw["recipe"]["planetaris-big-chest"].ingredients,
-    {type = "item", name = "steel-chest", amount = 4, quality_min = "uncommon"}
+    {type = "item", name = "steel-chest", amount = 4, quality_min = utils.quality_set[2]}
 )
 
 

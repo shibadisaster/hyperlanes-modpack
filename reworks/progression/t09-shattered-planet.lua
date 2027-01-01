@@ -13,8 +13,8 @@ data.raw["item"]["promethium-asteroid-chunk"].spoil_ticks = 30 * 60
 data.raw["item"]["promethium-science-pack"].spoil_ticks = 120 * 60
 data.raw["recipe"]["promethium-science-pack"].ingredients = {
     {type = "item", name = "datacell-cosmic-data", amount = 1},
-    {type = "item", name = "quantum-processor", amount = 1, quality_min = "rare"},
-    {type = "item", name = "rubia-biofusion-science-pack", amount = 1, quality_min = "legendary"},
+    {type = "item", name = "quantum-processor", amount = 1, quality_min = utils.quality_set[3]},
+    {type = "item", name = "rubia-biofusion-science-pack", amount = 1, quality_min = utils.quality_set[5]},
     {type = "item", name = "promethium-asteroid-chunk", amount = 5},
     {type = "item", name = "hyperlanes-time-crystal-a", amount = 1},
     {type = "item", name = "hyperlanes-unstable-substrate", amount = 1},

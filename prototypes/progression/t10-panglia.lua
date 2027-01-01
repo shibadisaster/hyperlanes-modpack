@@ -95,7 +95,7 @@ for index, science_name in ipairs(utils.data_analysis_sciences) do
         },
         ingredients =
         {
-            {type = "item", name = "panglia_sentient_processor", amount = 1, quality_min = "legendary"},
+            {type = "item", name = "panglia_sentient_processor", amount = 1, quality_min = utils.quality_set[5]},
             {type = "item", name = "panglia_cloned_specimen_body_3_genius", amount = 1},
             {type = "fluid", name = "hyperlanes-" .. science_name .. "-data-analyzed", amount = 1000},
         },
@@ -178,7 +178,7 @@ local sedative_recipe = {
     enabled = false,
     ingredients =
     {
-        {type = "item", name = "planetaris-mushroom-cap", amount = 20, quality_min = "legendary"},
+        {type = "item", name = "planetaris-mushroom-cap", amount = 20, quality_min = utils.quality_set[5]},
         {type = "fluid", name = "panglia_branbalite_slurry", amount = 50},
         {type = "fluid", name = "hyperlanes-superacid", amount = 10},
     },
@@ -336,7 +336,7 @@ local endgame_science_pack_recipe = {
     {
         {type = "item", name = "hyperlanes-enlightened-processor", amount = 1},
         {type = "item", name = "hyperlanes-sedative-barrel", amount = 10},
-        {type = "item", name = "automation-science-pack", amount = 1, quality_min = "mythic"}
+        {type = "item", name = "automation-science-pack", amount = 1, quality_min = utils.quality_set[6]}
     },
     energy_required = 60.0,
     results = {

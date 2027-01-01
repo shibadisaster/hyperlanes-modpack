@@ -19,8 +19,8 @@ table.insert(telesc_tech.prerequisites, "muluna-nanofoamed-polymers")
 -- Low density space platform foundation
 data.raw["recipe"]["low-density-space-platform-foundation"].ingredients = {
     {type = "item", name = "low-density-structure", amount = 1},
-    {type = "item", name = "aluminum-plate", amount = 5, quality_min = "uncommon"},
-    {type = "item", name = "steel-plate", amount = 5, quality_min = "uncommon"},
+    {type = "item", name = "aluminum-plate", amount = 5, quality_min = utils.quality_set[2]},
+    {type = "item", name = "steel-plate", amount = 5, quality_min = utils.quality_set[2]},
     {type = "item", name = "muluna-microcellular-plastic", amount = 5},
     {type = "item", name = "space-platform-foundation", amount = 1},
     {type = "fluid", name = "hyperlanes-advanced-material-microsuspension", amount = 5},
@@ -60,13 +60,13 @@ data.raw["recipe"]["rigor-module"].ingredients = {
 -- Space chest
 table.insert(
     data.raw["recipe"]["space-chest-muluna"].ingredients,
-    {type = "item", name = "steel-chest", amount = 1, quality_min = "uncommon"}
+    {type = "item", name = "steel-chest", amount = 1, quality_min = utils.quality_set[2]}
 )
 
 
 -- Crusher 2
 data.raw["recipe"]["crusher-2"].ingredients = {
-    {type = "item", name = "aluminum-plate", amount = 10, quality_min = "uncommon"},
+    {type = "item", name = "aluminum-plate", amount = 10, quality_min = utils.quality_set[2]},
     {type = "item", name = "uranium-238", amount = 2},
     {type = "item", name = "tungsten-plate", amount = 10},
     {type = "item", name = "crusher", amount = 1},
@@ -81,7 +81,7 @@ table.insert(data.raw["recipe"]["low-density-space-platform-foundation"].categor
 
 -- Cycling steam turbine
 data.raw["recipe"]["muluna-cycling-steam-turbine"].ingredients = {
-    {type = "item", name = "aluminum-plate", amount = 10, quality_min = "uncommon"},
+    {type = "item", name = "aluminum-plate", amount = 10, quality_min = utils.quality_set[2]},
     {type = "item", name = "tungsten-plate", amount = 10},
     {type = "item", name = "superconductor", amount = 10},
     {type = "item", name = "pipe", amount = 20},
@@ -93,7 +93,7 @@ data.raw["recipe"]["muluna-cycling-steam-turbine"].ingredients = {
 -- Satellite radar
 data.raw["recipe"]["muluna-satellite-radar"].ingredients = {
     {type = "item", name = "processing-unit", amount = 500},
-    {type = "item", name = "aluminum-plate", amount = 500, quality_min = "uncommon"},
+    {type = "item", name = "aluminum-plate", amount = 500, quality_min = utils.quality_set[2]},
     {type = "item", name = "superconductor", amount = 500},
     {type = "item", name = "silicon-cell", amount = 100},
     {type = "item", name = "muluna-telescope", amount = 50},
