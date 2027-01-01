@@ -26,11 +26,11 @@ local fuel_barreling_tech = {
     },
     unit =
     {
-        count = utils.t4_spcost_bigtech,
-        ingredients = utils.t5_sp,
+        count = utils.t3_spcost_bigtech,
+        ingredients = utils.t4_sp,
         time = 60
     },
-    prerequisites = {"interstellar-science-pack"},
+    prerequisites = {"electromagnetic-science-pack", "agricultural-science-pack", "metallurgic-science-pack"},
     order = "c-a",
     essential = false
 }
