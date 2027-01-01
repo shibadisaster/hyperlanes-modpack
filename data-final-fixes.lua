@@ -140,3 +140,11 @@ data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[3].floating = t
 data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[4].scale = 1.75
 data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[4].floating = true
 data.raw["technology"]["hyperlanes-plasma-fuel-barreling"].icons[4].shift = {72, 64}
+
+
+-- Item descriptions
+data.raw["item"]["agricultural-science-pack"].localised_description = nil
+data.raw["item"]["acidworking-science-pack"].localised_description = nil
+data.raw["item"]["planetaris-polishing-science-pack"].localised_description = nil
+data.raw["item"]["planetaris-refraction-science-pack"].localised_description = nil
+data.raw["item"]["promethium-science-pack"].localised_description = nil
